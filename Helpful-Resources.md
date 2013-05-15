@@ -1,5 +1,8 @@
 _Links to helpful white papers and blog posts related to administration of your ArcGIS Online organization are listed below.  To see all ArcGIS Online-related blog posts click [here](http://blogs.esri.com/esri/arcgis/category/arcgis-online/)._
 
+### General
+* [Quick Start Guide to ArcGIS Online](http://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online-organizations.pdf)
+
 ### Home Page
 * [Home page banner redux](http://blogs.esri.com/esri/arcgis/2013/03/14/home-page-banner-redux/) - March 14, 2013
 * [Background image tips for organization home sites](http://blogs.esri.com/esri/arcgis/2013/02/05/background-image-tips-for-organization-home-sites/) - February 5, 2013
