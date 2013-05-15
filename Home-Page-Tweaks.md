@@ -1,5 +1,5 @@
 These tweaks and hacks let you modify the appearance/format of your ArcGIS Online organization's home page.
 
 * [Round the corners of the main image](https://gist.github.com/oevans/5568595)
-* [Change font color for Featured Maps' labels](https://gist.github.com/oevans/5568591)
+* [Change font color for labels on featured items](https://gist.github.com/oevans/5568591)
 * [Remove "Make a Map" and "ArcGIS for Developers" links](https://gist.github.com/oevans/5568576)
