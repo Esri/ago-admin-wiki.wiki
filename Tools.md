@@ -12,7 +12,7 @@ _AGOL Assistant is on GitHub -- contribute to the project, log issues, or reques
 * Email members of a selected group
 
 ##Python tools
-### [agolTools Python package](https://github.com/ecaldwell/agolTools)
+### [Package: agolTools](https://github.com/ecaldwell/agolTools)
 _Python package to assist with administering ArcGIS Online Organizations._
 
 ### [Script: Add two-layer basemap item](https://github.com/tswanson/AGO_AddItem_Basemap)
