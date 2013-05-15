@@ -1,0 +1,16 @@
+### [AGOL Assistant](http://ecaldwell.github.io/AgolAssistant/)
+_Copy items between subscription accounts or portals. Contribute to the project, log issues, or request enhancements [here](https://github.com/ecaldwell/AgolAssistant)._
+
+### [AGO Admin Tools (beta)](http://184.72.237.26/webSites/PH/agoAdminTools/)
+* Change default map extent
+* Change URL key
+
+### [Group emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)
+* Email members of a selected group
+
+### [agolTools Python package](https://github.com/ecaldwell/agolTools)
+_Python package to assist with administering ArcGIS Online Organizations._
+
+### PortalPy
+_Python library that helps with portal admin tasks._
+---coming soon---
