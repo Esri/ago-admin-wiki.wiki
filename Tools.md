@@ -1,6 +1,6 @@
 ##Web-based tools
 ### [AGOL Assistant](http://ecaldwell.github.io/AgolAssistant/)
-_Web-based tool to copy items between subscription accounts or portals. Contribute to the project, log issues, or request enhancements [here](https://github.com/ecaldwell/AgolAssistant)._
+_Copy items between subscription accounts or portals. Contribute to the project, log issues, or request enhancements [here](https://github.com/ecaldwell/AgolAssistant)._
 
 ### [AGO Admin Tools (beta)](http://184.72.237.26/webSites/PH/agoAdminTools/)
 * Change default map extent
