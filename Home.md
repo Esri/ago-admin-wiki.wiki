@@ -1,6 +1,6 @@
 **Welcome to the ArcGIS Online Admin Samples wiki!**
 
-This is a collection of samples, hacks, tips, and resources for ArcGIS Online administrators.  This public page was created by Esri solution engineers as a place where anyone can find and share their tips about administering ArcGIS Online.
+This is a collection of samples, hacks, tips, and resources for ArcGIS Online administrators.  This public GitHub wiki was created by Esri solution engineers as a place where anyone can find and share their tips about administering ArcGIS Online.
 
 _Please contact the owner of this repo if you'd like to contribute; we'd love to have your participation!_
 
