@@ -1,4 +1,4 @@
-These tweaks and hacks let you modify the appearance/format of your ArcGIS Online organization's home page.
+These tweaks and hacks let you modify the appearance/format of your ArcGIS Online organization's home page.  These are hosted as GitHub gists, which provide a nice way to share code snippets.
 
 * [Round the corners of the main image](https://gist.github.com/oevans/5568595)
 * [Change font color for labels on featured items](https://gist.github.com/oevans/5568591)
