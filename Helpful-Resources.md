@@ -2,7 +2,7 @@ _Links to helpful white papers and blog posts related to administration of your 
 
 ### General
 * [Quick Start Guide to ArcGIS Online](http://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online-organizations.pdf)
-* [Configuring and Administering an ArcGIS Online Subscription](http://training.esri.com/gateway/index.cfm?fa=catalog.webCourseDetail&courseid=2509)
+* Training Seminar video: [Configuring and Administering an ArcGIS Online Subscription](http://training.esri.com/gateway/index.cfm?fa=catalog.webCourseDetail&courseid=2509)
 
 ### Home Page
 * [Home page banner redux](http://blogs.esri.com/esri/arcgis/2013/03/14/home-page-banner-redux/) - March 14, 2013
