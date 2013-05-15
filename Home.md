@@ -10,4 +10,4 @@ And now, on to the good stuff...
 * [[Tools]] - web tools and python libraries for working with items and groups
 * [[Home Page tweaks]] - tweaking your organization's home page via HTML/CSS hacks
 * [[Image settings]] - tips and reminders about images and thumbnails
-* [[Helpful resources]] - blog posts, white papers, etc.
+* [[Helpful resources]] - blog posts, white papers, videos, etc.
