@@ -1,6 +1,7 @@
 ##Web-based tools
 ### [AGOL Assistant](http://ecaldwell.github.io/AgolAssistant/)
 *Copy items between subscription accounts or portals.
+
 _AGOL Assistant is on GitHub -- contribute to the project, log issues, or request enhancements [here](https://github.com/ecaldwell/AgolAssistant)._
 
 ### [AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)
