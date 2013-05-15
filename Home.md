@@ -7,7 +7,7 @@ _Please contact the owner of this repo if you'd like to contribute; we'd love to
 _NOTE: Some of these tips, tricks and tools may use undocumented capabilities, which may change. So please test before using. The code/tips provided here are not supported so use at your own risk._
 ***
 And now, on to the good stuff...
-* [[Tools]] - web tools and python libraries for working with items
+* [[Tools]] - web tools and python libraries for working with items and groups
 * [[Home Page tweaks]] - tweaking your organization's home page via CSS
 * [[Image settings]] - tips and reminders about images and thumbnails
 * [[Helpful resources]] - blog posts, white papers, etc.
