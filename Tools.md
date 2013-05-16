@@ -14,8 +14,8 @@ _AGOL Assistant is on GitHub -- contribute to the project, log issues, or reques
 ##Python tools
 ### [Package: agolTools](https://github.com/ecaldwell/agolTools)
 _Python package to assist with administering ArcGIS Online Organizations.  Sample tasks include:_
-* Creating a spreadsheet of all users
-* Updating web map layer URLs
+* Create a spreadsheet of all users
+* Update web map layer URLs
 
 ### [Script: Add two-layer basemap item](https://github.com/tswanson/AGO_AddItem_Basemap)
 * Add a two-layer basemap item (i.e., basemap + reference layer, like the "Imagery and Labels" basemap)
