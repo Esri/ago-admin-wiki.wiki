@@ -19,4 +19,4 @@ _Links to helpful white papers and blog posts related to administration of your 
 * [Embedding Story Maps into websites and blogs](http://blogs.esri.com/esri/arcgis/2013/02/04/embedding-story-maps/) - February 4, 2013
 
 ###Security
-* [ArcGIS Online Security Overview](http://downloads2.esri.com/resources/enterprisegis/G53157_AGOL-SecurityOverview.pdf)
+* [ArcGIS Online Security Overview](http://downloads2.esri.com/resources/enterprisegis/G53157_AGOL-SecurityOverview.pdf) (white paper)
