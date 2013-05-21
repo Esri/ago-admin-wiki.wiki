@@ -10,6 +10,8 @@ _AGOL Assistant is on GitHub -- contribute to the project, log issues, or reques
 
 ### [Group emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)
 * Email members of a selected group
+* Email all the users of an ArcGIS Online subscription
+* Email all group owners
 
 ##Python tools
 ### [Package: agolTools](https://github.com/ecaldwell/agolTools)
