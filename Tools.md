@@ -25,3 +25,6 @@ _Python package to assist with administering ArcGIS Online Organizations.  Sampl
 ### PortalPy
 _Python library that helps with portal admin tasks._
 ---coming soon---
+
+##Other Tools
+###[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)
