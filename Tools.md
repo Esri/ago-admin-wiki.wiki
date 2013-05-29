@@ -1,8 +1,8 @@
 ##Web-based tools
-### [AGOL Assistant](http://ecaldwell.github.io/AgolAssistant/)
+### [ago-assistant](https://github.com/Esri/ago-assistant)
 * Copy items between subscription accounts or portals.
 
-_AGOL Assistant is on GitHub -- contribute to the project, log issues, or request enhancements [here](https://github.com/ecaldwell/AgolAssistant)._
+_AGOL Assistant is on GitHub -- contribute to the project, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
 
 ### [AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)
 * Change default map extent
@@ -14,7 +14,7 @@ _AGOL Assistant is on GitHub -- contribute to the project, log issues, or reques
 * Email all group owners
 
 ##Python tools
-### [Package: agolTools](https://github.com/ecaldwell/agolTools)
+### [Package: ago-tools](https://github.com/Esri/ago-tools)
 _Python package to assist with administering ArcGIS Online Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
 * Update web map layer URLs
