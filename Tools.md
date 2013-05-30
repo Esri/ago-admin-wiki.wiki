@@ -1,8 +1,7 @@
 ##Web-based tools
 ### [ArcGIS Online Assistant](https://github.com/Esri/ago-assistant)
-* Copy items between subscription accounts or portals.
-
 _ArcGIS Online Assistant is on GitHub -- contribute to the project, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
+* Copy items between subscription accounts or portals.
 
 ### [AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)
 * Change default map extent
