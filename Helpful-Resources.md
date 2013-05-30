@@ -5,6 +5,7 @@ _Links to helpful white papers and blog posts related to administration of your 
 * [Configuring and Administering an ArcGIS Online Subscription](http://training.esri.com/gateway/index.cfm?fa=catalog.webCourseDetail&courseid=2509) (Training Seminar)
 * [Administering your ArcGIS Online Subscription](http://video.arcgis.com/watch/2296/administering-your-arcgis-online-subscription) (Dev Summit 2013 Tech Session)
 * [Configuring the ArcGIS Online website for an Organization](http://video.arcgis.com/watch/1339/configuring-the-arcgis-online-website-for-an-organization) (tutorial video)
+* [[Image settings]] - tips and reminders about images and thumbnails
 
 ### Home Page
 * [Home page banner redux](http://blogs.esri.com/esri/arcgis/2013/03/14/home-page-banner-redux/) - March 14, 2013
