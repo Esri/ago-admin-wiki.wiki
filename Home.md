@@ -8,7 +8,7 @@ _NOTE: Some of these tips, tricks and tools may use undocumented capabilities, w
 ***
 And now, on to the good stuff...
 * [[Best Practices]] - ways to manage your subscription account better
-* [[Tools]] - web tools and python libraries for working with items and groups
+* [[Tools]] - web apps and python libraries for working with items and groups
 * [[Home Page tweaks]] - modifying the appearance/layout of your organization's home page via HTML/CSS hacks
 * [[Image settings]] - tips and reminders about images and thumbnails
 * [[Helpful resources]] - blog posts, white papers, videos, etc.
