@@ -13,7 +13,7 @@ Create folders that organize content based on how you work.  Use a mix of these 
 
 Suggest that each user create the following folders in their My Content area:
 * **misc** -- content that doesn't fit in other folders
-* **temp** -- temporary items, such as tests.  At any time the user or an admin could safely delete all content in this folder with no negative impact
+* **temp** -- temporary items, at any time the user or an admin could safely delete all content in this folder with no negative impact
 
 In small organizations, admins may want to create these folder for each user.
 
