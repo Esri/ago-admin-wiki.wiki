@@ -17,6 +17,6 @@ Suggest that each user create the following folders in their My Content area:
 
 In smaller organizations, admins may want to create these folders for each user.
 
-Note about **misc** folder: Discourage users from storing miscellaneous items in the root folder of My Content.  The reason for this is that hosted services published from ArcGIS for Desktop currently get placed in the root folder and shouldn't be moved.  Having a dedicated folder for miscellaneous items helps to keeps those hosted services separated from other items.
+**Note about misc folder:** Discourage users from storing miscellaneous items in the root folder of My Content.  The reason for this is that hosted services published from ArcGIS for Desktop currently get placed in the root folder and shouldn't be moved.  Having a dedicated folder for miscellaneous items helps to keeps those hosted services separated from other items.
 
 ===========================
