@@ -1,6 +1,6 @@
 ##Standards for Organizing My Content
 
-_It's useful for admins to provide users with a set of suggested standards for how users organize their content._
+_It's useful for admins to provide users with a set of suggested standards, such as the ones provided below, for how users organize their content._
 
 Create folders that organize your content based on how you work, such as by:
 * Project -- use folder names that start with the year/month (e.g., 201306-MyProject) so they sort in chronological order
@@ -9,7 +9,7 @@ Create folders that organize your content based on how you work, such as by:
 * Type -- basemaps, app templates, tools, ... 
 
 Suggest that each user create the following folders in their My Content area:
-* misc -- holds content that doesn't fit in other folders
-* temp -- holds temporary items, or items created for testing.  at any time the user or an admin could safely delete all content in this folder with no negative impact
+* misc -- Content that doesn't fit in other folders
+* temp -- Temporary items, such as test items.  At any time the user or an admin could safely delete all content in this folder with no negative impact
 
-Avoid using the root folder in My Content for misc items.  Hosted services published from Desktop currently go there and shouldn't be moved.  Having a dedicated folder for miscellaneous items will help keep things separate.
+Avoid using the root folder in My Content for miscellaneous items.  The reason for this is that hosted services published from Desktop currently get placed in the root folder and shouldn't be moved.  Having a dedicated folder for miscellaneous items helps to keep these services separated from other items.
