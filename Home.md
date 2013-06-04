@@ -10,4 +10,4 @@ And now, on to the good stuff...
 * [[Tools]] - web apps and python libraries for working with items and groups
 * [[Home Page tweaks]] - modifying the appearance/layout of your organization's home page via HTML/CSS hacks
 * [[Helpful resources]] - blog posts, white papers, videos, etc.
-* [[Best Practices]] - ways to manage your subscription account better (coming soon)
+* [[Best Practices]] - ways to manage your subscription account better
