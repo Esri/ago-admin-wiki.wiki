@@ -5,13 +5,14 @@ _More best practices are coming soon, so check back later._
 _It's useful for admins to provide users with a set of suggested standards, such as the ones below, for how to organize content._
 
 Create folders that organize content based on how you work.  Use a mix of these categories, as needed:
-* **Project** -- use folder names that start with the year/month (e.g., 201306-MyProject) so they sort in chronological order
-* **Time** -- 201306, 201307, ...
-* **Topic** -- health, demographics, ...
+* **Project** -- folders starting with year/month will sort in chronological order (e.g., 201306-MyProject)
+* **Time** -- work done each month (again, use YYYYMM format) -- 201301, 201304, 201305, ...
+* **Topic** -- health, demographics, annual report, ...
 * **Type** -- basemaps, app templates, tools, ...
+* **Status** -- working, published, final, archive, ...
 
 Suggest that each user create the following folders in their My Content area (in small orgs admins may want to create these folders for each user):
-* misc -- Content that doesn't fit in other folders
-* temp -- Temporary items, such as test items.  At any time the user or an admin could safely delete all content in this folder with no negative impact
+* misc -- content that doesn't fit in other folders
+* temp -- temporary items, such as tests.  At any time the user or an admin could safely delete all content in this folder with no negative impact
 
-Discourage your users from storing miscellaneous items in the root folder of My Content.  The reason for this is that hosted services published from ArcGIS for Desktop currently get placed in the root folder and shouldn't be moved.  Having a dedicated folder for miscellaneous items helps to keeps those hosted services separated from other items.
+Discourage users from storing miscellaneous items in the root folder of My Content.  The reason for this is that hosted services published from ArcGIS for Desktop currently get placed in the root folder and shouldn't be moved.  Having a dedicated folder for miscellaneous items helps to keeps those hosted services separated from other items.
