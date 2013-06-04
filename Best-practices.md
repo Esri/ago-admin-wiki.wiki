@@ -1,6 +1,6 @@
 _More best practices are coming soon, so check back later._
 
-###Standards for Organizing My Content
+##Standards for Organizing My Content
 
 _It's useful for admins to provide users with a set of suggested standards, such as the ones below, for how to organize content._
 
