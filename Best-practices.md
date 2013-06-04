@@ -1,6 +1,6 @@
 ##Standards for Organizing My Content
 
-_It's useful for admins to provide users with a set of suggested standards, such as the ones provided below, for how users organize their content._
+_It's useful for admins to provide users with a set of suggested standards, such as the ones below, for how to organize content._
 
 Create folders that organize your content based on how you work, such as by:
 * Project -- use folder names that start with the year/month (e.g., 201306-MyProject) so they sort in chronological order
