@@ -14,4 +14,4 @@ And now, on to the good stuff...
 
 
 ***
-Here's a page for [[ideas]] that aren't fully baked yet.
+Here's a page for [[Drafts|ideas]] that aren't fully baked yet.
