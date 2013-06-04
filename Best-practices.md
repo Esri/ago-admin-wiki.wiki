@@ -2,7 +2,7 @@ _More best practices are coming soon, so check back later._
 
 ##Standards for Organizing My Content
 
-_It's useful for admins to provide users with a set of suggested standards, such as the ones below, for how to organize content._
+_It's useful for admins to provide users with a set of suggested standards for how to organize content, such as the ones below._
 
 Create folders that organize content based on how you work.  Use a mix of these categories, as needed:
 * **time** -- work done each month (use YYYYMM format for chronological sorting) -- 201301, 201304, 201305, ...
