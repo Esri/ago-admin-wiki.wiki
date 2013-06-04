@@ -11,8 +11,10 @@ Create folders that organize content based on how you work.  Use a mix of these 
 * **Type** -- basemaps, app templates, tools, ...
 * **Status** -- working, published, final, archive, ...
 
-Suggest that each user create the following folders in their My Content area (in small orgs admins may want to create these folders for each user):
-* misc -- content that doesn't fit in other folders
-* temp -- temporary items, such as tests.  At any time the user or an admin could safely delete all content in this folder with no negative impact
+Suggest that each user create the following folders in their My Content area:
+* **misc** -- content that doesn't fit in other folders
+* **temp** -- temporary items, such as tests.  At any time the user or an admin could safely delete all content in this folder with no negative impact
+
+In small organizations, admins may want to create these folder for each user.
 
 Discourage users from storing miscellaneous items in the root folder of My Content.  The reason for this is that hosted services published from ArcGIS for Desktop currently get placed in the root folder and shouldn't be moved.  Having a dedicated folder for miscellaneous items helps to keeps those hosted services separated from other items.
