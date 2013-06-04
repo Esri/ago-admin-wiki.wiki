@@ -1,4 +1,6 @@
+
 #Standards for Organizing My Content
+
 _It's useful for admins to provide users with a set of suggested standards for how users organize their content._
 
 Create folders that organize your content based on how you work, such as by:
