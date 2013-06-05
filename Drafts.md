@@ -2,7 +2,7 @@ _This is a page where you can jot down notes/ideas that you haven't fully formed
 
 ***
 
-New Home page...
+New Home page...using [markdown tables](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#wiki-tables).
 
 [[Tools]]|[[Best Practices]]|[[Resources]]|[[Home Page Tweaks]]
 :---:|:---:|:---:|:---:
