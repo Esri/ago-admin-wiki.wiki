@@ -3,7 +3,7 @@
 * [[Tools]]
 * [[Best Practices]]
 * [[Resources]]
- * [[Home Page Tweaks]]
  * [[Image Settings]]
+ * [[Home Page Tweaks]]
 
 [[Drafts]]
