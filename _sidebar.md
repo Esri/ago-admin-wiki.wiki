@@ -1,4 +1,4 @@
-* [[Home]]
+[[Home]]
    * [[Tools]]
    * [[Best Practices]]
    * [[Resources]]
