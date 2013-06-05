@@ -4,6 +4,7 @@ _ArcGIS Online Assistant is on GitHub -- contribute to the project, log issues, 
 * Copy items between subscription accounts or portals.
 
 ### [AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)
+_For details on each task, log into the tool and select a task._
 * Change default map extent
 * Change URL key
 * Update server/service paths -- **New!!** (added 5 June 2013)
