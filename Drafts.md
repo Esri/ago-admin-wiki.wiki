@@ -4,6 +4,6 @@ _This is a page where you can jot down notes/ideas that you haven't fully formed
 
 New Home page...
 
-[[Tools]]|[[Best Practices]]|[[Helpful Resources]]
-:---:|:---:|:---:
-Web apps and python libraries for working with items and groups|Suggestions for managing organizational accounts |Blog posts, white papers, videos, etc.
+[[Tools]]|[[Best Practices]]|[[Helpful Resources]]|[[Home Page Tweaks]]
+:---:|:---:|:---:|:---:
+Web apps and python libraries for working with items and groups|Suggestions for managing organizational accounts |Blog posts, white papers, videos, etc.|Modifying the appearance/layout of your organization's home page via HTML/CSS
