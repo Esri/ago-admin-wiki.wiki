@@ -4,7 +4,7 @@ _This is a page where you can jot down notes/ideas that you haven't fully formed
 
 New Home page...
 
-Tools|Best Practices|Resources
+[[Tools]]|[[Best Practices]]|[[Resources]]
 ---|---|---
 
 |table|1|2|
