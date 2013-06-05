@@ -6,7 +6,7 @@ _ArcGIS Online Assistant is on GitHub -- contribute to the project, log issues, 
 ### [AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)
 * Change default map extent
 * Change URL key
-* Update server/service paths (**NEW** - 5 June 2013)
+* Update server/service paths (**New!** 5 June 2013)
 
 ### [Group emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)
 * Email members of a selected group
