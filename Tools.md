@@ -29,5 +29,4 @@ _Python library that helps with portal admin tasks._
 
 ##Other Tools
 ###[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/) (Desktop Add-in)
-
-*Batch the registration of services from a GIS server on ArcGIS Online
+* Batch the registration of services from a GIS server on ArcGIS Online
