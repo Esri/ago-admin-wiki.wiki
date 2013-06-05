@@ -1,3 +1,8 @@
 _This is a page where you can jot down notes/ideas that you haven't fully formed yet..._
 
 ***
+
+New Home page...
+
+|table|1|2
+|my|role|test
