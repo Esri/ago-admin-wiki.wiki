@@ -4,7 +4,7 @@ This is a collection of samples, hacks, tips, and resources for ArcGIS Online ad
 
 Please contact [the owner](mailto:OEvans@esri.com) of this repo if you'd like to contribute; we'd love to have your participation!
 
-_**NOTE: Some of these tips, tricks and tools may use undocumented capabilities, which may change. So please test before using. The code/tips provided here are not supported so use at your own risk.**_
+_**NOTE: Some of these tips, tricks, and tools may use undocumented capabilities, which may change, and the code/tips provided here are not supported so use at your own risk.  Please test before using.**_
 ***
 And now, on to the good stuff...
 
