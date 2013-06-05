@@ -1,4 +1,4 @@
-_Links to helpful white paper, blog posts, and videos related to administration of your ArcGIS Online organization are listed below.  To see all ArcGIS Online-related blog posts click [here](http://blogs.esri.com/esri/arcgis/category/arcgis-online/)._
+_Links to helpful white papers, blog posts, and videos related to administration of your ArcGIS Online organization are listed below.  To see all ArcGIS Online-related blog posts click [here](http://blogs.esri.com/esri/arcgis/category/arcgis-online/)._
 
 ### General
 * [Quick Start Guide to ArcGIS Online](http://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online-organizations.pdf)
