@@ -2,7 +2,7 @@
 |[AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)|[AGO Assistant](http://esri.github.io/ago-assistant/)|[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)|
 |---|---|---|
 |_For details on each task, log into the tool and select a task._|_ArcGIS Online Assistant is on GitHub; contribute to the project, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._|_Contact group members and owners by email._|
-|<ul><li>Change default map extent</li><li>Change URL key</li><li>**New!!** Update server/service paths (added 5 June 2013)</li></ul>|<ul><li>Copy items between orgs or portals</li></ul>|<ul><li>Email members of a selected group</li><li>Email all users in an organization</li><li>Email all group owners</li></ul>
+|<ul><li>Change default map extent</li><li>Change URL key</li><li>**New!!** Update server/service paths (added 5 June 2013)</li></ul>|<ul><li>Copy items between<br>orgs or portals</li></ul>|<ul><li>Email members of a selected group</li><li>Email all users in an organization</li><li>Email all group owners</li></ul>
 
 ##Python tools
 ### [Package: ago-tools](https://github.com/Esri/ago-tools)
