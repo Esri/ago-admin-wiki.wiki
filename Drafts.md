@@ -6,11 +6,4 @@ New Home page...
 
 [[Tools]]|[[Best Practices]]|[[Helpful Resources]]
 ---|---|---
-
-|table|1|2|
-|my|role|test|
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+web apps and python libraries for working with items and groups|suggestions for managing organizational accounts |blog posts, white papers, videos, etc.
