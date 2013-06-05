@@ -9,7 +9,7 @@ _**NOTE: Some of these tips, tricks and tools may use undocumented capabilities,
 And now, on to the good stuff...
 * [[Tools]] - web apps and python libraries for working with items and groups
 * [[Home Page Tweaks]] - modifying the appearance/layout of your organization's home page via HTML/CSS hacks
-* [[Helpful Resources]] - blog posts, white papers, videos, etc.
+* [[Resources]] - blog posts, white papers, videos, etc.
 * [[Best Practices]] - suggestions for managing organizational accounts
 
 
