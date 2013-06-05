@@ -7,3 +7,23 @@ New Home page...using [markdown tables](https://github.com/adam-p/markdown-here/
 [[Tools]]|[[Best Practices]]|[[Resources]]|[[Home Page Tweaks]]
 :---:|:---:|:---:|:---:
 Web apps and python libraries for working with items and groups|Suggestions for managing organizational accounts |Blog posts, white papers, & videos|Modifying the appearance/layout of your organization's home page via HTML/CSS
+
+
+|[ArcGIS Online Assistant](http://esri.github.io/ago-assistant/)|[AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)|[Group emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)|
+|---|---|---|
+|_ArcGIS Online Assistant is on GitHub -- contribute to the project, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._|_For details on each task, log into the tool and select a task._||
+* Copy items between subscription accounts or portals.|* Change default map extent
+* Change URL key
+* Update server/service paths -- **New!!** (added 5 June 2013)|* Email members of a selected group
+* Email all the users of an ArcGIS Online subscription
+* Email all group owners
+
+
+
+
+
+### 
+
+
+
+### 
