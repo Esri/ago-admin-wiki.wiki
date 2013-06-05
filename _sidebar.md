@@ -1,7 +1,7 @@
-[[Home]]
+H3 [[Home]]
    * [[Tools]]
    * [[Best Practices]]
    * [[Resources]]
    * [[Home Page Tweaks]]
 
-[[Drafts]]
+H3 [[Drafts]]
