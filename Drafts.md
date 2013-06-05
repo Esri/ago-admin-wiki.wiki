@@ -12,4 +12,4 @@ Web apps and python libraries for working with items and groups|Suggestions for 
 |[ArcGIS Online Assistant](http://esri.github.io/ago-assistant/)|[AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)|[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)|
 |---|---|---|
 |_ArcGIS Online Assistant is on GitHub -- contribute to the project, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._|_For details on each task, log into the tool and select a task._| test|
-|* Copy items between subscription accounts or portals.|* Change default map extent<br>* Change URL key<br>* Update server/ service paths -- **New!!** (added 5 June 2013)|* Email members of a selected group<br>* Email all the users of an ArcGIS Online subscription<br>* Email all group owners|
+|<ul><li>Copy items between subscription accounts or portals</li></ul>|<ul><li>Change default map extent</li><li>Change URL key</li><li>Update server/service paths -- **New!!** (added 5 June 2013)</li>|* Email members of a selected group<br>* Email all the users of an ArcGIS Online subscription<br>* Email all group owners|
