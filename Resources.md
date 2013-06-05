@@ -8,7 +8,7 @@ _Links to helpful white papers, blog posts, and videos related to administration
 * [[Image settings]] - tips and reminders about images and thumbnails
 
 ### Home Page
-* [[Home Page Tweaks]] - modifying the home page appearance via HTML/CSS
+* [[Home page tweaks]] - modifying the home page appearance via HTML/CSS
 * [Home page banner redux](http://blogs.esri.com/esri/arcgis/2013/03/14/home-page-banner-redux/) - March 14, 2013
 * [Background image tips for organization home sites](http://blogs.esri.com/esri/arcgis/2013/02/05/background-image-tips-for-organization-home-sites/) - February 5, 2013
 * [Keep your ArcGIS Online organization organized with visual cues](http://blogs.esri.com/esri/arcgis/2013/01/06/keep-your-organization-organized-with-visual-cues/) - January 6, 2013
