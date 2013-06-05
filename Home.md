@@ -1,6 +1,6 @@
 **Welcome to the ArcGIS Online Administration wiki!**
 
-This wiki contains a collection of samples, hacks, tips, and resources for ArcGIS Online administrators.  It  is maintained by Esri solution engineers and the Esri community as a place where anyone can find and share their experience, tools, and knowledge.
+This wiki contains a collection of samples, hacks, tips, and resources for ArcGIS Online administrators.  It  is maintained by Esri solution engineers and the Esri community as a place where anyone can find and share their experience, tools, and knowledge about AGO administration.
 
 ***
 _**NOTE: Some of these tips, tricks, and tools may use undocumented capabilities, which can change without warning. The code/tips provided here are only lightly tested and not supported, so proceed at your own risk and please test before using.**_
