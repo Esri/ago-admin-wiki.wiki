@@ -3,9 +3,9 @@
 This is a collection of samples, hacks, tips, and resources for ArcGIS Online administrators.  This public GitHub wiki was created by Esri solution engineers as a place where anyone can find and share their tips about administering ArcGIS Online.
 
 ***
-_**NOTE: Some of these tips, tricks, and tools may use undocumented capabilities, which may change, and the code/tips provided here are not supported so use at your own risk.
+_**NOTE: Some of these tips, tricks, and tools may use undocumented capabilities, which may change, and the code/tips provided here are not supported so use at your own risk.**_
 
-Please test before using.**_
+_**Please test before using.**_
 ***
 And now, on to the good stuff...
 
