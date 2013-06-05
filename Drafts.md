@@ -6,3 +6,8 @@ New Home page...
 
 |table|1|2
 |my|role|test
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
