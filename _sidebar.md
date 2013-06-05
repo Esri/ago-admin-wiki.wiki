@@ -5,6 +5,6 @@
 * [[Resources]]
 
  * [[Image Settings]]
- * [[Home Page Tweaks]]
+ * [[Home Page Tweaks]]
 
 [[Drafts]]
