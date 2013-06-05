@@ -1,11 +1,9 @@
 [[Home]]
 
-[[Tools]]
-
-[[Best Practices]]
-
-[[Resources]]
-  * [[Home Page Tweaks]]
-  * [[Image Settings]]
+* [[Tools]]
+* [[Best Practices]]
+* [[Resources]]
+ * [[Home Page Tweaks]]
+ * [[Image Settings]]
 
 [[Drafts]]
