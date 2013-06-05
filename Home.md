@@ -11,4 +11,4 @@ And now, on to the good stuff...
 Web apps and python libraries for working with items and groups|Suggestions for managing organizational accounts |Blog posts, white papers, & videos
 
 ***
-Here's a [page for ideas](wiki/Drafts) that aren't fully baked yet.
+Here's the [Drafts page](wiki/Drafts) for ideas that aren't fully baked yet.
