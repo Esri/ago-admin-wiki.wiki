@@ -1,5 +1,5 @@
 ##Web-based tools
-### [ArcGIS Online Assistant](https://github.com/Esri/ago-assistant)
+### [ArcGIS Online Assistant](http://esri.github.io/ago-assistant/)
 _ArcGIS Online Assistant is on GitHub -- contribute to the project, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
 * Copy items between subscription accounts or portals.
 
