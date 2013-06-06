@@ -15,8 +15,7 @@ Web apps and python libraries for working with items and groups|Suggestions for 
 |<ul><li>Change default map extent</li><li>Change URL key</li><li>Update server/service paths -- **New!!** (added 5 June 2013)</li></ul>|<ul><li>Copy items between organizations or portals</li></ul>|<ul><li>Email members of a selected group</li><li>Email all the users of an ArcGIS Online subscription</li><li>Email all group owners</li></ul>
 
 --------------------
-Web-based Tools
---------------------
+##Web-based Tools
 **[AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)** - _For details about using this tool click the link, log in with your ArcGIS Online account and select a task.  Available tasks include:_
 * Change default map extent
 * Change URL key
@@ -34,7 +33,7 @@ Web-based Tools
 * Create a spreadsheet of all users
 * Update web map layer URLs
 
-**[Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)** - _Script for adding an item.  Also supports the special case of adding a two layer basemap item (i.e., basemap + reference layer, such as the "Imagery and Labels" basemap).
+**[Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)** - _Adds an item.  Also supports the special case of adding a two-layer basemap item (i.e., basemap + reference layer, such as the "Imagery and Labels" basemap)._
 
 **PortalPy** - _Python library that helps with portal admin tasks._
 * coming soon?
