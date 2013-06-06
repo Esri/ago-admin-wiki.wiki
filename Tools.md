@@ -1,7 +1,6 @@
 ##Web-based tools
 ### [ArcGIS Online Assistant](http://esri.github.io/ago-assistant/)
-_ArcGIS Online Assistant is on GitHub -- contribute to the project, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
-* Copy items between subscription accounts or portals.
+_Copies items between accounts in different organizations or portals. This tool is on GitHub; contribute code, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
 
 ### [AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)
 _For details on each task, log into the tool and select a task._
@@ -10,6 +9,7 @@ _For details on each task, log into the tool and select a task._
 * Update server/service paths -- **New!!** (added 5 June 2013)
 
 ### [Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)
+_Contact group members and owners by email. Available actions include:_
 * Email members of a selected group
 * Email all the users of an ArcGIS Online subscription
 * Email all group owners
