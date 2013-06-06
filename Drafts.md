@@ -30,14 +30,11 @@ Web-based Tools
 * Email all group owners
 
 ##Python Tools
-### [Package: ago-tools](https://github.com/Esri/ago-tools)
-_Python package to assist with administering ArcGIS Online Organizations.  Sample tasks include:_
+**[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Online Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
 * Update web map layer URLs
 
-### [Script: Add two-layer basemap item](https://github.com/tswanson/AGO_AddItem_Basemap)
-* Add a two-layer basemap item (i.e., basemap + reference layer, like the "Imagery and Labels" basemap)
+**[Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)** - _Script for adding an item.  Also supports the special case of adding a two layer basemap item (i.e., basemap + reference layer, such as the "Imagery and Labels" basemap).
 
-### PortalPy
-_Python library that helps with portal admin tasks._
----coming soon?---
+**PortalPy** - _Python library that helps with portal admin tasks._
+* coming soon?
