@@ -9,6 +9,6 @@ And now, on to the good stuff...
 
 [[Tools]]|[[Best Practices]]|[[Resources]]
 :---:|:---:|:---:
-Web apps, python code, and other goodies for working with items and groups|Suggestions for managing organizational accounts |Blog posts, white papers, & videos
+Web apps, python code, & other goodies for working with items and groups|Suggestions for managing organizational accounts |Blog posts, white papers, & videos
 
 Here's the [Drafts page](wiki/Drafts) for ideas that aren't fully baked yet.
