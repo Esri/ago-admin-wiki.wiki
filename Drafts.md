@@ -18,7 +18,7 @@ Web apps and python libraries for working with items and groups|Suggestions for 
 Tools
 --------------------
 [AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/) - 
-_For details about using each task listed below, log into the tool and select a task._
+_For details about using this tool click the link, log in with your ArcGIS Online account and select a task.  Available tasks include:_
 * Change default map extent
 * Change URL key
 * Update server/service paths -- **New!!** (added 5 June 2013)
