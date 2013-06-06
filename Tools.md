@@ -11,12 +11,12 @@ _For details on each task, log into the tool and select a task._
 ### [Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)
 _Contact group members and owners by email. Available actions include:_
 * Email members of a selected group
-* Email all the users of an ArcGIS Online subscription
+* Email all the users of an ArcGIS organization
 * Email all group owners
 
 ##Python tools
 ### [Package: ago-tools](https://github.com/Esri/ago-tools)
-_Python package to assist with administering ArcGIS Online Organizations.  Sample tasks include:_
+_Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
 * Update web map layer URLs
 
