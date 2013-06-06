@@ -9,7 +9,7 @@ _For details on each task, log into the tool and select a task._
 * Change URL key
 * Update server/service paths -- **New!!** (added 5 June 2013)
 
-### [Group emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)
+### [Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)
 * Email members of a selected group
 * Email all the users of an ArcGIS Online subscription
 * Email all group owners
