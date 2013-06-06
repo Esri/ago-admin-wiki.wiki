@@ -18,13 +18,13 @@ Web apps and python libraries for working with items and groups|Suggestions for 
 Tools
 --------------------
 [AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/) - 
-_For details on each task, log into the tool and select a task._
+_For details about using each task listed below, log into the tool and select a task._
 * Change default map extent
-* Change URL key* Update server/service paths -- **New!!** (added 5 June 2013)
+* Change URL key
+* Update server/service paths -- **New!!** (added 5 June 2013)
 
 [ArcGIS Online Assistant](http://esri.github.io/ago-assistant/) - 
-_ArcGIS Online Assistant is on GitHub; contribute to the project, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
-* Copy items between organizations or portals
+_Tool for copying items between orgs or portals.  ArcGIS Online Assistant is on GitHub; contribute to the project, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
 
 [Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm) - 
 _Contact group members and owners by email._
