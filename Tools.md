@@ -25,7 +25,7 @@ _Adds an item, such as a web map that will be used as a basemap.  This script ca
 
 ### PortalPy
 _Python library that helps with portal admin tasks._
----coming soon?---
+???coming soon???
 
 ##Other Tools
 ###[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)
