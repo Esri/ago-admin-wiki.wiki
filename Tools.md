@@ -4,9 +4,9 @@ _Copies items between accounts in different organizations or portals. This tool 
 
 ### [AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)
 _For details on each task, log into the tool and select a task._
+* Update server/service paths -- **New!!** (added 5 June 2013)
 * Change default map extent
 * Change URL key
-* Update server/service paths -- **New!!** (added 5 June 2013)
 
 ### [Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)
 _Contact group members and owners by email. Available actions include:_
