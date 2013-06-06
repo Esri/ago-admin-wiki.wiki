@@ -22,9 +22,9 @@ Tools
 * Change URL key
 * Update server/service paths -- **New!!** (added 5 June 2013)
 
-[ArcGIS Online Assistant](http://esri.github.io/ago-assistant/) - _Copies items between orgs or portals.  This tool is on GitHub; contribute code, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
+**[ArcGIS Online Assistant](http://esri.github.io/ago-assistant/)** - _Copies items between orgs or portals.  This tool is on GitHub; contribute code, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
 
-[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm) - _Contact group members and owners by email._
+**[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email._
 * Email members of a selected group
 * Email all the users of an ArcGIS Online subscription
 * Email all group owners
