@@ -24,7 +24,7 @@ _For details about using this tool click the link, log in with your ArcGIS Onlin
 * Update server/service paths -- **New!!** (added 5 June 2013)
 
 [ArcGIS Online Assistant](http://esri.github.io/ago-assistant/) - 
-_Tool for copying items between orgs or portals.  ArcGIS Online Assistant is on GitHub; contribute to the project, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
+_Copies items between orgs or portals.  This tool is on GitHub; contribute code, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
 
 [Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm) - 
 _Contact group members and owners by email._
