@@ -6,6 +6,4 @@
   * [[Image settings]]
   * [[Home page tweaks]]
 
-[[Updates]]
-
-[[Drafts]]
+[[Updates]] | [[Drafts]]
