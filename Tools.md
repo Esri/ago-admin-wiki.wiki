@@ -21,7 +21,7 @@ _Python package to assist with administering ArcGIS Online Organizations.  Sampl
 * Update web map layer URLs
 
 ### [Script: Add two-layer basemap item](https://github.com/tswanson/AGO_AddItem_Basemap)
-* Add a two-layer basemap item (i.e., basemap + reference layer, like the "Imagery and Labels" basemap)
+_Adds an item.  Can be used to add a two-layer basemap item (i.e., basemap + reference layer, like the "Imagery and Labels" basemap) using the code here(https://gist.github.com/oevans/471db96ba59f19252b4a)._
 
 ### PortalPy
 _Python library that helps with portal admin tasks._
@@ -30,3 +30,5 @@ _Python library that helps with portal admin tasks._
 ##Other Tools
 ###[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)
 _Desktop add-in that enables batch registration of services from a GIS server to ArcGIS Online._
+
+***
