@@ -1,5 +1,5 @@
 ##Web-based tools
-### [ArcGIS Online Assistant](http://esri.github.io/ago-assistant/)
+### [ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html)
 _Copies items between accounts in different organizations or portals. This tool is on GitHub; contribute code, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
 
 ### [AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)
