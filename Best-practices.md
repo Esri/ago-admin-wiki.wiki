@@ -5,11 +5,14 @@ _More best practices are coming soon, so check back later._
 _It's useful for admins to provide users with a set of suggested standards for how to organize content, such as the ones below._
 
 Create folders that organize content based on how you work.  Use a mix of categories, as needed:
-* **time** -- work done each month, use YYYYMM or YYMM format for chronological sorting such as 201301, 201304, 201305, ...
-* **project** -- name folder using year/month started and project name (e.g., 201306-MyProject)
-* **topic** -- health, demographics, land use, ...
-* **type** -- basemaps, app templates, tools, ...
-* **status** -- working, published, final, archive, ...
+
+|Category|Notes|
+|:---:|---|
+|time|organize items by month, use YYYYMM or YYMM format for chronological sorting such as 201301, 201304, 201305, ...|
+|project|name folder using year/month started and project name (e.g., 201306-MyProject)|
+|topic|health, demographics, land use, ...|
+|type|basemaps, app templates, tools, ...|
+|status|working, published, final, archive, ...|
 
 Suggest that each user create the following folders in their My Content area:
 * **misc** -- content that doesn't fit in other folders
