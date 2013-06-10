@@ -14,7 +14,7 @@ Create folders that organize content based on how you work.  Use a mix of catego
 |type|basemaps, app templates, tools, ...|
 |status|working, published, final, archive, ...|
 
-Suggest that each user create the following folders in their My Content area.  (In smaller organizations, admins may want to create these folders for each user.)
+Suggest that each user create the following folders in their My Content area.  In smaller organizations, admins may want to create these folders for each user.
 
 |folder|notes|
 |:----:|----|
