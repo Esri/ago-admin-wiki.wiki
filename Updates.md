@@ -1,5 +1,5 @@
 * 2013 Jun 10 - Updated [agoAdmin tools](https://github.com/oevans/AGOadmin/wiki/Tools#ago-admin-tools) to point to new [GitHub repo](http://pholleran.github.io/agoAdminTools/index.html) and [GitHub-hosted app](https://github.com/pholleran/agoAdminTools)
-* 2013 Jun 10 - Now sorting updates on this page so latest changes are first
+* 2013 Jun 10 - Now sorting updates on this page so recent changes are first
 * 2013 Jun 06 - Added code snippet for two-layer basemap used with [Add Item python script](https://github.com/oevans/AGOadmin/wiki/Tools#script-add-item).
 * 2013 Jun 06 - Added [Home Page Photoshop template](Resources)
 * 2013 Jun 05 - [AGO Admin Tools web app](Tools#ago-admin-tools) added new task (Update server/service paths)
