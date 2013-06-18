@@ -15,10 +15,13 @@ Next, we’ll look at situations where you need to move items into or out of an 
 Moving items in these situations will modify their URLs and unique IDs, which leads to some additional work to ensure the items are wired up correctly.
 
 Items representing services, maps, and apps can be copied between accounts in any of the situations described above using the [ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html) sample app.  This is an unsupported sample app [developed by an Esri employee](http://blogs.esri.com/esri/arcgis/2013/06/05/arcgis-online-admin-tools-on-github/) that will copy certain types of content items between accounts.  But, as mentioned above, there are some additional steps you must go through to ensure your maps and apps continue to work.
+
+_**If you write any tools to help with any of the migration tasks described below, please let us know so we can post them on this wiki!**_
+
 ###Layers
-Several types of layers must be considered.  Layers that will migrate without any additional help include services from GIS server machines (which are simply registered URLs), WMSs, and feature collections (layers stored as part of the web map).  Services hosted on ArcGIS Online, however, will need to be republished from the source data.
+Several types of layers must be considered.  Layers that will migrate without any additional help include services from GIS server machines and WMSs (which are simply registered URLs), and feature collections (layers stored as part of the web map).  Services hosted on ArcGIS Online, however, will need to be republished from the source data.
 ###Maps
-Web maps can be copied using the AGO Assistant tool and that will bring over any feature collections stored in the map as well as pop-up configurations, symbol settings, layer names, etc.  Web maps that contain hosted services must be modified to point to the new services that you republished (see Layers section above).
+Web maps can be copied using the AGO Assistant tool and that will bring over any feature collections stored in the map as well as pop-up configurations, symbol settings, layer names, etc.  Web maps that contain hosted services must be modified to include the new services that you republished (see Layers section above) and you'll also need to reconfigure pop-ups, symbols, etc. on the new layers.  You can copy custom pop-up definitions between layers, but most settings will be done by hand.
 ###Apps
 App items can also be copied using AGO Assistant, however, the ID(s) of the underlying web map(s) will be different.  For apps hosted at ArcGIS.com you'll need to get the new web map ID, go to the App item page, click Configure, and replace the old web map ID with the new one.  For apps that you are hosting on your own infrastructure, you'll need to make similar replacements in your app configuration files. 
 ###File-based content
