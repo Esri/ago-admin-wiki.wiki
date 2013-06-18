@@ -12,7 +12,7 @@ Next, we’ll look at situations where you need to move items into or out of an 
 * a public account and an organizational account (or vice versa)
 * two different public accounts
 
-Moving items in these situations will modify their URLs and unique IDs, which leads to some additional work to ensure the items are wired up correctly.
+There are currently (June 2013) no core tools for this.  Moving items in these situations require 3rd party tools/samples that will likely modify item URLs and unique IDs, and this leads to some additional work to ensure the copied items are wired up correctly.
 
 Items representing services, maps, and apps can be copied between accounts in any of the situations described above using the [ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html) sample app.  This is an unsupported sample app [developed by an Esri employee](http://blogs.esri.com/esri/arcgis/2013/06/05/arcgis-online-admin-tools-on-github/) that will copy certain types of content items between accounts.  But, as mentioned above, there are some additional steps you must go through to ensure your maps and apps continue to work.
 
