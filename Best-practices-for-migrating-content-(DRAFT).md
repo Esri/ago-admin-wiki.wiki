@@ -14,7 +14,6 @@ Next, we’ll look at situations where you need to move items into or out of an 
 
 Moving items in these situations will modify their URLs and unique IDs, which leads to some additional work to ensure the items are wired up correctly.
 
-##Tools and Methods
 Items representing services, maps, and apps can be copied between accounts in any of the situations described above using the [ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html) sample app.  This is an unsupported sample app [developed by an Esri employee](http://blogs.esri.com/esri/arcgis/2013/06/05/arcgis-online-admin-tools-on-github/) that will copy certain types of content items between accounts.  But, as mentioned above, there are some additional steps you must go through to ensure your maps and apps continue to work.
 ###Layers
 Several types of layers must be considered.  Layers that will migrate without any additional help include services from GIS server machines (which are simply registered URLs), WMSs, and feature collections (layers stored as part of the web map).  Services hosted on ArcGIS Online, however, will need to be republished from the source data.
