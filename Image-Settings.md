@@ -7,3 +7,6 @@
 * Large – 960 pixels wide x 470 pixels high
 
 _If the image is less than 470 pixels in height, then a gray box with rounded corners is automatically added to the bottom of the banner; for example, for an image 960 pixels wide x 400 pixels high._
+
+###Pop-ups
+* The optimal size for pop-up photos is 200 pixels wide x 150 pixels high
