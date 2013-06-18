@@ -6,27 +6,4 @@ Info on using [markdown tables](https://github.com/adam-p/markdown-here/wiki/Mar
 [[DRAFT - Best Practices for Migrating Content]]
 ***
 
-New Tools page layout?
-
-##Web-based Tools
-**[AGO Admin Tools](http://184.72.237.26/webSites/PH/agoAdminTools/)** - _For details about using this tool click the link, log in with your ArcGIS Online account and select a task.  Available tasks include:_
-* Change default map extent
-* Change URL key
-* Update server/service paths -- **New!!** (added 5 June 2013)
-
-**[ArcGIS Online Assistant](http://esri.github.io/ago-assistant/)** - _Copies items between orgs or portals.  This tool is on GitHub; contribute code, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
-
-**[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email.  Available actions include:_
-* Email members of a selected group
-* Email all the users of an ArcGIS Online subscription
-* Email all group owners
-
-##Python Tools
-**[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Online Organizations.  Sample tasks include:_
-* Create a spreadsheet of all users
-* Update web map layer URLs
-
-**[Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)** - _Adds an item.  Also supports the special case of adding a two-layer basemap item (i.e., basemap + reference layer, such as the "Imagery and Labels" basemap)._
-
-**PortalPy** - _Python library that helps with portal admin tasks._
-* coming soon?
+[[New Tools page layout (DRAFT)]]
