@@ -6,7 +6,7 @@ This is the easiest situation to handle since there are tools administrators can
 
 In this case the items remain within the same organization, which means all references and links between layers, maps, and apps are preserved.  Nothing else needs to be done, and everything continues to work as expected. 
 
-##Across Organizations or Public Accounts
+##Between Organizations or Public Accounts
 Next, we’ll look at situations where you need to move items into or out of an organization or between public accounts.  This includes transferring between:
 * accounts in two different organizations
 * a public account and an organizational account (or vice versa)
