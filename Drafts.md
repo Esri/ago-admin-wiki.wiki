@@ -1,6 +1,6 @@
-_This is a page where you can jot down notes/ideas that you haven't fully formed yet..._
+_This is a page where collaborators can start new pages and ideas that aren't fully baked.  You're welcome to look around, but things might be a little messy._
 
-* [[Best Practices for Migrating Content (DRAFT)]]
+* Best Practices for Migrating Content -- DONE!  Moved to [[Best Practices]].
 * [[New Tools page layout (DRAFT)]]
 
 ***
