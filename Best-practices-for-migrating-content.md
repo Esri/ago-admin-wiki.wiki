@@ -12,9 +12,9 @@ Next, we’ll look at situations where you need to move items into or out of an 
 * a public account and an organizational account (or vice versa)
 * two different public accounts
 
-One example of this is someone who has an existing public account that wants to join an organization and bring all their content.  However, often the username of the public account must be changed to comply with organization's standards or policies.  The procedure for the administrator to follow is [[here|Inviting Public Accounts into Organizations]].
+One example is someone who has an existing public account that wants to join an organization and bring all their content.  This is an easy situation since all of the content items are brought over in tact.  One wrinkle is that the username of the public account may not comply with organization's standards or policies.  The procedure for the administrator to follow in this situation is [[here|Inviting Public Accounts into Organizations]].
 
-There are currently (June 2013) no core tools for this.  Moving items in these situations require 3rd party tools/samples that will likely modify item URLs and unique IDs, and this leads to some additional work to ensure the copied items are wired up correctly.
+For the other situations where items must be transferred between accounts there are currently (June 2013) no core tools to do this.  Moving items in these situations require 3rd party tools/samples that will likely modify item URLs and unique IDs, and this leads to some additional work to ensure the copied items are wired up correctly.
 
 Items representing services, maps, and apps can be copied between accounts in any of the situations described above using the [ArcGIS Online Assistant](https://github.com/oevans/AGOadmin/wiki/Tools#arcgis-online-assistant) sample app.  This is an unsupported sample app [developed by an Esri employee](http://blogs.esri.com/esri/arcgis/2013/06/05/arcgis-online-admin-tools-on-github/) that will copy certain types of content items between accounts.  But, as mentioned above, there are some additional steps you must go through to ensure your maps and apps continue to work.
 
