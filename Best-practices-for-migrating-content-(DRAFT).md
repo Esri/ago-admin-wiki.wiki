@@ -22,6 +22,9 @@ _**If you write any tools to help with any of the migration tasks described belo
 Several types of layers must be considered.  Layers that will migrate without any additional help include services from GIS server machines and WMSs (which are simply registered URLs), and feature collections (layers stored as part of the web map).  Services hosted on ArcGIS Online, however, will need to be republished from the source data.
 ###Maps
 Web maps can be copied using the AGO Assistant tool, which will bring over any feature collections stored in the map, GIS server layers, and WMSs, as well as those layers' settings like pop-up configuration, symbols, layer names, visibility range, etc.  Web maps that contain hosted services must be modified to include the new services that you republished (see Layers section above) and you'll also need to reconfigure pop-ups, symbols, etc. on the new layers.  You can copy custom pop-up definitions between layers, but most settings will be reapplied manually.
+
+_**TIP: To quickly create a copy of a single map in a different organization, open any web map using an account in the destination organization and replace the webmap ID in the URL with that of the map you want to transfer, then Save As a new map.**_
+
 ###Apps
 App items can also be copied using AGO Assistant, however, the ID(s) of the underlying web map(s) will be different.  For apps hosted at ArcGIS.com you'll need to get the new web map ID, go to the App item page, click Configure, and replace the old web map ID with the new one.  For apps that you are hosting on your own infrastructure, you'll need to make similar replacements in your app configuration files. 
 ###File-based content
