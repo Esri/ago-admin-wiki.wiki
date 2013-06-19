@@ -1,4 +1,4 @@
 _More best practices are coming soon, so check back later._
 
 * [[Standards for organizing "My Content"]]
-* [[Migrating content between accounts]] - coming soon
+* [[Migrating content between accounts]]
