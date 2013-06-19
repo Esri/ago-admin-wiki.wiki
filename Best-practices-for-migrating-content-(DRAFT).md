@@ -12,6 +12,8 @@ Next, we’ll look at situations where you need to move items into or out of an 
 * a public account and an organizational account (or vice versa)
 * two different public accounts
 
+One example of this is someone who has an existing public account that wants to join an organization and bring all their content.  However, often the username of the public account must be changed to comply with organization's standards or policies.  The procedure for the administrator to follow is [[here|Inviting Public Accounts into Organizations]].
+
 There are currently (June 2013) no core tools for this.  Moving items in these situations require 3rd party tools/samples that will likely modify item URLs and unique IDs, and this leads to some additional work to ensure the copied items are wired up correctly.
 
 Items representing services, maps, and apps can be copied between accounts in any of the situations described above using the [ArcGIS Online Assistant](https://github.com/oevans/AGOadmin/wiki/Tools#arcgis-online-assistant) sample app.  This is an unsupported sample app [developed by an Esri employee](http://blogs.esri.com/esri/arcgis/2013/06/05/arcgis-online-admin-tools-on-github/) that will copy certain types of content items between accounts.  But, as mentioned above, there are some additional steps you must go through to ensure your maps and apps continue to work.
@@ -30,3 +32,9 @@ App items can also be copied using AGO Assistant, however, the ID(s) of the unde
 
 ###File-based content
 File sources like shapefiles, KML, and map and layer packages must be uploaded again to your destination account.
+
+##Workflows
+
+**Incorporating an existing public account into an organization account with a new username**
+
+Often you'll have people that have their own public accounts with content that you want to import into 
