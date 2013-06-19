@@ -1,4 +1,4 @@
-This workflow can be used when someone who has an existing public account that wants to join an organization and bring all their content.  However, often the username of the public account must be changed to comply with organization's standards or policies.  The procedure for the administrator to follow is:
+This workflow can be used when someone who has an existing public account that wants to join an organization and bring all their content, but their username must be changed to comply with the organization's standards or policies.  The procedure for the administrator to follow is:
 
 1. Send a new organizational invite the person with the public account, selecting the option to "Have invited users join using either their existing logins or by creating their own logins."
   * In the invitation message box, instruct this person to **accept the invitation using their public account.**  Upon accepting, the account and all content items will be made part of the organization (and will continue to work without having to update web map IDs, etc.)
