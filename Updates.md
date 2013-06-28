@@ -1,3 +1,4 @@
+* 2013 Jun 28 - Added a README file to the repo to point people to the wiki.
 * 2013 Jun 19 - Added [[Migrating Content Between Accounts]] and [[Inviting Public Accounts into Organizations]] to [[Best Practices]]
 * 2013 Jun 18 - Updated structure of [[Best Practices]] page to make room for more content
 * 2013 Jun 10 - Updated [AGO Admin Tools](https://github.com/oevans/AGOadmin/wiki/Tools#ago-admin-tools) to point to new [GitHub-hosted app](http://pholleran.github.io/agoAdminTools/index.html) and [GitHub repo](https://github.com/pholleran/agoAdminTools)
