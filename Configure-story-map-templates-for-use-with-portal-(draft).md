@@ -5,25 +5,27 @@ In order to be able to reference all photos and links in the story map, make sur
 In order to configure the template with a portal, please open the index.html file in a text editor.
 Navigate to the “header section” and look for links the reference css files pointing to arcgisonline. 
 
-For example: 
-`<link rel="stylesheet" type="text/css" href="http://serverapi.arcgisonline.com/jsapi/arcgis/3.2/js/esri/css/esri.css" />
+For example:
+
+<link rel="stylesheet" type="text/css" href="http://serverapi.arcgisonline.com/jsapi/arcgis/3.2/js/esri/css/esri.css" />
 <link rel="stylesheet" type="text/css" href="http://serverapi.arcgisonline.com/jsapi/arcgis/3.2/js/dojo/dijit/themes/claro/claro.css">
 <link rel="stylesheet" type="text/css" href="colorbox/colorbox.css">
-<link rel="stylesheet" type="text/css" href="css/style.css">`
+<link rel="stylesheet" type="text/css" href="css/style.css">
 
 Change the references to the portal of your choice:
-`<link rel="stylesheet" type="text/css" href="https://<Your Server Name Goes Here>/arcgis/home/js/esri/css/esri.css">
+
+<link rel="stylesheet" type="text/css" href="https://<Your Server Name Goes Here>/arcgis/home/js/esri/css/esri.css">
 <link rel="stylesheet" type="text/css" href="https:// <Your Server Name Goes Here>/arcgis/home/js/dojo/dijit/themes/claro/claro.css" />
 <link rel="stylesheet" type="text/css" href="colorbox/colorbox.css">
 <link rel="stylesheet" type="text/css" href="css/style.css">
-=====================================================================================
-==========================================================================================================================================================================
+===
+
 <script type="text/javascript" src="lib/jquery-1.7.2.min.js"></script>
 <script type="text/javascript" src="lib/common/helper_functions.js"></script>
 <script type="text/javascript">var djConfig = {parseOnLoad: true};</script>
 <script type="text/javascript" src="https:// <Your Server Name Goes Here>/arcgis/jsapi/jsapi"></script>
 <script type="text/javascript" src="colorbox/jquery.colorbox-min.js"></script>
-<script type="text/javascript" src="lib/jquery.animate-colors-min.js"></script>`
+<script type="text/javascript" src="lib/jquery.animate-colors-min.js"></script>
 
 and navigate to the “config section” of the file. 
 
