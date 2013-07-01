@@ -1,6 +1,8 @@
-Story map templates that are available for download at the [Storytelling with Maps site](http://storymaps.esri.com) are configured to use ArcGIS Online and must be re-configured if you wish to use them with an instance of Portal for ArcGIS.  This page described specific configuration that must be done to ensure the app template works with your Portal.  Be sure to read the readme.pdf file that comes with each story map app template to understand general configuration of each story map template.
+Story map templates that are available for download from the [Storytelling with Maps template gallery](http://storymaps.esri.com/templategallery/) are configured to use ArcGIS Online and must be re-configured if you wish to use them with an instance of Portal for ArcGIS.
 
-Note: To be able to reference all photos and links in the story map, make sure all your links reference locations within your firewall.
+This page describes the specific configuration that must be done to ensure the app template works with your Portal.  Be sure to read the readme.pdf file that comes with each story map app template to understand general configuration of each story map template.
+
+_Note: To be able to reference all photos and links in the story map, make sure all your links reference locations within your firewall._
 
 To configure the template with Portal for ArcGIS, open the index.html file in a text editor.
 
