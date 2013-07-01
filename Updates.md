@@ -1,3 +1,4 @@
+* 2013 Jul 1 - Added cycling banner to [[Home Page Tweaks]]
 * 2013 Jun 28 - Added a README file to the repo to point people to the wiki.
 * 2013 Jun 19 - Added [[Migrating Content Between Accounts]] and [[Inviting Public Accounts into Organizations]] to [[Best Practices]]
 * 2013 Jun 18 - Updated structure of [[Best Practices]] page to make room for more content
