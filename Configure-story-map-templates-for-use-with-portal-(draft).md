@@ -6,14 +6,12 @@ In order to configure the template with a portal, please open the index.html fil
 Navigate to the “header section” and look for links the reference css files pointing to arcgisonline. 
 
 For example:
-
 <link rel="stylesheet" type="text/css" href="http://serverapi.arcgisonline.com/jsapi/arcgis/3.2/js/esri/css/esri.css" />
 <link rel="stylesheet" type="text/css" href="http://serverapi.arcgisonline.com/jsapi/arcgis/3.2/js/dojo/dijit/themes/claro/claro.css">
 <link rel="stylesheet" type="text/css" href="colorbox/colorbox.css">
 <link rel="stylesheet" type="text/css" href="css/style.css">
 
 Change the references to the portal of your choice:
-
 <link rel="stylesheet" type="text/css" href="https://<Your Server Name Goes Here>/arcgis/home/js/esri/css/esri.css">
 <link rel="stylesheet" type="text/css" href="https:// <Your Server Name Goes Here>/arcgis/home/js/dojo/dijit/themes/claro/claro.css" />
 <link rel="stylesheet" type="text/css" href="colorbox/colorbox.css">
