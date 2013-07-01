@@ -2,7 +2,7 @@ _This is a page where collaborators can start new pages and ideas that aren't fu
 
 * Best Practices for Migrating Content -- **DONE** and moved to [[Best Practices]].
 * [[New Tools page layout (DRAFT)]]
-* [[Configure story map templates for use with Portal for ArcGIS (DRAFT)]]
+* [[Configure story map templates for Portal for ArcGIS (DRAFT)]]
 
 ***
 Notes/Info:
