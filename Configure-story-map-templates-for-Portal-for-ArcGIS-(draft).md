@@ -6,7 +6,7 @@ _Note: To be able to reference all photos and links in the story map, make sure 
 
 To configure the template with Portal for ArcGIS, open the index.html file in a text editor.
 
-1. Find the **HEADER section** of the index.html file (look for the <head> tag) and change the links to reference css files pointing to serverapi.arcgisonline.com.  Make the changes described [in this gist](https://gist.github.com/oevans/5902334).
+1. Find the **HEADER section** of the index.html file (look for the < head > tag) and change the links to reference css files pointing to serverapi.arcgisonline.com.  Make the changes described [in this gist](https://gist.github.com/oevans/5902334).
 2. In the **CONFIG section** of index.html and make the changes described [in this gist](https://gist.github.com/oevans/5902621).
 3. Find the  **init() function** and make the changes described [in this gist](https://gist.github.com/oevans/5902645).
 4. Place the folder which contains your modified story map app code into your web server and determine the URL.
