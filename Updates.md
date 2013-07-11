@@ -1,4 +1,4 @@
-_This page shows all the recent updates to this wiki.  Newest updates are at the top._
+_This page shows recent updates to this wiki.  Newest updates are at the top._
 
 * 2013 Jul 11 - Added Esri UK's PythonAGOLTools to [[Tools]].
 * 2013 Jul 01 - Added cycling banner tip to [[Home Page Tweaks]]
