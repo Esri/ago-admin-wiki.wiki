@@ -1,15 +1,15 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
-* 2013 Jul 15 - Redesigned [[Tools]] page to be more compact/easier to read.
+* 2013 Jul 15 - Redesigned [[Tools]] page to be more compact/easier to read
 * 2013 Jul 12 - Updated [ago-tools python module](https://github.com/oevans/AGOadmin/wiki/Tools#package-ago-tools) with addNewUsersToGroups function
-* 2013 Jul 11 - Added Esri UK's PythonAGOLTools and GroupID Finder to [[Tools]].
+* 2013 Jul 11 - Added Esri UK's PythonAGOLTools and GroupID Finder to [[Tools]]
 * 2013 Jul 01 - Added cycling banner tip to [[Home Page Tweaks]]
-* 2013 Jun 28 - Added a README file to the repo to point people to the wiki.
+* 2013 Jun 28 - Added a README file to the repo to point people to the wiki
 * 2013 Jun 19 - Added [[Migrating Content Between Accounts]] and [[Inviting Public Accounts into Organizations]] to [[Best Practices]]
 * 2013 Jun 18 - Updated structure of [[Best Practices]] page to make room for more content
 * 2013 Jun 10 - Updated [AGO Admin Tools](https://github.com/oevans/AGOadmin/wiki/Tools#ago-admin-tools) to point to new [GitHub-hosted app](http://pholleran.github.io/agoAdminTools/index.html) and [GitHub repo](https://github.com/pholleran/agoAdminTools)
 * 2013 Jun 10 - Now sorting updates on this page so recent changes are first
-* 2013 Jun 06 - Added code snippet for two-layer basemap used with [Add Item python script](https://github.com/oevans/AGOadmin/wiki/Tools#script-add-item).
+* 2013 Jun 06 - Added code snippet for two-layer basemap used with [Add Item python script](https://github.com/oevans/AGOadmin/wiki/Tools#script-add-item)
 * 2013 Jun 06 - Added [Home Page Photoshop template](Resources)
 * 2013 Jun 05 - [AGO Admin Tools web app](Tools#ago-admin-tools) added new task (Update server/service paths)
 * 2013 Jun 05 - AGO Admin wiki announced via [blog post](http://blogs.esri.com/esri/arcgis/2013/06/05/arcgis-online-admin-tools-on-github/)
