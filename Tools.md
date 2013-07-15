@@ -1,42 +1,32 @@
 ##Web-based tools
-### [ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html)
-_Copies items between accounts in different organizations or portals. The source code for this tool is on GitHub; contribute code, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
 
-### [AGO Admin Tools](http://pholleran.github.io/agoAdminTools/index.html)
-_For details on each task, log into the tool and select a task.  **The source code for this tool is now on GitHub** (added 2013 Jun 10); contribute code, log issues, or request enhancements [here](https://github.com/pholleran/agoAdminTools)._
+**[ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html)** - _Copies items between accounts in different organizations or portals. The source code for this tool is on GitHub; contribute code, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
+
+**[AGO Admin Tools](http://pholleran.github.io/agoAdminTools/index.html)** - _For details on each task, log into the tool and select a task.  **The source code for this tool is now on GitHub** (added 2013 Jun 10); contribute code, log issues, or request enhancements [here](https://github.com/pholleran/agoAdminTools)._
 * Update server/service paths -- **New!!** (added 5 Jun 2013)
 * Change default map extent
 * Change URL key
 
-### [Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)
-_Contact group members and owners by email. Available actions include:_
+**[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email. Available actions include:_
 * Email members of a selected group
 * Email all the users of an ArcGIS organization
 * Email all group owners
 
-### [GroupID Finder](http://developers.arcgis.com/en/javascript/samples/portal_getgroupamd/)
-_Does just what it's name implies._
+**[GroupID Finder](http://developers.arcgis.com/en/javascript/samples/portal_getgroupamd/)** - _Does just what it's name implies._
 
 ##Python tools
-### [Package: ago-tools](https://github.com/Esri/ago-tools)
-_Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
+**[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
 * Update web map layer URLs
 * Find new users and add them to a list of groups -- **New!!** (added 12 Jul 2013)
 
-### [Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)
-_Adds an item, such as a web map that will be used as a basemap.  This script can be used to add a two-layer basemap item (i.e., basemap + reference layer, like Esri's "Imagery and Labels" basemap) using [this code snippet](https://gist.github.com/oevans/471db96ba59f19252b4a)._
+**[Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)** - _Adds an item, such as a web map that will be used as a basemap.  This script can be used to add a two-layer basemap item (i.e., basemap + reference layer, like Esri's "Imagery and Labels" basemap) using [this code snippet](https://gist.github.com/oevans/471db96ba59f19252b4a)._
 
-### [AGOL Tools by Esri UK](https://github.com/EsriUK/PythonAGOLTools)
-_Scripts include:_
+**[AGOL Tools by Esri UK](https://github.com/EsriUK/PythonAGOLTools)** - _Scripts include:_
 * Overwrite an existing feature service
 * Batch publish MXDs to AGO as feature services and web maps
 
-### PortalPy
-_Python library that helps with portal admin tasks....coming soon_
+**PortalPy** - _Python library that helps with portal admin tasks....coming soon_
 
 ##Other Tools
-###[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)
-_Desktop add-in that enables batch registration of services from a GIS server to ArcGIS Online._
-
-***
+**[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)** - _Desktop add-in that enables batch registration of services from a GIS server to ArcGIS Online._
