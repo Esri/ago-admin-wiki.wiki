@@ -7,6 +7,19 @@ _Note: To be able to reference all photos and links in the story map, make sure 
 To configure the template with Portal for ArcGIS, open the index.html file in a text editor.
 
 1. Find the **HEADER section** of the index.html file (look for the < head > tag) and make the changes described [in this gist](https://gist.github.com/oevans/5902334).
+
+```
+<!-- Replace these lines -->
+<link rel="stylesheet" type="text/css" href="http://serverapi.arcgisonline.com/jsapi/arcgis/3.2/js/esri/css/esri.css" />
+<link rel="stylesheet" type="text/css" href="http://serverapi.arcgisonline.com/jsapi/arcgis/3.2/js/dojo/dijit/themes/claro/claro.css">
+<script type="text/javascript" src="http://serverapi.arcgisonline.com/jsapi/arcgis/?v=3.2"></script>
+
+<!-- With these lines -->
+<link rel="stylesheet" type="text/css" href="https://<YOUR WEB SERVER NAME HERE>/arcgis/home/js/esri/css/esri.css">
+<link rel="stylesheet" type="text/css" href="https://<YOUR WEB SERVER NAME HERE>/arcgis/home/js/dojo/dijit/themes/claro/claro.css" />
+<script type="text/javascript" src="https://<YOUR WEB SERVER NAME HERE>/arcgis/jsapi/jsapi"></script>
+```
+
 2. In the **CONFIG section** of index.html and make the changes described [in this gist](https://gist.github.com/oevans/5902621).
 3. Find the  **init() function** and make the changes described [in this gist](https://gist.github.com/oevans/5902645).
 4. Place the folder which contains your modified story map app code into your web server and determine the app's URL.
