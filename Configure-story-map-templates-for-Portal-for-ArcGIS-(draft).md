@@ -29,6 +29,24 @@ var SHARINGURL = "http://<YOUR WEB SERVER NAME HERE>/sharing/content/items" ;
 ```
 
 3. Find the  **init() function** and make the changes described [in this gist](https://gist.github.com/oevans/5902645).
+
+```
+function init() {
+  
+	if (!_jqueryReady) return;
+	if (!_dojoReady) return;
+	
+	esri.arcgis.utils.arcgisUrl = SHARINGURL;  // ***ADD THIS LINE***
+ 
+	if (getParameterByName("webmap") != "") {
+		WEBMAP_ID = getParameterByName("webmap");
+	} 
+
+...
+
+}
+```
+
 4. Place the folder which contains your modified story map app code into your web server and determine the app's URL.
 5. Create an application item in your portal using the URL from step #4 and add that item to your Portal's Application Templates Group.
 
