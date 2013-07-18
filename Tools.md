@@ -2,7 +2,7 @@
 
 **[ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html)** - _Copies items between accounts in different organizations or portals. The source code for this tool is on GitHub; contribute code, log issues, or request enhancements [here](https://github.com/Esri/ago-assistant)._
 
-**[AGO Admin Tools](http://pholleran.github.io/agoAdminTools/index.html)** - _For details on each task, log into the tool and select a task.  **The source code for this tool is now on GitHub** (added 2013 Jun 10); contribute code, log issues, or request enhancements [here](https://github.com/pholleran/agoAdminTools)._
+**[AGO Admin Tools](http://pholleran.github.io/agoAdminTools/index.html)** - _For details on each task, log into the tool and select a task.  The source code for this tool is on GitHub (added 2013 Jun 10); contribute code, log issues, or request enhancements [here](https://github.com/pholleran/agoAdminTools)._
 * Update server/service paths -- **New!!** (added 5 Jun 2013)
 * Change default map extent
 * Change URL key
