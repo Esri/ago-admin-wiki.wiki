@@ -1,5 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
+* 2013 Jul 18 - Added link to Service Publisher for 10.0 to [[Tools]]
 * 2013 Jul 18 - Added Multi-Portal Search to [[Tools]]
 * 2013 Jul 15 - Redesigned [[Tools]] page to be more compact/easier to read
 * 2013 Jul 12 - Updated [ago-tools python module](https://github.com/oevans/AGOadmin/wiki/Tools#package-ago-tools) with addNewUsersToGroups function
