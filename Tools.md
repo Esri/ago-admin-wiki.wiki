@@ -14,6 +14,8 @@
 
 **[GroupID Finder](http://developers.arcgis.com/en/javascript/samples/portal_getgroupamd/)** - _Does just what its name implies._
 
+**[Multi-Portal Search](http://ecaldwell.github.io/multi-portal-search/)** - _Searches up to three portals (including ArcGIS.com) for public items. Code available on GitHub [here](https://github.com/ecaldwell/multi-portal-search)._  -- **New!!** (added 18 Jul 2013)
+
 ##Python tools
 **[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
