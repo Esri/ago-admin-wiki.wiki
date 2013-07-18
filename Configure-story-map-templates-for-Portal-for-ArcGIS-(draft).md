@@ -21,6 +21,13 @@ To configure the template with Portal for ArcGIS, open the index.html file in a 
 ```
 
 2. In the **CONFIG section** of index.html and make the changes described [in this gist](https://gist.github.com/oevans/5902621).
+
+```
+/*In the config section, add the following line above the existing code */
+ 
+var SHARINGURL = "http://<YOUR WEB SERVER NAME HERE>/sharing/content/items" ;
+```
+
 3. Find the  **init() function** and make the changes described [in this gist](https://gist.github.com/oevans/5902645).
 4. Place the folder which contains your modified story map app code into your web server and determine the app's URL.
 5. Create an application item in your portal using the URL from step #4 and add that item to your Portal's Application Templates Group.
