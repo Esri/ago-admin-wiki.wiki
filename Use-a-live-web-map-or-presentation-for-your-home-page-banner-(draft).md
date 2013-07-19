@@ -1,4 +1,4 @@
-This technique embeds a live web map in the banner area of your organization's home page.  See this [example].  You can do this with a web map or a web map presentation (authored in ArcGIS Explorer Online) by following the steps below.
+_This technique embeds a live web map in the banner area of your organization's home page.  You can do this with a web map or a web map presentation (authored in ArcGIS Explorer Online) by following the steps below._
 
 1. My Organization > Edit Settings > Home Page tab > Banner section > select Custom design radio button
 1. Delete image and text in the Banner input box
@@ -10,7 +10,7 @@ This technique embeds a live web map in the banner area of your organization's h
 <embed height="470" src="http://www.arcgis.com/home/webmap/embedViewer.html?webmap=[WEBMAPID]" type="text/html" width="960"></embed>
 ```
 
-Adjust **height** attribute in the <embed> tag as needed.  Below are some good window heights to use in various situations:
+Adjust the **height** attribute in the <embed> tag as needed.  Below are some good window heights to use in various situations:
 * large presentation = 500
 * small presentation = 
 * large web map
