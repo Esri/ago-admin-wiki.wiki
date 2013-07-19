@@ -4,3 +4,4 @@ These tweaks and hacks let you modify the appearance/format of your ArcGIS Onlin
 * [Change font color for labels on featured items](https://gist.github.com/oevans/5568591)
 * [Remove "Make a Map" and "ArcGIS for Developers" links](https://gist.github.com/oevans/5568576)
 * [[Create a banner image that cycles]]
+* [[Use a live web map for your Home Page banner]] -- **NEW!** (added 2013 Jul 19)
