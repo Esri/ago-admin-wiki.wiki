@@ -10,8 +10,4 @@ _This technique embeds a live web map in the banner area of your organization's 
 <embed height="470" src="http://www.arcgis.com/home/webmap/embedViewer.html?webmap=[WEBMAPID]" type="text/html" width="960"></embed>
 ```
 
-Adjust the **height** attribute in the <embed> tag as needed.  Below are some good window heights to use in various situations:
-* large presentation = 500
-* small presentation = 
-* large web map
-* small web map
+Adjust the **height** attribute in the <embed> tag as needed; for example, if using a presentation height="510" works well.
