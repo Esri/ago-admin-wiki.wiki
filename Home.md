@@ -4,7 +4,7 @@ This wiki contains a collection of samples, hacks, tips, and resources for ArcGI
 
 _Many of the tips and tools here apply to organizational accounts hosted on **ArcGIS Online** as well as your own instances of **Portal for ArcGIS**._
 
-_**Some of these tips, tricks, and tools may use undocumented capabilities, which can change without warning. The code/tips provided here are only lightly tested and not supported, so proceed at your own risk and please test before using.**_
+_**Some of these tips, tricks, and tools may use undocumented capabilities, which can change without warning. The code/tips provided here are only lightly tested and supported only by the community, so proceed at your own risk and please test before using.**_
 ***
 And now, on to the good stuff...
 
