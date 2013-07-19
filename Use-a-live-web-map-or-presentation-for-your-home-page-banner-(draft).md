@@ -5,9 +5,7 @@ This technique embeds a live web map in the banner area of your organization's h
 ```
 
 Notes:
-Use the HTML <embed> tag.
-Provide embed code
-Adjust height as needed.
+Use the HTML <embed> tag, copy embed code (select map or presentation), adjust height as needed.
 
 Below are some good window heights to use in various situations
 * large presentation = 500
