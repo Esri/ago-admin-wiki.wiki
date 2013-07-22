@@ -1,4 +1,4 @@
-##Web-based tools
+##Web Apps
 
 **[ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html)** - _Copies items between accounts in different organizations or portals. The source code for this tool is on GitHub; contribute code, log issues or enhancements [here](https://github.com/Esri/ago-assistant)._
 
@@ -16,7 +16,7 @@
 
 **[Multi-Portal Search](http://ecaldwell.github.io/multi-portal-search/)** - **New!!** (added 18 Jul 2013) - _Searches for public items on up to three portals, including ArcGIS.com.  Also includes a handy [guide for advanced searches](https://github.com/ecaldwell/multi-portal-search/blob/master/search-cheat-sheet.md). Code available on GitHub [here](https://github.com/ecaldwell/multi-portal-search)._
 
-##Python tools
+##Python modules and scripts
 **[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
 * Update web map layer URLs
