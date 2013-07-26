@@ -22,7 +22,7 @@
 * Update web map layer URLs
 * Find new users and add them to a list of groups -- **New!!** (added 12 Jul 2013)
 * Move (migrate) all items between user accounts (single or batch) -- **New!!** (added 26 Jul 2013)
-  * The _**migrateAccounts**_ function is useful for migrating items in an organization that is transitioning from ArcGIS logins to Enterprise logins.
+  * The _**migrateAccounts**_ function is useful for an organization that is transitioning from ArcGIS logins to Enterprise logins.
 
 **[Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)** - _Adds an item, such as a web map that will be used as a basemap.  This script can be used to add a two-layer basemap item (i.e., basemap + reference layer, like Esri's "Imagery and Labels" basemap) using [this code snippet](https://gist.github.com/oevans/471db96ba59f19252b4a)._
 
