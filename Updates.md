@@ -1,6 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
-* 2013 Jul 26 - Added migrateAccount(s) functions to ago-Tools python module on [[Tools]]
+* 2013 Jul 26 - Added migrateAccount(s) functions to ago-Tools python package on [[Tools]]
 * 2013 Jul 22 - Added Multi-Portal Search's advanced search cheat sheet link to [[Tools]]
 * 2013 Jul 19 - Added live web map banner tip to [[Home Page Tweaks]]
 * 2013 Jul 18 - Added Multi-Portal Search and Service Publisher for 10.0 to [[Tools]]
