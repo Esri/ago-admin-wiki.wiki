@@ -15,18 +15,8 @@ _Links to helpful white papers, blog posts, and videos related to administration
 ###Security
 * [ArcGIS Online Security Overview](http://downloads2.esri.com/resources/enterprisegis/G53157_AGOL-SecurityOverview.pdf) (white paper)
 
-###For Developers
-_As and administrator, developers may come to you asking questions about how to use the ArcGIS Online/Portal API.  Here are some resources to help them._
-####Documentation
-* [ArcGIS for Developers](http://developers.arcgis.com)
-* [ArcGIS REST API](http://resources.arcgis.com/en/help/arcgis-rest-api/)
-
-####Tips and Tricks
-* [Converting ArcGIS epoch time to a standard date/time](https://gist.github.com/oevans/6093614)
-* See also the [[Tools]] page for python packages for admin scripters
-
 ### Home Page
-* Tips and templates
+* Tips and templates:
   * [Photoshop Template](http://www.arcgis.com/home/item.html?id=a8119e616b3848deae0a23adac18f0d0) -  PSD file for creating home page backgrounds and banners
   * [[Home page tweaks]] - modifying the home page appearance via HTML/CSS
 * [Home page banner redux](http://blogs.esri.com/esri/arcgis/2013/03/14/home-page-banner-redux/) - March 14, 2013
@@ -34,3 +24,11 @@ _As and administrator, developers may come to you asking questions about how to 
 * [Keep your ArcGIS Online organization organized with visual cues](http://blogs.esri.com/esri/arcgis/2013/01/06/keep-your-organization-organized-with-visual-cues/) - January 6, 2013
 * [Improving your organization’s home page graphics](http://blogs.esri.com/esri/arcgis/2012/09/27/home-page-graphics/) - September 27, 2012
 * [Create a great home page for your organization](http://blogs.esri.com/esri/arcgis/2012/09/27/home-page-graphics/) - June 20, 2012
+
+###For Developers
+_As and administrator, developers may come to you asking questions about how to use the ArcGIS Online/Portal API to develop apps.  Here are some resources to help them._
+* [ArcGIS for Developers](http://developers.arcgis.com)
+* [ArcGIS REST API](http://resources.arcgis.com/en/help/arcgis-rest-api/)
+* Tips and Tricks:
+  * [Converting ArcGIS epoch time to a standard date/time](https://gist.github.com/oevans/6093614)
+  * See also the [[Tools]] page for python packages for admin scripters
