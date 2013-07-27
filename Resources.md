@@ -31,4 +31,5 @@ _As and administrator, developers may come to you asking questions about how to 
 * [ArcGIS REST API](http://resources.arcgis.com/en/help/arcgis-rest-api/)
 * Tips and Tricks:
   * [Converting ArcGIS epoch time to a standard date/time](https://gist.github.com/oevans/6093614)
+  * [Examples: Making calls via python to the ArcGIS Online/Portal REST API](https://gist.github.com/oevans/6093745)
   * See also the [[Tools]] page for python packages for admin scripters
