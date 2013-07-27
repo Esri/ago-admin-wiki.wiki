@@ -24,3 +24,13 @@ _Links to helpful white papers, blog posts, and videos related to administration
 
 ###Security
 * [ArcGIS Online Security Overview](http://downloads2.esri.com/resources/enterprisegis/G53157_AGOL-SecurityOverview.pdf) (white paper)
+
+###For Developers
+_As and administrator, developers may come to you asking questions about how to use the ArcGIS Online/Portal API.  Here are some resources to help them._
+####Documentation
+* [ArcGIS for Developers](http://developers.arcgis.com)
+* [ArcGIS REST API](http://resources.arcgis.com/en/help/arcgis-rest-api/)
+
+####Tips and Tricks
+* [Converting ArcGIS epoch time to a standard date/time](https://gist.github.com/oevans/6093614)
+* See also the [[Tools]] page for python packages for admin scripters
