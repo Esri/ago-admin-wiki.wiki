@@ -1,9 +1,11 @@
 _Many users will never need to think about using more than one ArcGIS account.  However, there are some situations where you may need to copy maps or other items from one account to another.  This page describes these situations and the workflows that can help you move users' content where it needs to be._
 
 ##Between Accounts in the same Organization
-This is the easiest situation to handle since there are tools administrators can use at ArcGIS.com to move content items from one account to another.  This simply boils down to changing the owner on the existing items.  The help topic on [Managing items](http://resources.arcgis.com/en/help/main/10.1/#/Managing_items/01w100000048000000/) has the information needed to help the admin in this situation.
+This is the easiest situation to handle since there are tools administrators can use at ArcGIS.com to move content items from one account to another or adjust group ownership/membership.  This simply amounts to changing the owner on the existing items/groups.  The help topic on [Managing items](http://resources.arcgis.com/en/help/main/10.1/#/Managing_items/01w100000048000000/) has information needed to assist the admin in this situation.
 
-In this case the items remain within the same organization, which means all references and links between layers, maps, and apps are preserved.  Nothing else needs to be done, and everything continues to work as expected. 
+In this case the items remain within the same organization, which means all references and links between layers, maps, and apps are preserved, and everything continues to work as expected.  Group membership and ownership can also be adjusted using standard tools built into ArcGIS.com.
+
+When migrating many accounts and/or accounts with lots of folders or groups, it can be tedious using the built-in tools.  See the **agoTools python package** on the [[Tools]] page for scripts/code that can help migrate many accounts at once.
 
 ##Between Organizations or Public Accounts
 Next, we’ll look at situations where you need to move items into or out of an organization or between public accounts.  This includes transferring between:
