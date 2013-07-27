@@ -6,16 +6,6 @@ _Links to helpful white papers, blog posts, and videos related to administration
 * [Administering your ArcGIS Online Subscription](http://video.arcgis.com/watch/2296/administering-your-arcgis-online-subscription) (Dev Summit 2013 Tech Session)
 * [Configuring the ArcGIS Online website for an Organization](http://video.arcgis.com/watch/1339/configuring-the-arcgis-online-website-for-an-organization) (tutorial video)
 * [[Image settings]] - tips and reminders about images and thumbnails
-
-### Home Page
-* Tips and templates
-  * [Photoshop Template](http://www.arcgis.com/home/item.html?id=a8119e616b3848deae0a23adac18f0d0) -  PSD file for creating home page backgrounds and banners
-  * [[Home page tweaks]] - modifying the home page appearance via HTML/CSS
-* [Home page banner redux](http://blogs.esri.com/esri/arcgis/2013/03/14/home-page-banner-redux/) - March 14, 2013
-* [Background image tips for organization home sites](http://blogs.esri.com/esri/arcgis/2013/02/05/background-image-tips-for-organization-home-sites/) - February 5, 2013
-* [Keep your ArcGIS Online organization organized with visual cues](http://blogs.esri.com/esri/arcgis/2013/01/06/keep-your-organization-organized-with-visual-cues/) - January 6, 2013
-* [Improving your organization’s home page graphics](http://blogs.esri.com/esri/arcgis/2012/09/27/home-page-graphics/) - September 27, 2012
-* [Create a great home page for your organization](http://blogs.esri.com/esri/arcgis/2012/09/27/home-page-graphics/) - June 20, 2012
 	
 ### Publishing and sharing
 * [Updating ArcGIS.com Hosted Feature Services with Python](http://blogs.esri.com/esri/arcgis/2013/04/23/updating-arcgis-com-hosted-feature-services-with-python/) - April 23, 2013
@@ -34,3 +24,13 @@ _As and administrator, developers may come to you asking questions about how to 
 ####Tips and Tricks
 * [Converting ArcGIS epoch time to a standard date/time](https://gist.github.com/oevans/6093614)
 * See also the [[Tools]] page for python packages for admin scripters
+
+### Home Page
+* Tips and templates
+  * [Photoshop Template](http://www.arcgis.com/home/item.html?id=a8119e616b3848deae0a23adac18f0d0) -  PSD file for creating home page backgrounds and banners
+  * [[Home page tweaks]] - modifying the home page appearance via HTML/CSS
+* [Home page banner redux](http://blogs.esri.com/esri/arcgis/2013/03/14/home-page-banner-redux/) - March 14, 2013
+* [Background image tips for organization home sites](http://blogs.esri.com/esri/arcgis/2013/02/05/background-image-tips-for-organization-home-sites/) - February 5, 2013
+* [Keep your ArcGIS Online organization organized with visual cues](http://blogs.esri.com/esri/arcgis/2013/01/06/keep-your-organization-organized-with-visual-cues/) - January 6, 2013
+* [Improving your organization’s home page graphics](http://blogs.esri.com/esri/arcgis/2012/09/27/home-page-graphics/) - September 27, 2012
+* [Create a great home page for your organization](http://blogs.esri.com/esri/arcgis/2012/09/27/home-page-graphics/) - June 20, 2012
