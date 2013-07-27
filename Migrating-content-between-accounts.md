@@ -13,7 +13,7 @@ Next, we’ll look at situations where you need to move items into or out of an 
 * a public account and an organizational account (or vice versa)
 * two different public accounts
 
-One example is someone who has an existing public account that wants to join an organization and bring all their content.  This is an easy situation since all of the content items are brought over in tact.  One wrinkle is that the username of the public account may not comply with organization's standards or policies.  The procedure for the administrator to follow in this situation is [[here|Inviting Public Accounts into Organizations]].
+One example is _**someone who has an existing public account that wants to join an organization and bring all their content**_.  This is an easy situation since all of the content items are brought over in tact.  One wrinkle is that the username of the public account may not comply with organization's standards or policies.  The procedure for the administrator to follow in this situation is [[here|Inviting Public Accounts into Organizations]].
 
 For the other situations where items must be transferred between accounts there are currently (June 2013) no core tools to do this.  Moving items in these situations require 3rd party tools/samples that will likely modify item URLs and unique IDs, and this leads to some additional work to ensure the copied items are wired up correctly.
 
