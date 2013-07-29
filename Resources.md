@@ -26,7 +26,7 @@ _Links to helpful white papers, blog posts, and videos related to administration
 * [Create a great home page for your organization](http://blogs.esri.com/esri/arcgis/2012/09/27/home-page-graphics/) - June 20, 2012
 
 ###For Developers
-_As an administrator, developers may come to you asking questions about how to use the ArcGIS Online/Portal API to develop apps.  Here are some resources to help them._
+_As an administrator, developers may come to you asking questions about how to use the ArcGIS Online/Portal API to develop apps, or you may have skills in python or JavaScript that you want to use to automate or enhance the experience of administering your organization through writing scripts or web apps.  Here are some resources to help:_
 * [ArcGIS for Developers](http://developers.arcgis.com)
 * [ArcGIS REST API](http://resources.arcgis.com/en/help/arcgis-rest-api/)
 * Tips and Tricks:
