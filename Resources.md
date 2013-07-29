@@ -29,7 +29,7 @@ _Links to helpful white papers, blog posts, and videos related to administration
 _As an administrator, developers may come to you asking questions about how to use the ArcGIS Online/Portal API to develop apps, or you may have skills in python or JavaScript that you want to use to automate or enhance the experience of administering your organization through writing scripts or web apps.  Here are some resources to help:_
 * [ArcGIS for Developers](http://developers.arcgis.com)
 * [ArcGIS REST API](http://resources.arcgis.com/en/help/arcgis-rest-api/)
-* Tips and Tricks:
+* Code Examples/Samples:
   * [Converting ArcGIS epoch time to a standard date/time](https://gist.github.com/oevans/6093614)
-  * [Examples: Making calls via python to the ArcGIS Online/Portal REST API](https://gist.github.com/oevans/6093745)
+  * [Making calls via python to the ArcGIS Online/Portal REST API](https://gist.github.com/oevans/6093745)
   * See also the [[Tools]] page for python packages for admin scripters
