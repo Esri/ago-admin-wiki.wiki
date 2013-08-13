@@ -1,4 +1,4 @@
 **Contributing to this wiki**
-* If you have a suggestion or a request for a topic you'd like this wiki to cover, [submit your comment as an issue](https://github.com/oevans/AGOadmin/issues).
+* If you have a suggestion, question, correction, or request for a topic you'd like this wiki to cover, [submit your comment as an issue](https://github.com/oevans/AGOadmin/issues).
 * Contact [the owner](mailto:OEvans@esri.com) of this repo if you'd like to become a collaborator; we'd love to have your participation!
 * Collaborators, feel free to edit typos and fix formatting glitches that you see.  For larger additions, add your content to the Drafts page first and then move it to one of the main pages once it's mature.  If you haven't used Markdown before check out the [Markdown Syntax Guide](http://daringfireball.net/projects/markdown/syntax).
