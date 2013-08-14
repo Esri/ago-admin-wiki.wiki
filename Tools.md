@@ -3,9 +3,11 @@
 **[ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html)** - _Copies items between accounts in different organizations or portals, allows inspection of content, and shows user stats. The source code for this tool is on GitHub; contribute code, log issues or enhancements [here](https://github.com/Esri/ago-assistant)._
 
 **[AGO Admin Tools](http://pholleran.github.io/agoAdminTools/index.html)** - _For details on each task, log into the tool and select a task.  The source code for this tool is on GitHub [here](https://github.com/pholleran/agoAdminTools) (added 2013 Jun 10)._
-* Update server/service paths -- **New!!** (added 5 Jun 2013)
+
 * Change default map extent
 * Change URL key
+* Create multi-layer basemap - New! Added 08/13/13
+* Update server/service paths
 
 **[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email. Available actions include:_
 * Email members of a selected group
