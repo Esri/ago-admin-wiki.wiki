@@ -1,6 +1,12 @@
 ##Web Apps
 
-**[ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html)** - _Copies items between accounts in different organizations or portals, allows inspection of content, and shows user stats. The source code for this tool is on GitHub; contribute code, log issues or enhancements [here](https://github.com/Esri/ago-assistant)._
+**[ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html)** - _Adds capabilities for working with your ArcGIS Online or Portal for ArcGIS account and content. The source code for this tool is on GitHub; contribute code, log issues or enhancements [here](https://github.com/Esri/ago-assistant)._
+
+* Copy content between accounts in different organizations or Portals
+* Inspect (view the JSON) for your content
+* Update the URLs of Map Services and other layers in a Web Map
+* Update the URL of registered Map Services, Web Mapping Applications, etc
+* View user stats
 
 **[AGO Admin Tools](http://pholleran.github.io/agoAdminTools/index.html)** - _For details on each task, log into the tool and select a task.  The source code for this tool is on GitHub [here](https://github.com/pholleran/agoAdminTools) (added 2013 Jun 10)._
 
