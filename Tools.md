@@ -15,7 +15,7 @@
 * Create multi-layer basemap - New! Added 08/13/13
 * Update server/service paths
 
-**[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email. Available actions include:_
+**[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email. The source code for this tool is on GitHub [here](https://github.com/sirws/AGOLGroupEmailAndAdministrationTool) (added 2013 Sep 24). Available actions include:_
 * Email members of a selected group
 * Email all the users of an ArcGIS organization
 * Email all group owners
