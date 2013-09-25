@@ -19,6 +19,7 @@
 * Email members of a selected group
 * Email all the users of an ArcGIS organization
 * Email all group owners
+* Assign all org users to a group
 
 **[GroupID Finder](http://developers.arcgis.com/en/javascript/samples/portal_getgroupamd/)** - _Does just what its name implies._
 
