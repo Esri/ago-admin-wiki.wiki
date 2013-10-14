@@ -29,8 +29,8 @@
 **[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
 * Update web map layer URLs
-* Find new users and add them to a list of groups -- **New!!** (added 12 Jul 2013)
-* Move all items and transfer ownership and membership of groups between accounts, useful for transitioning to Enterprise logins -- **New!!** (added 26 Jul 2013)
+* Find new users and add them to a list of groups (added 12 Jul 2013)
+* Move all items and transfer ownership and membership of groups between accounts, useful for transitioning to Enterprise logins (added 26 Jul 2013)
 
 **[Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)** - _Adds an item, such as a web map that will be used as a basemap.  This script can be used to add a two-layer basemap item (i.e., basemap + reference layer, like Esri's "Imagery and Labels" basemap) using [this code snippet](https://gist.github.com/oevans/471db96ba59f19252b4a)._
 
