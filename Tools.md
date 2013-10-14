@@ -38,7 +38,7 @@
 * Overwrite an existing feature service
 * Batch publish MXDs to AGO as feature services and web maps
 
-**[agollib by Mark Lindburg @ University of Minnesota](https://github.com/mblindberg/agollib)** - _Monitors an ArcGIS Online subscription and dumps info to a CSV file for analysis (in Excel, for example)._
+**[agollib by Mark Lindburg @ University of Minnesota](https://github.com/mblindberg/agollib)** - _Monitors an ArcGIS Online subscription and dumps info to a CSV file for analysis (in Excel, for example)._  **New!!** (Added 14 Oct 2013)
 
 **PortalPy** - _Python library that helps with portal admin tasks....coming soon_
 
