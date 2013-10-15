@@ -9,4 +9,4 @@ _More best practices are coming soon, so check back later._
   * [[Inviting Public Accounts into Organizations]]
 
 ### Reporting
-_Coming soon...
+_Coming soon..._
