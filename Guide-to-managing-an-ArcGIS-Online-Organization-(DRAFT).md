@@ -21,7 +21,9 @@ This is covered in Quick Start guide, 7 steps, etc.
  * credits...monitor weekly/monthly credit usage, 
  * monitor usage statistics, provide information to admin staff and other stakeholders
 
-Admin Roles:
+=========================
+
+**Admin Roles**
 * **Lead Admin** - responsible party for all organizational admin, coordinates activities of admin staff (below) and delegates responsibility as needed
 * **User Manager(s)** - sends new invitations, retires user accounts as people leave
 * **Lead Editor** - ensures quality of item/group descriptions/thumbnails, sets standards/best practices for item/group descriptions/thumbnails
