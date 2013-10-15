@@ -3,6 +3,7 @@ Types of admin tasks:
 Setup (covered in Quick Start guide, 7 steps, etc.)
 
 Maintenance
+
 1. users...
   1. add new, remove old, migrate to enterprise logins
 2. items...
