@@ -1,6 +1,7 @@
 Types of admin tasks:
 
 Setup (covered in Quick Start guide, 7 steps, etc.)
+
 Maintenance
 1. users...
   1. add new, remove old, migrate to enterprise logins
@@ -12,6 +13,7 @@ Maintenance
   1. maintain current app templates in custom app group across releases
   2. maintain basemap group
   3. curate featured content/gallery groups (assign to other staff, if possible)
+
 Monitoring/reporting
  * credits...monitor weekly/monthly credit usage, 
  * monitor usage statistics, provide information to admin staff and other stakeholders
