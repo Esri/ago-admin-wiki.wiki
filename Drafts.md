@@ -2,6 +2,7 @@ _This is a page where collaborators can start new pages and ideas that aren't fu
 
 * [[Configure story map templates for Portal for ArcGIS (DRAFT)]]
 * [[Best practices for using groups (DRAFT)]]
+* [[Guide to managing an AGO organization]]
 
 
 ----- COMPLETED -----
