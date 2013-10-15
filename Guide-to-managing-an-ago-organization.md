@@ -17,9 +17,10 @@ Types of admin tasks:
 Admin Roles:
 * **Lead Admin** - responsible party for all organizational admin, coordinates activities of admin staff (below) and delegates responsibility as needed
 * **User Manager(s)** - sends new invitations, retires user accounts as people leave
+* **Lead Editor** - ensures quality of item/group descriptions/thumbnails, sets standards/best practices for item/group descriptions/thumbnails
+* **Group Manager(s)** - creates new organizational groups, sets standards/best practices for group usage and ownership
 * **Reporting Manager** - runs reports on system usage and credit consumption
 * **Tool Developer(s)/Scripter(s)** - uses and creates tools to help management of org
-* **Lead Editor** - ensures quality of item descriptions/thumbnails, sets standards
 * **Content Curator(s)** - discovers best new items via periodic searches, accepts submissions/suggestions, identifies needs
 * **Authorized Purchaser(s)** - approved to purchase more credits/users
 
