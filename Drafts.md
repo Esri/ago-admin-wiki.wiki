@@ -2,7 +2,7 @@ _This is a page where collaborators can start new pages and ideas that aren't fu
 
 * [[Configure story map templates for Portal for ArcGIS (DRAFT)]]
 * [[Guide to managing an ArcGIS Online Organization (DRAFT)]]
-* [[Best practices for using groups (DRAFT)]]
+* [[Best practices for using groups (DRAFT)]] - future...
 
 ----- COMPLETED -----
 * Best Practices for Migrating Content -- **DONE** and moved to [[Best Practices]]
