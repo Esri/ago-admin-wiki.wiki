@@ -1,6 +1,7 @@
 Types of admin tasks:
 
 **Setup**
+
 This is covered in Quick Start guide, 7 steps, etc.
 
 **Maintenance**
