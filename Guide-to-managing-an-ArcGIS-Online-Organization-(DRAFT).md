@@ -1,18 +1,19 @@
 Types of admin tasks:
- - setup (covered in Quick Start guide, 7 steps, etc.)
- - maintenance
-   - users...add new, remove old, migrate to enterprise logins
-   - content...
-      - remove old/unused (reminders to users, scripts to find old/unused items)
-      - transfer content from retired accounts
-      - transfer content when migrating to enterprise logins
-   - groups
-      - maintain current app templates in custom app group
-      - maintain basemap group
-      - curate featured content/gallery groups (assign to other staff, if possible)
- - monitoring/reporting
-   - credits...monitor weekly/monthly credit usage, 
-   - usage statistics
+1. setup (covered in Quick Start guide, 7 steps, etc.)
+2. maintenance
+  1. users...
+    * add new, remove old, migrate to enterprise logins
+  2. items...
+    * remove old/unused (reminders to users, scripts to find old/unused items)
+    * transfer content from retired accounts
+    * transfer content when migrating to enterprise logins
+   3. groups...
+    * maintain current app templates in custom app group across releases
+    * maintain basemap group
+    * curate featured content/gallery groups (assign to other staff, if possible)
+3. monitoring/reporting
+  * credits...monitor weekly/monthly credit usage, 
+  * monitor usage statistics, provide information to admin staff and other stakeholders
 
 Admin Roles:
 * **Lead Admin** - responsible party for all organizational admin, coordinates activities of admin staff (below) and delegates responsibility as needed
