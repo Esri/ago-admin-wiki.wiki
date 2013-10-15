@@ -12,4 +12,5 @@ _More best practices will be posted here in the future, so check back later._
 * Groups
 
 ### Reporting
-* _To be posted..._
+* System usage
+* Credit usage 
