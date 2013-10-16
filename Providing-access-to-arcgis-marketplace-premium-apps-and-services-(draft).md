@@ -1,3 +1,5 @@
+Some premium services may require special instructions, but the directions for accessing most premium services are below:
+
 1. Create one or more groups to provide access to premium services.
 2. Add users to each group as needed.
  * Administrators must adhere to license agreements regarding number of users that have access to the premium services.
@@ -7,6 +9,6 @@
  * Go to their Groups page > find the items in specific groups > Use the Open > "Add to map" or Open > "Add to new map" option, OR
  * In the map viewer Add > Search for Layers, then select the group with the premium services > search and add services
 
-For more information see these topics in the ArcGIS Marketplace help:
+_For more information see these topics in the ArcGIS Marketplace help:_
 * [Using apps and data](http://doc.arcgis.com/en/marketplace/consumer/use-apps-and-data.htm)
 * [Purchase workflow](http://doc.arcgis.com/en/marketplace/consumer/purchase-workflow.htm)
