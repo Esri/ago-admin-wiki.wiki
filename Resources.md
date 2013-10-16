@@ -1,11 +1,11 @@
 _Links to helpful white papers, blog posts, and videos related to administration of your ArcGIS Online organization are listed below.  To see all ArcGIS Online-related blog posts click [here](http://blogs.esri.com/esri/arcgis/category/arcgis-online/)._
 
-### General
+### Initial configuration and administration
 * [Quick Start Guide to ArcGIS Online](http://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online-organizations.pdf)
 * [Configuring and Administering an ArcGIS Online Subscription](http://training.esri.com/gateway/index.cfm?fa=catalog.webCourseDetail&courseid=2509) (free Training Seminar)
-* [Administering your ArcGIS Online Subscription](http://video.arcgis.com/watch/2296/administering-your-arcgis-online-subscription) (Dev Summit 2013 Tech Session)
 * [Configuring the ArcGIS Online website for an Organization](http://video.arcgis.com/watch/1339/configuring-the-arcgis-online-website-for-an-organization) (tutorial video)
 * [[Image settings]] - tips and reminders about images and thumbnails
+* [Administering your ArcGIS Online Subscription](http://video.arcgis.com/watch/2296/administering-your-arcgis-online-subscription) (Dev Summit 2013 Tech Session)
 	
 ### Publishing and sharing
 * [Updating ArcGIS.com Hosted Feature Services with Python](http://blogs.esri.com/esri/arcgis/2013/04/23/updating-arcgis-com-hosted-feature-services-with-python/) - April 23, 2013
