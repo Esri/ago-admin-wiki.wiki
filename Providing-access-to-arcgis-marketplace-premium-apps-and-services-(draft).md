@@ -6,7 +6,7 @@ Some premium services may require special instructions, but the directions for a
  * If all users are allowed to use the service you can use a tool like the [ArcGIS Online Group Tool](http://nwdemo3.esri.com/agoladmin/emailgroups.htm) to easily add all organizational users to your group.
 3. Share Marketplace items to these groups.
 4. Instruct people on how to use use the services.  They can either:
- * Go to their Groups page > find the items in specific groups > Use the Open > "Add to map" or Open > "Add to new map" option, OR
+ * Go to their Groups page > find the items in your Marketplace groups (created in step 1) > Use the Open > "Add to map" or Open > "Add to new map" option, OR
  * In the map viewer Add > Search for Layers, then select the group with the premium services > search and add services
 
 _For more information see these topics in the ArcGIS Marketplace help:_
