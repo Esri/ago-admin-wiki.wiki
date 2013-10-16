@@ -1,7 +1,7 @@
 _More best practices will be posted here in the future, so check back later._
 
-### Configuration/Setup
-* See links in the General section on the [[Resources]] page.
+### Configuration and Initial Setup
+* See links in the Configuration and Administration section on the [[Resources]] page.
 
 ### Maintenance
 * Items
