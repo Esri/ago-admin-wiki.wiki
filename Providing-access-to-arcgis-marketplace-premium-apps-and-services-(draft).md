@@ -7,7 +7,7 @@ Some premium services may require special instructions, but the directions for a
 3. Share Marketplace items to these groups.
 4. Instruct people on how to use use the services.  They can either:
  * Go to their Groups page > find the items in your Marketplace groups (created in step 1) > Use the Open > "Add to map" or Open > "Add to new map" option, OR
- * In the map viewer Add > Search for Layers, then select the group with the premium services > search and add services
+ * In the map viewer Add > Search for Layers > select the group with the premium services in the "In:" dropdown list > Search for and add services
 
 _For more information see these topics in the ArcGIS Marketplace help:_
 * [Using apps and data](http://doc.arcgis.com/en/marketplace/consumer/use-apps-and-data.htm)
