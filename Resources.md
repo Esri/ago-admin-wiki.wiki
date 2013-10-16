@@ -1,6 +1,6 @@
 _Links to helpful white papers, blog posts, and videos related to administration of your ArcGIS Online organization are listed below.  To see all ArcGIS Online-related blog posts click [here](http://blogs.esri.com/esri/arcgis/category/arcgis-online/)._
 
-### Initial configuration and administration
+### Configuration and administration
 * [Quick Start Guide to ArcGIS Online](http://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online-organizations.pdf)
 * [Configuring and Administering an ArcGIS Online Subscription](http://training.esri.com/gateway/index.cfm?fa=catalog.webCourseDetail&courseid=2509) (free Training Seminar)
 * [Configuring the ArcGIS Online website for an Organization](http://video.arcgis.com/watch/1339/configuring-the-arcgis-online-website-for-an-organization) (tutorial video)
