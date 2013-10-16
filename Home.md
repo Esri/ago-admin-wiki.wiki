@@ -1,4 +1,4 @@
-**Welcome to the ArcGIS Organization Administration wiki!**
+**Welcome to the ArcGIS Organization Administration wiki!**  _Click [here] for what's new._
 
 This wiki contains a collection of samples, hacks, tips, and resources for ArcGIS organization administrators.  It is maintained by Esri solution engineers and the Esri community as a place where anyone can find and share tools, experience, and knowledge.
 
