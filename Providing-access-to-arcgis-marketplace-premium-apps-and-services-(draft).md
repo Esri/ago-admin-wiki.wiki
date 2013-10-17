@@ -1,4 +1,4 @@
-Some premium services may require special instructions, but the directions for accessing most premium services are below:
+Some premium services may require special instructions, but the directions for accessing most premium services are:
 
 1. Create one or more groups to provide access to premium services.
 2. Add users to each group as needed.
