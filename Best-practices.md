@@ -6,6 +6,7 @@ _More best practices will be posted here in the future, so check back later._
 ### Maintenance
 * Items
   * [[Standards for organizing "My Content"]]
+  * Basemap-[[Creating a multi-layer basemap]]
 * Users
   * [[Migrating content between accounts]]
   * [[Inviting Public Accounts into Organizations]]
