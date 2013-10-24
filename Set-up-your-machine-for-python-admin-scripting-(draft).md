@@ -15,7 +15,7 @@ Now you can start downloading and using python modules.  Here's how you'd get st
  * _Windows - Start Menu > launch IDLE (Python GUI) or Python Command Line_
  * _Mac OSX - launch Terminal app > type `python`_
 1. At the Python prompt, type `from agoTools.admin import Admin`
-1. If you don't get an error, you have successfully set up your machine to user the Esri/ago-tools python library!
+1. If you don't get an error, you have successfully set up your machine to use this library!
  * _If you do get an error, check to see that your PYTHONPATH variable has the correct path to your agoTools folder, and recheck the other instructions above._
 
 Now you can try [this tutorial](https://gist.github.com/oevans/6128188) or the simple example below that gets the list of all users in your organization and then prints out the username of the first one. Type one line at a time and hit enter. In the first line, replace <username> with your ArcGIS Online administrative account username (note: do **not** replace username in the last line).
