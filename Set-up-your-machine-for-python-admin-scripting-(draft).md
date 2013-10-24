@@ -1,16 +1,43 @@
 First, you'll need to do a few things to set up your machine:
 
 1. Install Python (2.7.x) and an enhanced text editor like Notepad++ (Windows), TextWrangler (Mac), etc.
-2. Create a folder for your python files (e.g., c:\python)
- * Optionally, create subfolders for modules, scripts, working, etc.
-3. Add the path to the main folder you created in step #2 (e.g., c:\python) to the PYTHONPATH environment variable
- * See below for details on how to do this on Windows or Mac OSX
-4. Re-start your machine to apply the environment variable change
+1. Create a folder for your python files (e.g., c:\python)
+ * _Optionally, create subfolders for modules, scripts, working, etc._
+1. Add the path to the main folder you created in step #2 (e.g., c:\python) to the PYTHONPATH environment variable
+ * _See below for details on how to do this on Windows or Mac OSX_
+1. Re-start your machine to apply the environment variable change
 
-Now you can start downloading and using python modules.  Here's how you'd get started with the agoTools module:
+Now you can start downloading and using python modules.  Here's how you'd get started with the ago-tools module:
 
-5. Download agoTools python module to your modules directory
-5. 
+1. Download the [Esri\ago-tools python module](https://github.com/Esri/ago-tools) using the "Download ZIP" button in the right sidebar.
+1. Unzip the ago-tools-master.zip file to a location in c:\python and rename the unzipped folder to remove dashes (e.g., c:\python\modules\agoTools)
+1. Open a Python window
+ * _On Windows, launch IDLE (Python GUI) or the Python Command Line from the Start Menu_
+ * _On Mac OSX, launch the Terminal app and type `python`_
+1. At the Python prompt, type `from agoTools.admin import Admin`
+1. If you don't get an error, you have successfully set up your machine to user the Esri/ago-tools python library!
+ * _If you do get an error, check to see that your PYTHONPATH variable has the correct path to your agoTools folder, and recheck the other instructions above._
+
+Now you can try [this tutorial](https://gist.github.com/oevans/6128188) or the simple example below that gets the list of all users in your organization and then prints out the username of the first one. Type one line at a time and hit enter. In the first line, replace <username> with your ArcGIS Online administrative account username (note: do **not** replace username in the last line).
+
+```
+agoAdmin = Admin('<username>')
+users = agiAdmin.getUsers()
+user1 = users[0]
+print user1['username']
+```
+
+
+
+users = agoAdmin.getUsers()
+user1 = users[0]
+print user1['username']
+
+
+
+
+
+***
 
 **How to permanently add a path to PYTHONPATH environment variable**
 
