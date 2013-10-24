@@ -4,6 +4,7 @@ _This is a page where collaborators can start new pages and ideas that aren't fu
 * [[Guide to managing an ArcGIS Online Organization (DRAFT)]]
 * [[Providing access to ArcGIS Marketplace Premium Apps and Services (DRAFT)]]
 * [[Best practices for using groups (DRAFT)]] - future...
+* [[Set up your machine for python admin scripting (DRAFT)]]
 
 ----- COMPLETED -----
 * Best Practices for Migrating Content -- **DONE** and moved to [[Best Practices]]
