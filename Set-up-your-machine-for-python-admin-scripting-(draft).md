@@ -22,7 +22,7 @@ Now you can try [this tutorial](https://gist.github.com/oevans/6128188) or the s
 
 ```python
 agoAdmin = Admin('<username>')  # logs into your account and gets a token
-users = agoAdmin.getUsers()     # gets information about all users in your organization
+users = agoAdmin.getUsers()     # gets information on all users in your organization
 user1 = users[0]                # grabs information about the first user in the list
 print user1['username']         # prints the username of the first user
 ```
