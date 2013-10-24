@@ -12,8 +12,8 @@ Now you can start downloading and using python modules.  Here's how you'd get st
 1. Download the [Esri\ago-tools python module](https://github.com/Esri/ago-tools) using the "Download ZIP" button in the right sidebar.
 1. Unzip the ago-tools-master.zip file to a location in c:\python and rename the unzipped folder to remove dashes (e.g., c:\python\modules\agoTools)
 1. Open a Python window
- * _On Windows, launch IDLE (Python GUI) or the Python Command Line from the Start Menu_
- * _On Mac OSX, launch the Terminal app and type `python`_
+ * _Windows - Start Menu > launch IDLE (Python GUI) or the Python Command Line_
+ * _Mac OSX - launch Terminal app > type `python`_
 1. At the Python prompt, type `from agoTools.admin import Admin`
 1. If you don't get an error, you have successfully set up your machine to user the Esri/ago-tools python library!
  * _If you do get an error, check to see that your PYTHONPATH variable has the correct path to your agoTools folder, and recheck the other instructions above._
