@@ -1,7 +1,7 @@
 _More best practices will be posted here in the future, so check back later._
 
 ### Configuration and Initial Setup
-* See the Configuration [[Resources]].
+* See these [configuration resources](https://github.com/oevans/AGOadmin/wiki/Resources#configuration-and-administration).
 * Basemap: [[Creating a multi-layer basemap]]
 
 ### Maintenance
