@@ -1,7 +1,7 @@
 _More best practices will be posted here in the future, so check back later._
 
 ### Configuration and Initial Setup
-* See the Configuration and Administration [[Resources]].
+* See the Configuration [[Resources]].
 * Basemap: [[Creating a multi-layer basemap]]
 
 ### Maintenance
