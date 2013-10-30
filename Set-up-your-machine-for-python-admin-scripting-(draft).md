@@ -27,7 +27,11 @@ agoAdmin = Admin('<username>')  # logs into your account and gets a token
 users = agoAdmin.getUsers()     # gets information on all users in your organization
 user1 = users[0]                # grabs information about the first user in the list
 print user1['username']         # prints the username of the first user
+for user in users:              # loop through all users and...
+    print user['username']          # print username (indent this line by 4 spaces and hit <ENTER> twice to run)
 ```
+
+
 
 ***
 
