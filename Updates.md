@@ -1,5 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
+* 2013 Nov 01 - Added Seven Steps for Success with ArcGIS Online to [[Resources]]
 * 2013 Oct 25 - Transferred repo to Esri GitHub account (old URLs automatically redirect) and enhanced main repo page
 * 2013 Oct 15 - Added "Pull Hosted Features" script to [Tools](https://github.com/oevans/AGOadmin/wiki/Tools#python-modules-and-scripts)
 * 2013 Oct 14 - Added agollib (python library for monitoring and analyzing AGO subscriptions) to [Tools](https://github.com/oevans/AGOadmin/wiki/Tools#python-modules-and-scripts).  **Thanks to Mark Lindburg @ University of Minnesota.**
