@@ -2,6 +2,7 @@ _Links to helpful white papers, blog posts, and videos related to administration
 
 ### Configuration
 * [Quick Start Guide to ArcGIS Online](http://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online-organizations.pdf)
+* [Seven steps to success with ArcGIS Online](http://www.esri.com/esri-news/arcuser/summer-2013/~/media/files/pdfs/news/arcuser/0613/7steps.pdf) (ArcNews, Summer 2013)
 * [Configuring and Administering an ArcGIS Online Subscription](http://training.esri.com/gateway/index.cfm?fa=catalog.webCourseDetail&courseid=2509) (free Training Seminar)
 * [Configuring the ArcGIS Online website for an Organization](http://video.arcgis.com/watch/1339/configuring-the-arcgis-online-website-for-an-organization) (tutorial video)
 * [[Image settings]] - tips and reminders about images and thumbnails
