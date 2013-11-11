@@ -28,6 +28,9 @@ _This page has tools (web apps and python libraries/scripts) to help you adminis
 **[Multi-Portal Search](http://ecaldwell.github.io/multi-portal-search/)** - **New!!** (added 18 Jul 2013) - _Searches for public items on up to three portals, including ArcGIS.com.  Also includes a handy [guide for advanced searches](https://github.com/ecaldwell/multi-portal-search/blob/master/search-cheat-sheet.md). Code available on GitHub [here](https://github.com/ecaldwell/multi-portal-search)._
 
 ##Python modules and scripts
+
+_If you haven't used python on your machine yet, see these instructions on how to [[set up your machine for python admin scripting]]. (added 11 Nov 2013)_
+
 **[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
 * Update web map layer URLs
