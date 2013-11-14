@@ -32,8 +32,14 @@ _Also, here are some great general resources:_
 ###For Developers
 _As an administrator, developers may come to you asking questions about how to use the ArcGIS Online/Portal API to develop apps, or you may have skills in python or JavaScript that you want to use to automate or enhance the experience of administering your organization through writing scripts or web apps.  Here are some resources to help:_
 * [ArcGIS for Developers](http://developers.arcgis.com)
-* [ArcGIS REST API](http://resources.arcgis.com/en/help/arcgis-rest-api/)
-* Code Examples/Samples:
+  * [ArcGIS REST API Documentation](http://resources.arcgis.com/en/help/arcgis-rest-api/)
+    * [Working with Users, Groups, and Items](http://resources.arcgis.com/en/help/arcgis-rest-api/#/Working_with_users_groups_and_items/02r3000000mt000000/)
+    * [Administering ArcGIS Online Hosted Services](http://resources.arcgis.com/en/help/arcgis-rest-api/#/Administering_ArcGIS_Online_hosted_services/02r30000022t000000/)
+* Tools
+  * [Postman](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en) - Chrome browser extension for making/testing REST calls
+  * Enhanced text editors (free): [Notepad++](http://notepad-plus-plus.org) (Windows) | [TextWrangler](http://www.barebones.com/products/textwrangler/) (Mac)
+  * [GitHub client](https://help.github.com/articles/set-up-git) - manage and share your python code on GitHub
+* Code Examples/Samples
   * [Converting ArcGIS UNIX time to a standard readable date/time format](https://gist.github.com/oevans/6093614)
   * [Making calls via python to the ArcGIS Online/Portal REST API](https://gist.github.com/oevans/6093745)
   * See also the [[Tools]] page for python packages for admin scripters
