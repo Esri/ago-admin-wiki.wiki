@@ -6,4 +6,4 @@ These tweaks and hacks let you modify the appearance/format of your ArcGIS Onlin
 * [[Create a banner image that cycles]]
 * [[Use a live web map as your Home Page banner]] (added 2013 Jul 19)
 * [Change font colors for home page header/footer](https://gist.github.com/oevans/6190197) (added 2013 Aug 8)
-* [[Seamless home page image and background]] -- **NEW!** (added 2013 Nov 18)
+* [[Seamless home page and background image]] -- **NEW!** (added 2013 Nov 18)
