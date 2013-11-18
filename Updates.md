@@ -1,5 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
+* 2013 Nov 18 -- Added [[Seamless home page and background image]] to [[Home Page Tweaks]]
 * 2013 Nov 11 - Added instructions on how to [[set up your machine for python admin scripting]] to the [[Tools]] page
 * 2013 Nov 11 - Updated duplication bug in PullHostedFeatures script on [[Tools]] page
 * 2013 Nov 01 - Added Seven Steps for Success with ArcGIS Online to [[Resources]]
