@@ -1,9 +1,10 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
-* 2013 Nov 18 - Moved Home Page section under Configuration on [[Resources]] page
+* 2013 Dec 06 - Added Preparing to Implement AGO web course to [[Resources]]
+* 2013 Nov 18 - Moved Home Page section under Configuration on [[Resources]]
 * 2013 Nov 18 - Added [[Seamless home page and background image]] to [[Home Page Tweaks]]
 * 2013 Nov 11 - Added instructions on how to [[set up your machine for python admin scripting]] to the [[Tools]] page
-* 2013 Nov 11 - Updated duplication bug in PullHostedFeatures script on [[Tools]] page
+* 2013 Nov 11 - Updated duplication bug in PullHostedFeatures script on [[Tools]]
 * 2013 Nov 01 - Added Seven Steps for Success with ArcGIS Online to [[Resources]]
 * 2013 Oct 25 - Transferred repo to Esri GitHub account (old URLs automatically redirect) and enhanced main repo page
 * 2013 Oct 15 - Added "Pull Hosted Features" script to [Tools](https://github.com/oevans/AGOadmin/wiki/Tools#python-modules-and-scripts)
