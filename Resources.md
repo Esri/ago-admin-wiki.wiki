@@ -4,6 +4,7 @@ _Also, here are some great general resources:_
 [Blog](http://blogs.esri.com/esri/arcgis/category/arcgis-online/) | [Training](http://training.esri.com/gateway/index.cfm?fa=main.arcgisonlinetraining) | [Help/Documentation](http://resources.arcgis.com/en/help/arcgisonline/index.html#//010q00000002000000)
 
 ### Configuration
+* [Preparing to Implement ArcGIS Online](http://training.esri.com/gateway/index.cfm?fa=catalog.webCourseDetail&courseid=2580) (free Training Course)
 * [Quick Start Guide to ArcGIS Online](http://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online-organizations.pdf)
 * [Seven steps to success with ArcGIS Online](http://www.esri.com/esri-news/arcuser/summer-2013/~/media/files/pdfs/news/arcuser/0613/7steps.pdf) (ArcNews, Summer 2013)
 * [Configuring and Administering an ArcGIS Online Subscription](http://training.esri.com/gateway/index.cfm?fa=catalog.webCourseDetail&courseid=2509) (free Training Seminar)
