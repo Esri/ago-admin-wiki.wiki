@@ -7,7 +7,6 @@ First, you'll need to do a few things to set up your machine:
  * _Optionally, create subfolders for modules, scripts, working, etc._
 1. Add the path of the folder you created in step #2 (e.g., c:\python) to the PYTHONPATH environment variable
  * _See below for details on how to do this on Windows or Mac OSX_
-1. Re-start your machine to apply the environment variable change
 
 Now you can start downloading and using python modules.  Here's how you'd get started with the ago-tools module:
 
