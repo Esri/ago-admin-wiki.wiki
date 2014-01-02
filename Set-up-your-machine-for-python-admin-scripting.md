@@ -2,7 +2,7 @@ First, you'll need to do a few things to set up your machine:
 
 1. Install Python (2.7.x) and an enhanced text editor
  * _Python is installed as part of the ArcGIS for Desktop install on Windows, and it's pre-installed on Mac OSX.  Otherwise, you'll have to download and install it yourself._
- * _Recommended (free) text editors are Notepad++ (Windows) or TextWrangler (Mac)_
+ * _Recommended (free) text editors are Notepad++ (Windows) or TextWrangler (Mac)_, but there are many other good free/paid editors available.
 1. Create a folder for your python files (e.g., c:\python)
  * _Optionally, create subfolders for modules, scripts, working, etc._
 1. Add the path of the folder you created in step #2 (e.g., c:\python) to the PYTHONPATH environment variable
@@ -47,6 +47,7 @@ _Windows_
 3. Under System Variables Add... (or Edit... if PYTHONPATH already exists)
  * Variable name: PYTHONPATH
  * Variable value: [add your path here, e.g., c:\Python\Modules]
+4. Restart your machine
 
 _Mac_
 
