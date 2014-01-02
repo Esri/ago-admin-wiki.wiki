@@ -1,7 +1,7 @@
 Some premium services may require special instructions, but the directions for accessing most premium services are:
 
 1. Create one or more groups to provide access to premium services
- * Multiple groups may be needed to provide different sets of people access to different sets of services
+ * Multiple groups are needed if you need to provide different sets of people access to different sets of services
 2. Add users to each group as needed
  * Administrators are responsible for adhering to license agreements regarding number of users that have access to premium services
  * If all users are permitted to use the service(s) you can use a tool like the [ArcGIS Online Group Tool](http://nwdemo3.esri.com/agoladmin/emailgroups.htm) to easily add all organizational users to your group(s).
