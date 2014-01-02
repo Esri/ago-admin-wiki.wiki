@@ -20,10 +20,10 @@ Now you can start downloading and using python modules.  Here's how you'd get st
 1. If you don't get an error, you have successfully set up your machine to use this library!
  * _If you do get an error, check to see that your PYTHONPATH variable has the correct path to your agoTools folder, and recheck the other instructions above._
 
-Now you can try the simple example below that gets the list of all users in your organization and then prints out the username of the first one. Type one line at a time and hit ENTER (no need to type comments -- the # and what follows). In the first line, replace < username > with your ArcGIS Online administrative account username (but do **not** replace username in the last line).
+Now you can try the simple example below that gets the list of all users in your organization and then prints out the username of the first one. Type one line at a time at your python prompt and hit ENTER (no need to type comments -- the # and what follows). In the first line, replace < your_admin_username > with your ArcGIS Online administrative account username (but do **not** replace username in the other lines).
 
 ```python
-agoAdmin = Admin('<username>')  # logs into your account and gets a token
+agoAdmin = Admin('<your_admin_username>')  # logs into your account and gets a token
 users = agoAdmin.getUsers()     # gets information on all users in your organization
 user1 = users[0]                # grabs information about the first user in the list
 print user1['username']         # prints the username of the first user
@@ -31,7 +31,7 @@ print user1['username']         # prints the username of the first user
 # set up a loop to print all usernames
 # indent the second line by 4 spaces and hit <ENTER> twice to run the loop
 for user in users:              # loop through all users and...
-    print user['username']          # print username 
+    print user['username']          # print each username 
 ```
 
 
