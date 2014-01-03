@@ -45,7 +45,7 @@ _If you haven't used python on your machine yet, see these instructions on how t
 
 **[agollib by Mark Lindburg @ University of Minnesota](https://github.com/mblindberg/agollib)** - _Monitors an ArcGIS Online subscription and dumps info to a CSV file for analysis (in Excel, for example)._  **New!!** (Added 14 Oct 2013)
 
-**[Pull Hosted Features script](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ **New!!** (Added 15 Oct 2013)
+**[Pull Hosted Features script](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ (Added 15 Oct 2013, **Updated 03 Jan 2014**)
 
 **PortalPy** - _Python library that helps with portal admin tasks....coming soon_
 
