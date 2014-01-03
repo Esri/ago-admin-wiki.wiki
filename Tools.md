@@ -10,14 +10,14 @@ _This page has tools (web apps and python libraries/scripts) to help you adminis
 * Update the URL of registered Map Services, Web Mapping Applications, etc
 * View user stats
 
-**[AGO Admin Tools](http://pholleran.github.io/agoAdminTools/index.html)** - _For details on each task, log into the tool and select a task.  The source code for this tool is on GitHub [here](https://github.com/pholleran/agoAdminTools) (added 2013 Jun 10)._
+**[AGO Admin Tools](http://pholleran.github.io/agoAdminTools/index.html)** - _For details on each task, log into the tool and select a task.  The source code for this tool is on GitHub [here](https://github.com/pholleran/agoAdminTools) (added 10 Jun 2013)._
 
 * Change default map extent
 * Change URL key
-* Create multi-layer basemap - New! Added 08/13/13
+* Create multi-layer basemap (added 13 Aug 2013)
 * Update server/service paths
 
-**[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email. The source code for this tool is on GitHub [here](https://github.com/sirws/AGOLGroupEmailAndAdministrationTool) (added 2013 Sep 24). Available actions include:_
+**[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email. The source code for this tool is on GitHub [here](https://github.com/sirws/AGOLGroupEmailAndAdministrationTool) (added 24 Sep 2013). Available actions include:_
 * Email members of a selected group
 * Email all the users of an ArcGIS organization
 * Email all group owners
@@ -25,7 +25,7 @@ _This page has tools (web apps and python libraries/scripts) to help you adminis
 
 **[GroupID Finder](http://developers.arcgis.com/en/javascript/samples/portal_getgroupamd/)** - _Does just what its name implies._
 
-**[Multi-Portal Search](http://ecaldwell.github.io/multi-portal-search/)** - **New!!** (added 18 Jul 2013) - _Searches for public items on up to three portals, including ArcGIS.com.  Also includes a handy [guide for advanced searches](https://github.com/ecaldwell/multi-portal-search/blob/master/search-cheat-sheet.md). Code available on GitHub [here](https://github.com/ecaldwell/multi-portal-search)._
+**[Multi-Portal Search](http://ecaldwell.github.io/multi-portal-search/)** - (added 18 Jul 2013) - _Searches for public items on up to three portals, including ArcGIS.com.  Also includes a handy [guide for advanced searches](https://github.com/ecaldwell/multi-portal-search/blob/master/search-cheat-sheet.md). Code available on GitHub [here](https://github.com/ecaldwell/multi-portal-search)._
 
 ##Python modules and scripts
 
@@ -43,13 +43,13 @@ _If you haven't used python on your machine yet, see these instructions on how t
 * Overwrite an existing feature service
 * Batch publish MXDs to AGO as feature services and web maps
 
-**[agollib by Mark Lindburg @ University of Minnesota](https://github.com/mblindberg/agollib)** - _Monitors an ArcGIS Online subscription and dumps info to a CSV file for analysis (in Excel, for example)._  **New!!** (Added 14 Oct 2013)
+**[agollib by Mark Lindburg @ University of Minnesota](https://github.com/mblindberg/agollib)** - _Monitors an ArcGIS Online subscription and dumps info to a CSV file for analysis (in Excel, for example)._ (added 14 Oct 2013)
 
-**[Pull Hosted Features script](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ (Added 15 Oct 2013, **Updated 03 Jan 2014**)
+**[Pull Hosted Features script](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ (added 15 Oct 2013, **updated 03 Jan 2014**)
 
 **PortalPy** - _Python library that helps with portal admin tasks....coming soon_
 
 ##Other Tools
 **[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)** - _Desktop add-in that enables batch registration of services from a GIS server to ArcGIS Online.  This should also work for 10.2. There is also a 10.0 version available [here](http://blogs.esri.com/esri/apl/2010/12/11/arcgis-online-service-publisher/)._
 
-**[C# samples for developers](https://github.com/ECain)** - _C# samples for developers working with ArcGIS Online/Portal API.  Samples include geocoding, routing, IP address location, feature service creation, aggregation, and more._
+**[C# samples for developers](https://github.com/ECain)** - _C# samples for developers working with ArcGIS Online/Portal API.  Samples include geocoding, routing, IP address location, feature service creation, aggregation, and more._ **New!!** (added 03 Jan 2014)
