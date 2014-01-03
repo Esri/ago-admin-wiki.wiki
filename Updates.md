@@ -1,6 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
-* 2014 Jan 03 - Added Edan Cain's C# samples to [Tools](https://github.com/Esri/ago-admin-wiki/Tools#other-tools)
+* 2014 Jan 03 - Added Edan Cain's C# samples to [Tools](https://github.com/Esri/ago-admin-wiki/wiki/Tools#other-tools)
 * 2013 Dec 06 - Added Preparing to Implement AGO web course to [[Resources]]
 * 2013 Nov 18 - Moved Home Page section under Configuration on [[Resources]]
 * 2013 Nov 18 - Added [[Seamless home page and background image]] to [[Home Page Tweaks]]
