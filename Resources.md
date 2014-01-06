@@ -30,7 +30,8 @@ _Also, here are some great general resources:_
 ###Security
 * [ArcGIS Online Security Overview](http://downloads2.esri.com/resources/enterprisegis/G53157_AGOL-SecurityOverview.pdf)
   * Short white paper for executives, GIS managers, GIS staff
-* [ArcGIS Online Cloud Security Alliance (CSA) Cloud Controls Matrix (CCM) Answers] (http://downloads.esri.com/resources/enterprisegis/AGOL_CSA_CCM.pdf) (**New!!** - added 06 Jan 2014)
+* [ArcGIS Online Cloud Security Alliance (CSA) Cloud Controls Matrix (CCM) Answers] (http://downloads.esri.com/resources/enterprisegis/AGOL_CSA_CCM.pdf)
+  * **New!!** - added 06 Jan 2014
   * Detailed security information for IT staff and security personnel
 
 ###For Developers
