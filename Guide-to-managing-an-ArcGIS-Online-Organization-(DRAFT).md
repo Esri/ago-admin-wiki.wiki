@@ -21,6 +21,8 @@ This is covered in Quick Start guide, 7 steps for success, etc.
   3. maintain current app templates in organization's app group across releases
   4. maintain "featured groups" list
 
+=========================
+
 **Monitoring/reporting**
  * credits...monitor weekly/monthly credit usage, determine when additional credits are needed
  * monitor usage statistics, provide information to admin staff and other stakeholders
