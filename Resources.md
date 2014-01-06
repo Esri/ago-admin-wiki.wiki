@@ -31,8 +31,9 @@ _Also, here are some great general resources:_
 * [ArcGIS Online Security Overview](http://downloads2.esri.com/resources/enterprisegis/G53157_AGOL-SecurityOverview.pdf)
   * Short white paper for executives, GIS managers, GIS staff
 * [ArcGIS Online Cloud Security Alliance (CSA) Cloud Controls Matrix (CCM) Answers] (http://downloads.esri.com/resources/enterprisegis/AGOL_CSA_CCM.pdf)
-  * **New!!** - added 06 Jan 2014
   * Detailed security information for IT staff and security personnel
+* [ArcGIS Online Service Level Agreement (SLA)](http://www.esri.com/~/media/Files/Pdfs/legal/pdfs/g-632-agol-service-level.pdf)
+  * Formal statement of service availability
 
 ###For Developers
 _As an administrator, developers may come to you asking questions about how to use the ArcGIS Online/Portal API to develop apps, or you may have skills in python or JavaScript that you want to use to automate or enhance the experience of administering your organization through writing scripts or web apps.  Here are some resources to help:_
