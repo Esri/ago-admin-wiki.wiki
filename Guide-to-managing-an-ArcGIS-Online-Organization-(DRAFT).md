@@ -2,23 +2,27 @@ Types of admin tasks:
 
 **Setup**
 
-This is covered in Quick Start guide, 7 steps, etc.
+This is covered in Quick Start guide, 7 steps for success, etc.
 
 **Maintenance**
 
 1. users...
-  1. add new, remove old, migrate to enterprise logins
+  1. add new (as needed)
+  2. remove old (periodically -- weekly? monthly? part of exit interview process?)
+  3. migrate to enterprise logins
+  4. request/requisition additional user accounts when required
 2. items...
-  1. remove old/unused (reminders to users, scripts to find old/unused items)
-  2. transfer content from retired accounts
-  3. transfer content when migrating to enterprise logins
+  1. remove old/unused items (periodic reminders to users, scripts to find old/unused items)
+  2. transfer items from retired accounts
+  3. transfer items when migrating to enterprise logins
 3. groups...
-  1. maintain current app templates in custom app group across releases
-  2. maintain basemap group
-  3. curate featured content/gallery groups (assign to other staff, if possible)
+  1. curate featured content/gallery groups (assign to other staff, if possible)
+  2. maintain organization's basemap group
+  3. maintain current app templates in organization's app group across releases
+  4. maintain "featured groups" list
 
 **Monitoring/reporting**
- * credits...monitor weekly/monthly credit usage, 
+ * credits...monitor weekly/monthly credit usage, determine when additional credits are needed
  * monitor usage statistics, provide information to admin staff and other stakeholders
 
 =========================
