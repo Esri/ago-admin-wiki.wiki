@@ -39,4 +39,6 @@ This is covered in Quick Start guide, 7 steps for success, etc.
 * **Content Curator(s)** - discovers best new items via periodic searches, accepts submissions/suggestions, identifies needs
 * **Authorized Purchaser(s)** - approved to purchase more credits/users
 
+=========================
+
 Inspiration/Task...It would be great to complement these [python scripts] with a brief guide to managing an ArcGIS Online implementation. In that story you could illustrate how to really leverage these tools. Is this something you could put together and share? Maybe others that follow your posts could also help...
