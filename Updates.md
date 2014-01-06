@@ -1,6 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
-* 2013 Jan 06 - Added Cloud Security Alliance Cloud Control Measures Answers to [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#security) 
+* 2013 Jan 06 - Added Cloud Security Alliance Cloud Control Measures Answers and Service Level Agreement (SLA) to [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#security) 
 * 2014 Jan 03 - Updated/improved PullHostedFeatures script on [Tools](https://github.com/Esri/ago-admin-wiki/wiki/Tools#python-modules-and-scripts)
 * 2014 Jan 03 - Added Edan Cain's C# samples to [Tools](https://github.com/Esri/ago-admin-wiki/wiki/Tools#other-tools)
 * 2013 Dec 06 - Added Preparing to Implement AGO web course to [[Resources]]
