@@ -23,7 +23,7 @@ _The list below describes the critical administrative roles that must be filled 
 
 **Maintenance Tasks**
 
-_The main components of an ArcGIS Organization are **users, items, and groups**.  For each of these components there are several maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for the members.  These maintenance tasks also improve the security of your organization and help you get the most value for your service credits.  The list below lists some of the most important tasks and also indicates what python scripts/samples are available to help with these tasks in our [ago-tools python library on GitHub](https://github.com/Esri/ago-tools)._
+_The main components of an ArcGIS Organization are **users, items, and groups**.  For each of these components there are maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for the members.  These maintenance tasks also improve the security of your organization and help you get the most value for your service credits.  The list below also indicates what python scripts/samples are available to help with these tasks in our [ago-tools python library on GitHub](https://github.com/Esri/ago-tools)._
 
 1. users...
   1. add new (as needed)
@@ -62,7 +62,7 @@ _The main components of an ArcGIS Organization are **users, items, and groups**.
     * SCRIPT - Create User List CSV (include and/or filter by last login date or disabled status)
     * SCRIPT - Search All User Items (change to filter by date)
   * Credit Usage
-    * _Excessive or wasteful use of credits will be defined differently for each organization.  Even heavy use of a cloud service often offers the best value. Look to identify usage that is not mission critical, duplicates effort, or uses services that are not needed rather than simply targeting all instances of heavy credit use._
+    * _Excessive or wasteful use of credits will be defined differently for each organization.  Even heavy use of a cloud service often offers the best value. Rather than simply targeting all instances of heavy credit use as excessive, look to identify usage that is not mission critical, duplicates effort or is redundant, or uses services/data that are also available locally._
     * monitor credit usage weekly/monthly
     * determine when additional credits are needed
     * identify/investigate excessive or wasteful use of credits (and evaluate/suggest possible alternate solutions for unjustified usage).
