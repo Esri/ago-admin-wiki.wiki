@@ -8,12 +8,17 @@ This is covered in Quick Start guide, 7 steps for success, etc.
 
 1. users...
   1. add new (as needed)
+    * SCRIPT - Add New Users to Groups sample
   2. remove old (weekly? monthly? part of exit interview process?)
+    * SCRIPT - Create User List CSV (include and/or filter by last login date or disabled status)
   3. migrate to enterprise logins
+    * SCRIPT - Migrate Account(s) sample
   4. request/requisition additional user accounts when required
 2. items...
-  1. remove old/unused items (periodic reminders to users, scripts to find old/unused items)
+  1. find/remove old/unused items (periodic reminders to users)
+    * SCRIPT - Search All User Items (change to filter by date)
   2. transfer items from retired accounts
+    * SCRIPT - Migrate Account sample
   3. transfer items when migrating to enterprise logins
 3. groups...
   1. curate featured content/gallery groups (assign to other staff, if possible)
