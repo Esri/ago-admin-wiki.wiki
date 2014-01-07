@@ -2,7 +2,7 @@
 
 _Click [here](https://github.com/oevans/AGOadmin/wiki/Updates) for what's new._
 
-This wiki contains a collection of samples, hacks, tips, and resources for ArcGIS organization administrators.  It is maintained by Esri solution engineers and the Esri community as a place where anyone can find and share tools, experience, and knowledge.
+This wiki contains a collection of samples, hacks, tips, and resources for ArcGIS Organization administrators.  It is maintained by Esri solution engineers and the Esri community as a place where anyone can find and share tools, experience, and knowledge.
 
 Many of the tips and tools here are helpful not only for administration of organizational accounts hosted on **ArcGIS Online** but also for managing your own instances of **Portal for ArcGIS**.
 
