@@ -2,11 +2,11 @@ _This is a page where collaborators can start new pages and ideas that aren't fu
 
 * [[Guide to managing an ArcGIS Online Organization (DRAFT)]]
 * [[Providing access to ArcGIS Marketplace Premium Apps and Services (DRAFT)]]
-* [[Best practices for using groups (DRAFT)]] - future...
 * [[Schedule python scripts to run unattended (DRAFT)]] - future...
 
 ----- COMPLETED -----
-* [[Seamless home page and background image]] -- moved to [[Home Page Tweaks]]
+* Best practices for using groups - published as blog post and added to [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#publishing-and-sharing)
+* Seamless home page and background image -- moved to [[Home Page Tweaks]]
 * [[Configure story map templates for Portal for ArcGIS (DRAFT)]] -- not needed for new templates
 * Set up your machine for python admin scripting -- moved to [[Tools]]
 * Best Practices for Migrating Content -- moved to [[Best Practices]]
