@@ -4,6 +4,23 @@ This is covered in Quick Start guide, 7 steps for success, etc.
 
 =========================
 
+**Administrative Roles**
+
+_The list below describes the critical administrative roles that must be filled for your ArcGIS Organization to run smoothly. Any or all of these roles may be performed by the same person or multiple people, but each role should be assigned and the assignments should be well known to all members of the organization to define responsibilities, set expectations, and help people understand who to talk to should they have questions or need assistance._
+
+* **Primary Administrator** - responsible party for all organizational administration, delegates responsibility as needed, and coordinates activities of other administrative staff (below)
+* **User Manager** - sends new invitations, retires user accounts as people leave and migrates items as needed
+* **Editor** - ensures quality of item/group descriptions/thumbnails, sets standards/best practices for item/group descriptions/thumbnails
+* **Group Manager** - creates new organizational groups, sets standards/best practices for group usage and ownership
+* **Reporting Manager** - runs reports on system usage and credit consumption
+* **Tool Developer** - uses and develops software tools and/or scripts to help management of org (knows Python and/or JavaScript or other programming language)
+* **Content Curator** - discovers best new items via periodic searches, accepts submissions/suggestions, identifies needs for new layers, maps, and apps
+* **Technical Support Specialist** - primary point of contact for anyone that has questions on how to use the system
+* **Training Manager** - collects, produces, and makes available training materials to educate new members on basic operation of the system and power users about best practices and tips and tricks.  Also communicates the benefits/impacts of new features and system updates.
+* **Authorized Purchaser** - approves the purchase of additional credits/users
+
+=========================
+
 **Maintenance**
 
 1. users...
@@ -34,23 +51,6 @@ This is covered in Quick Start guide, 7 steps for success, etc.
 **Monitoring/reporting**
  * credits...monitor weekly/monthly credit usage, determine when additional credits are needed
  * monitor usage statistics, provide information to admin staff and other stakeholders
-
-=========================
-
-**Admin Roles**
-
-_The list below describes the critical roles that must be filled for your ArcGIS Organization to run smoothly. Any or all of these roles may be performed by the same person or multiple people, but each role should be assigned and the assignments should be well known to other members of the organization should they have questions or need assistance._
-
-* **Primary Administrator** - responsible party for all organizational admin, coordinates activities of admin staff (below) and delegates responsibility as needed
-* **User Manager** - sends new invitations, retires user accounts as people leave
-* **Editor** - ensures quality of item/group descriptions/thumbnails, sets standards/best practices for item/group descriptions/thumbnails
-* **Group Manager** - creates new organizational groups, sets standards/best practices for group usage and ownership
-* **Reporting Manager** - runs reports on system usage and credit consumption
-* **Tool Developer** - uses and develops software tools and/or scripts to help management of org (knows Python and/or JavaScript or other programming language)
-* **Content Curator** - discovers best new items via periodic searches, accepts submissions/suggestions, identifies needs
-* **Technical Support Specialist** - primary point of contact for anyone that has questions on how to use the system
-* **Training Manager** - collects, produces, and makes available training materials to educate new members on basic operation of the system and power users about best practices and tips and tricks.  Also communicates the benefits/impacts of new features and system updates.
-* **Authorized Purchaser** - approves the purchase of additional credits/users
 
 =========================
 
