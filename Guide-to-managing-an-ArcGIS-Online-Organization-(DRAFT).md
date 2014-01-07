@@ -12,7 +12,7 @@ _Each role should be assigned to someone, and the assignments should be well kno
 
 * **Primary Administrator** - responsible party for all organizational administration, delegates responsibility as needed, and coordinates activities of other administrative staff (below)
 * **User Manager** - sends new invitations, retires user accounts as people leave and migrates items as needed
-* **Editor** - ensures quality of item/group descriptions/thumbnails, sets standards/best practices for item/group descriptions/thumbnails
+* **Quality Manager** - ensures quality of item/group descriptions/thumbnails, sets standards/best practices for item/group descriptions/thumbnails
 * **Group Manager** - creates new organizational groups, sets standards/best practices for group usage and ownership
 * **Reporting Manager** - runs reports on system usage and credit consumption
 * **Tool Developer** - uses and develops software tools and/or scripts to help management of org (knows Python and/or JavaScript or other programming language)
