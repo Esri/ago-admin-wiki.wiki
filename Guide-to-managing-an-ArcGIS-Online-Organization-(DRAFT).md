@@ -1,12 +1,14 @@
 **Subscription Setup**
 
-_The initial setup and configuration of an organization is covered in ArcGIS Online Quick Start Guide, The Seven Steps for Success article, and other existing documents.  See the Configuration section of the [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#configuration) wiki page._
+_The initial setup and configuration of an ArcGIS Organization is well documented in the **ArcGIS Online Quick Start Guide**, the **"Seven Steps for Success..."** article, and other existing materials.  See the Configuration section of the [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#configuration) wiki page._
 
 =========================
 
 **Administrative Roles**
 
-_The list below describes the critical administrative roles that must be filled for your ArcGIS Organization to run smoothly. Any or all of these roles may be performed by the same person or multiple people, but each role should be assigned and the assignments should be well known to all members of the organization to define responsibilities, set expectations, and help people understand who to talk to should they have questions or need assistance._
+_The list below describes the critical administrative roles that must be filled for your ArcGIS Organization to run smoothly. Any or all of these roles may be performed by the same person or multiple people; for example John might be the Primary Administrator, User Manager, and Technical Support Specialist while Marcy and Steve are both tool developers._
+
+_Each role should be assigned to someone, and the assignments should be well known to all members of the organization to define responsibilities, set expectations, and help people understand who to talk to should they have questions or need assistance._
 
 * **Primary Administrator** - responsible party for all organizational administration, delegates responsibility as needed, and coordinates activities of other administrative staff (below)
 * **User Manager** - sends new invitations, retires user accounts as people leave and migrates items as needed
@@ -23,7 +25,9 @@ _The list below describes the critical administrative roles that must be filled 
 
 **Maintenance Tasks**
 
-_The main components of an ArcGIS Organization are **users, items, and groups**.  For each of these components there are maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for the members.  These maintenance tasks also improve the security of your organization and help you get the most value for your service credits.  The list below also indicates what python scripts/samples are available to help with these tasks in our [ago-tools python library on GitHub](https://github.com/Esri/ago-tools)._
+_The main components of an ArcGIS Organization are **users, items, and groups**.  For each of these components there are maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for the members.  These maintenance tasks also improve the security of your organization and help you get the most value for your service credits._
+
+_The list below also indicates what python scripts/samples are available to help with these tasks in our [ago-tools python library on GitHub](https://github.com/Esri/ago-tools)._
 
 1. users...
   1. add new (as needed)
