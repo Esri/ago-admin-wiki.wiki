@@ -59,7 +59,6 @@ _The main components of an ArcGIS Organization are **users, items, and groups**.
       * Top 10 most active users
       * Top 10 most viewed items
       * Users/groups with the most items
-    * Provide information to admin staff and other stakeholders periodically
     * SCRIPT - Create User List CSV (include and/or filter by last login date or disabled status)
     * SCRIPT - Search All User Items (change to filter by date)
   * Credit Usage
@@ -73,12 +72,15 @@ _The main components of an ArcGIS Organization are **users, items, and groups**.
       * large/repeated geocoding jobs from same user(s) (encourage use of Desktop/Server locators, discourage re-geocoding of same data, publish commonly used layers to system and publicize them)
       * large/repeated geo-enrichment jobs from same user(s) (purchase local data, Community Analyst subscription, request analysis by GIS professional)
   * Subscription value
-    * What items have been...
+    * _Capture information about how the subscription is being used and periodically provide it to members and other stakeholders to communicate its value._
+    * How much money is your subscription saving you (ROI) in...hardware? software? data licensing? time?
+    * How much faster/more nimble are your organization's mapping capabilities?
+    * How many more staff are able to make/share maps?
+    * What maps/apps have been...
       * embedded in website? published? tweeted?
       * used in periodic meetings?
       * used to make critical decisions?
-      * complimented/noticed by executives, partners, the public
-
+      * noticed/compliments by executives, partners, the public
 
 =========================
 
