@@ -8,7 +8,7 @@ This is covered in Quick Start guide, 7 steps for success, etc.
 
 1. users...
   1. add new (as needed)
-  2. remove old (periodically -- weekly? monthly? part of exit interview process?)
+  2. remove old (weekly? monthly? part of exit interview process?)
   3. migrate to enterprise logins
   4. request/requisition additional user accounts when required
 2. items...
