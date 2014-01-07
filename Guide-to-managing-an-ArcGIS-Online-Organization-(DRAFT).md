@@ -1,6 +1,6 @@
 **Subscription Setup**
 
-This is covered in Quick Start guide, 7 steps for success, etc.
+_The initial setup and configuration of an organization is covered in ArcGIS Online Quick Start Guide, The Seven Steps for Success article, and other existing documents.  See the Configuration section of the [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#configuration) wiki page._
 
 =========================
 
@@ -22,6 +22,8 @@ _The list below describes the critical administrative roles that must be filled 
 =========================
 
 **Maintenance**
+
+_The main components of an ArcGIS Organization are **users, items, and groups**.  For each of these components there are several maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for the members.  These maintenance tasks also improve the security of your organization and help you get the most value for your service credits.  The list below lists some of the most important tasks and also indicates what python scripts/samples are available to help with these tasks in our [ago-tools python library on GitHub](https://github.com/Esri/ago-tools)._
 
 1. users...
   1. add new (as needed)
