@@ -50,9 +50,35 @@ _The main components of an ArcGIS Organization are **users, items, and groups**.
 
 =========================
 
-**Monitoring/reporting**
- * credits...monitor weekly/monthly credit usage, determine when additional credits are needed
- * monitor usage statistics, provide information to admin staff and other stakeholders
+**Monitoring & Reporting**
+  * System Usage
+    * Basic statistics
+      * Number of Users - Total, New
+      * Number of Groups - Total, New
+      * Number of Items - Total, New
+      * Top 10 most active users
+      * Top 10 most viewed items
+      * Users/groups with the most items
+    * Provide information to admin staff and other stakeholders periodically
+    * SCRIPT - Create User List CSV (include and/or filter by last login date or disabled status)
+    * SCRIPT - Search All User Items (change to filter by date)
+  * Credit Usage
+    * _Excessive or wasteful use of credits will be defined differently for each organization.  Even heavy use of a cloud service often offers the best value. Look to identify usage that is not mission critical, duplicates effort, or uses services that are not needed rather than simply targeting all instances of heavy credit use._
+    * monitor credit usage weekly/monthly
+    * determine when additional credits are needed
+    * identify/investigate excessive or wasteful use of credits (and evaluate/suggest possible alternate solutions for unjustified usage).
+      * tiled services cached to large scales (cache only scales needed, build large tile packages in Desktop)
+      * large feature services (simplify geometries, publish to Server if available)
+      * duplicate layers (search for layers before publishing)
+      * large/repeated geocoding jobs from same user(s) (encourage use of Desktop/Server locators, discourage re-geocoding of same data, publish commonly used layers to system and publicize them)
+      * large/repeated geo-enrichment jobs from same user(s) (purchase local data, Community Analyst subscription, request analysis by GIS professional)
+  * Subscription value
+    * What items have been...
+      * embedded in website? published? tweeted?
+      * used in periodic meetings?
+      * used to make critical decisions?
+      * complimented/noticed by executives, partners, the public
+
 
 =========================
 
