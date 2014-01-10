@@ -36,6 +36,8 @@ _The list below also indicates what python scripts/samples are available to help
     * SCRIPT - Create User List CSV (include and/or filter by last login date or disabled status)
   1. migrate to enterprise logins
     * SCRIPT - Migrate Account sample
+  1. contact users who have yet to accept their invitation
+    * SCRIPT - Create Pending Users CSV
   1. request/requisition additional user accounts when required
 1. items...
   1. find/remove old/unused items (periodic reminders to users)
@@ -49,6 +51,7 @@ _The list below also indicates what python scripts/samples are available to help
 1. groups...
   1. curate featured content/gallery groups (assign to other staff, if possible)
   1. maintain organization's basemap group
+    * Use new option to automatically include Esri basemaps (must be re-checked and saved after each site update).  See [help](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Configure_map_viewer/010q000000mm000000/) for details.
   1. maintain current app templates in organization's app group across releases
   1. maintain "featured groups" list
 
