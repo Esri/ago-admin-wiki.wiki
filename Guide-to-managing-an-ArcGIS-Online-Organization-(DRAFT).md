@@ -23,14 +23,14 @@ _Each role should be assigned to someone, and the assignments should be well kno
 
 _The main components of an ArcGIS Organization are **users, items, and groups**.  For each of these components there are maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for the members.  These maintenance tasks also improve the security of your organization and help you get the most value for your service credits._
 
-_The list below also indicates what python scripts/samples are available to help with these tasks in our [ago-tools python library on GitHub](https://github.com/Esri/ago-tools)._
+_The list below also indicates what python scripts/samples are available to help with these tasks in our [ago-tools python library on GitHub](https://github.com/Esri/ago-tools). If you haven't used these tools before, [[Set up your machine for python admin scripting]] first._
 
 ### Users
 As you rollout or expand access to ArcGIS Online to new individuals or groups you must send new invitations (often in batches) to people who you wish to become members of your organization.  You can invite them one at a time or upload a CSV file of email addresses to send a batch of invitations (see [Inviting users](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Invite_users/010q0000005w000000/)).
 
 Regardless of how you invite new members, they won't all active their accounts immediately; in fact, some may need to be reminded to accept their invitation. Some scripts/samples that can help in these situations are:
 
-  * **[Create Pending Users CSV]()** - Creates a CSV file of the email addresses of all un-accepted invitations that you can use to send a reminder email.
+  * **[Create Pending Users CSV]** - Creates a CSV file of the email addresses of all un-accepted invitations that you can use to send a reminder email.
   * **[Create User List CSV](https://github.com/Esri/ago-tools/blob/master/samples/createUserListCSV.py)** - Creates a CSV file of all current users that can be easily manipulated in Excel for reporting.  Can easily determine how many users of each role, how many users have joined recently, or who has/hasn't logged in recently.  You can also modify this script to filter the list of users by any of the available response properties (see [REST API help](http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#/User/02r3000000m2000000/)).
 
 Admins also often want to add new users to a baseline list of groups so that they have access to content without having to request it; however, users can't be added to a group until they activate their account. This is another task that takes significant time if done manually.  Run this script periodically (depending on the rate at which new users join) to automate providing new users with access to an initial set of baseline groups.
