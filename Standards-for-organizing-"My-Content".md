@@ -1,4 +1,4 @@
-_It's useful for admins to provide users with a set of suggested standards for how to organize content, such as the ones below._
+_It's useful for admins to provide users with a set of suggested standards for how to organize their "My Content" page, such as the ones below._
 
 Create folders that organize content based on how you work.  Use a mix of categories, as needed:
 
