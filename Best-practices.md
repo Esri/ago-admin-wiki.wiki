@@ -1,13 +1,13 @@
 _More best practices will be posted here in the future, so check back later._
 
-### Governance
+## Governance
 * Establish [[Administrative Roles]]
 
-### Configuration and Initial Setup
+## Initial Configuration
 * See these [configuration resources](https://github.com/oevans/AGOadmin/wiki/Resources#configuration)
 * [[Creating a multi-layer basemap]]
 
-### Maintenance
+## Maintenance
 * Items
   * [[Standards for organizing "My Content"]]
 * Users
@@ -15,6 +15,6 @@ _More best practices will be posted here in the future, so check back later._
   * [[Inviting Public Accounts into Organizations]]
 * Groups
 
-### Reporting
+## Reporting
 * System usage
 * Credit usage 
