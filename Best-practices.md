@@ -1,7 +1,8 @@
 _More best practices will be posted here in the future, so check back later._
 
-## Governance
+## Governance and Standards
 * Establish [[Administrative Roles]]
+* [[Standards for organizing "My Content"]]
 
 ## Initial Configuration
 The initial setup and configuration of an ArcGIS Organization is well documented in the ArcGIS Online Quick Start Guide, the "Seven Steps for Success..." article, and other existing materials. See the Configuration section of the [[Resources]] wiki page.
@@ -17,7 +18,6 @@ _The list below also indicates what python scripts/samples are available to help
 * Users
   * [[Maintenance Tasks: Users]]
 * Items
-  * [[Standards for organizing "My Content"]]
   * [[Migrating content between accounts]]
 * Groups
 
