@@ -9,11 +9,11 @@ The initial setup and configuration of an ArcGIS Organization is well documented
 Tip: [[Creating a multi-layer basemap]]
 
 ## Maintenance
+* Users
+  * [[Maintenance Tasks: Users]]
 * Items
   * [[Standards for organizing "My Content"]]
   * [[Migrating content between accounts]]
-* Users
-  * [[Inviting Public Accounts into Organizations]]
 * Groups
 
 ## Reporting
