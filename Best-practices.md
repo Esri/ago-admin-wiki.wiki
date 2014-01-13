@@ -11,8 +11,8 @@ Tip: [[Creating a multi-layer basemap]]
 ## Maintenance
 * Items
   * [[Standards for organizing "My Content"]]
-* Users
   * [[Migrating content between accounts]]
+* Users
   * [[Inviting Public Accounts into Organizations]]
 * Groups
 
