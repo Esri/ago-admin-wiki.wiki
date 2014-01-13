@@ -9,6 +9,11 @@ The initial setup and configuration of an ArcGIS Organization is well documented
 Tip: [[Creating a multi-layer basemap]]
 
 ## Maintenance
+
+_The main components of an ArcGIS Organization are **users, items, and groups**.  For each of these components there are maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for the members.  These maintenance tasks also improve the security of your organization and help you get the most value for your service credits._
+
+_The list below also indicates what python scripts/samples are available to help with these tasks in our [ago-tools python library on GitHub](https://github.com/Esri/ago-tools). If you haven't used these tools before, [[Set up your machine for python admin scripting]] first._
+
 * Users
   * [[Maintenance Tasks: Users]]
 * Items
