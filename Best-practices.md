@@ -5,8 +5,8 @@ _More best practices will be posted here in the future, so check back later._
 
 ## Initial Configuration
 The initial setup and configuration of an ArcGIS Organization is well documented in the ArcGIS Online Quick Start Guide, the "Seven Steps for Success..." article, and other existing materials. See the Configuration section of the [[Resources]] wiki page.
-### Basemaps
-* [[Creating a multi-layer basemap]]
+
+Tip: [[Creating a multi-layer basemap]]
 
 ## Maintenance
 * Items
