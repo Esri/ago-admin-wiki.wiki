@@ -1,10 +1,9 @@
-## Subscription Setup
+_Note: Moving sections below to [[Best Practices]] pages when complete._
 
-_Moved to separate page..._
-
-## Administrative Roles
-
-_Moved to separate page..._
+1. Governance (_Admin roles moved to [[Best Practices]]_)
+1. Initial Configuration (_moved to [[Best Practices]]_)
+1. Maintenance
+1. Reporting
 
 ## Maintenance Tasks
 
