@@ -8,8 +8,6 @@ Many of the tips and tools here are helpful not only for administration of organ
 
 > _Some of these tips, tricks, and tools may use undocumented capabilities, which can change without warning. The code/tips provided here are only lightly tested and supported only by the community, so proceed at your own risk and please **test before using**._
 
-***
-
 And now, on to the good stuff...
 
 [[Tools]]|[[Best Practices]]|[[Resources]]
