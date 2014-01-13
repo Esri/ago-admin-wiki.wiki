@@ -49,4 +49,4 @@ _As an administrator, developers may come to you asking questions about how to u
 * Code Examples/Samples
   * [Converting ArcGIS UNIX time to a standard readable date/time format](https://gist.github.com/oevans/6093614)
   * [Making calls via python to the ArcGIS Online/Portal REST API](https://gist.github.com/oevans/6093745)
-  * See also the [[Tools]] page for python packages for admin scripters
+  * See also the [Tools](https://github.com/Esri/ago-admin-wiki/wiki/Tools#python-modules-and-scripts) page for python packages for admin scripters
