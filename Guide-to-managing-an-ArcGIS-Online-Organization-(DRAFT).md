@@ -2,6 +2,11 @@
 
 _The initial setup and configuration of an ArcGIS Organization is well documented in the **ArcGIS Online Quick Start Guide**, the **"Seven Steps for Success..."** article, and other existing materials.  See the Configuration section of the [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#configuration) wiki page._
 
+### Basemaps
+One capability that you may wish to take advantage of is the ability to use custom basemaps that are paired with reference layers.  An example of this is [Esri's Imagery with Labels basemap](http://www.arcgis.com/home/webmap/viewer.html?webmap=413fd05bbd7342f5991d5ec96f4f8b18).  When used as a basemap, your operational layers are added in between the imagery layer and the labels/boundaries layer.
+
+These types of basemaps require special configuration that you can learn about [here](https://github.com/Esri/ago-admin-wiki/wiki/Creating-a-multi-layer-basemap).
+
 ## Administrative Roles
 
 _The list below describes the critical administrative roles that must be filled for your ArcGIS Organization to run smoothly. Any or all of these roles may be performed by the same person or multiple people; for example John might be the Primary Administrator, User Manager, and Technical Support Specialist while Marcy and Steve are both tool developers._
