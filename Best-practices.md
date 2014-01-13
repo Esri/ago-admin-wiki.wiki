@@ -4,7 +4,8 @@ _More best practices will be posted here in the future, so check back later._
 * Establish [[Administrative Roles]]
 
 ## Initial Configuration
-* See these [configuration resources](https://github.com/oevans/AGOadmin/wiki/Resources#configuration)
+The initial setup and configuration of an ArcGIS Organization is well documented in the ArcGIS Online Quick Start Guide, the "Seven Steps for Success..." article, and other existing materials. See the Configuration section of the [[Resources]] wiki page.
+### Basemaps
 * [[Creating a multi-layer basemap]]
 
 ## Maintenance
