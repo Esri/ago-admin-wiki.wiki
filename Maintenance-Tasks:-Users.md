@@ -1,3 +1,5 @@
+### New members
+
 As you rollout or expand access to ArcGIS Online to new individuals or groups you must send new invitations (often in batches) to people who you wish to become members of your organization.  You can invite them one at a time or upload a CSV file of email addresses to send a batch of invitations (see [Inviting users](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Invite_users/010q0000005w000000/)).
 
 Regardless of how you invite new members, they won't all active their accounts immediately; in fact, some may need to be reminded to accept their invitation. Some scripts/samples that can help in these situations are:
@@ -9,6 +11,10 @@ Admins also often want to add new users to a baseline list of groups so that the
 
   * **[Add New Users to Groups](https://github.com/Esri/ago-tools/blob/master/samples/addNewUsersToGroups.py)** - Checks for users that have activated their account in the last X days and adds them to a specified list of groups.
 
+### Enterprise Logins
 If your organization initially utilized ArcGIS Online built-in accounts and then transitions to [enterprise logins](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Set_up_Enterprise_Logins/010q000000vs000000/) you will have to migrate members' items and groups from their old account to their new enterprise login account.  If you have lots of items, groups, and/or users you can automate this process using the script below:
 
   * **[Migrate Accounts](https://github.com/Esri/ago-tools/blob/master/samples/migrateAccount.py)** - Migrate user1 (old ArcGIS Online account) to user2 (new enterprise login). Reassigns user1's items and groups to user2 and adds user2 to all groups to which user1 is a member.  Can also be run in batch mode by feeding a CSV file with many pairs of accounts.
+
+### Public Accounts
+Another scenario that you may run into is the need to invite people that have been using Public ArcGIS Online accounts into your organizational subscription.  See [[Inviting public accounts into organizations]] for guidance on how to deal with this situation.
