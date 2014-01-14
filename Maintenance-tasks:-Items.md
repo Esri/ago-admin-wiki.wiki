@@ -16,4 +16,4 @@ URLs for services and apps may change when servers are retired or renamed and yo
 * Several web app tools on the [Tools page](https://github.com/Esri/ago-admin-wiki/wiki/Tools#web-apps) can also help with this task.
 
 ### Migrating to enterprise logins
-If you are migrating to using [enterprise logins](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Set_up_Enterprise_Logins/010q000000vs000000/) and need to bulk transfer items between existing ArcGIS Online accounts and the new enterprise login accounts see [Enterprise Logins](https://github.com/Esri/ago-admin-wiki/wiki/Maintenance-Tasks%3A-Users#enterprise-logins).
+If you are migrating to using [enterprise logins](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Set_up_Enterprise_Logins/010q000000vs000000/) and need to bulk transfer items between existing ArcGIS Online accounts and the new enterprise login accounts see [the user maintenance tasks page](https://github.com/Esri/ago-admin-wiki/wiki/Maintenance-Tasks%3A-Users#enterprise-logins).
