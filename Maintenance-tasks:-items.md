@@ -12,7 +12,7 @@ If you are migrating to using enterprise logins and need to bulk transfer items 
 ### Find and remove old/unused items
 * **[Search All User Items](https://github.com/Esri/ago-tools/blob/master/samples/searchAllUserItems.py)** - (change to filter by date)
 
-
-  * SCRIPT - Migrate Account sample
-1. update service URLs when servers change
-  * SCRIPT - Update Registered URL For Service Or App sample
+### Update service or app URLs
+URLs for services and apps may change when servers are retired or renamed and you'll need a way to keep your item records up-to-date with the new names.  The script or tool below will help you make these updates for many items at once.
+* **[Update Registered URL For Service Or App](https://github.com/Esri/ago-tools/blob/master/samples/updateRegisteredUrlForServiceOrApp.py)** - 
+* Several web app tools on the [Tools page](https://github.com/Esri/ago-admin-wiki/wiki/Tools#web-apps) can also help with this task.
