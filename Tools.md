@@ -17,15 +17,17 @@ _This page has tools (web apps and python libraries/scripts) to help you adminis
 * Create multi-layer basemap (added 13 Aug 2013)
 * Update server/service paths
 
-**[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email. The source code for this tool is on GitHub [here](https://github.com/sirws/AGOLGroupEmailAndAdministrationTool) (added 24 Sep 2013). Available actions include:_
+**[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email. The source code for this tool is on GitHub [here](https://github.com/sirws/AGOLGroupEmailAndAdministrationTool). Available actions include:_
 * Email members of a selected group
 * Email all the users of an ArcGIS organization
 * Email all group owners
 * Assign all org users to a group
 
+**[ArcGIS Online Catalog](http://esrinortheast.maps.arcgis.com/home/item.html?id=e4af83b9bc61420b9827f5291500dd3c) **NEW!!** (added 14 Jan 2014) - Creates a list of all items (or a filtered set of items) from your organization, which is downloadable as a CSV file.  The CSV file can then be easily manipulated as a PivotTable in Excel to provide a report on the number of items, items per user, etc.
+
 **[GroupID Finder](http://developers.arcgis.com/en/javascript/samples/portal_getgroupamd/)** - _Does just what its name implies._
 
-**[Multi-Portal Search](http://ecaldwell.github.io/multi-portal-search/)** - (added 18 Jul 2013) - _Searches for public items on up to three portals, including ArcGIS.com.  Also includes a handy [guide for advanced searches](https://github.com/ecaldwell/multi-portal-search/blob/master/search-cheat-sheet.md). Code available on GitHub [here](https://github.com/ecaldwell/multi-portal-search)._
+**[Multi-Portal Search](http://ecaldwell.github.io/multi-portal-search/)** - _Searches for public items on up to three portals, including ArcGIS.com.  Also includes a handy [guide for advanced searches](https://github.com/ecaldwell/multi-portal-search/blob/master/search-cheat-sheet.md). Code available on GitHub [here](https://github.com/ecaldwell/multi-portal-search)._
 
 ##Python modules and scripts
 
@@ -34,8 +36,8 @@ _If you haven't used python on your machine yet, see these instructions on how t
 **[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
 * Update web map layer URLs
-* Find new users and add them to a list of groups (added 12 Jul 2013)
-* Move all items and transfer ownership and membership of groups between accounts, useful for transitioning to Enterprise logins (added 26 Jul 2013)
+* Find new users and add them to a list of groups
+* Move all items and transfer ownership and membership of groups between accounts, useful for transitioning to Enterprise logins
 
 **[Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)** - _Adds an item, such as a web map that will be used as a basemap.  This script can be used to add a two-layer basemap item (i.e., basemap + reference layer, like Esri's "Imagery and Labels" basemap) using [this code snippet](https://gist.github.com/oevans/471db96ba59f19252b4a)._
 
@@ -43,7 +45,7 @@ _If you haven't used python on your machine yet, see these instructions on how t
 * Overwrite an existing feature service
 * Batch publish MXDs to AGO as feature services and web maps
 
-**[agollib by Mark Lindburg @ University of Minnesota](https://github.com/mblindberg/agollib)** - _Monitors an ArcGIS Online subscription and dumps info to a CSV file for analysis (in Excel, for example)._ (added 14 Oct 2013)
+**[agollib by Mark Lindburg @ University of Minnesota](https://github.com/mblindberg/agollib)** - _Monitors an ArcGIS Online subscription and dumps info to a CSV file for analysis (in Excel, for example)._
 
 **[Pull Hosted Features script](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ (added 15 Oct 2013, **updated 03 Jan 2014**)
 
