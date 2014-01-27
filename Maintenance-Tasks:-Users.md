@@ -17,7 +17,7 @@ When members of your organization leave you'll need to retire their account. Ide
 See also the section of [[Maintenance Tasks: Items]] that covers retiring/removing accounts for how to deal with retired users' items.
 
 ### Enterprise logins
-If your organization initially utilized ArcGIS Online built-in accounts and then transitions to [enterprise logins](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Set_up_Enterprise_Logins/010q000000vs000000/) you will have to migrate members' items and groups from their old account to their new enterprise login account.  If you have lots of items, groups, and/or users you can automate this process using the script below:
+If your organization initially utilized ArcGIS Online built-in accounts and then transitions to [enterprise logins](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Set_up_Enterprise_Logins/010q000000vs000000/) you will have to migrate members' items and groups from their original account to their new enterprise login account.  If you have lots of items, groups, and/or users you can automate this process using the script below:
 
   * **[Migrate Accounts](https://github.com/Esri/ago-tools/blob/master/samples/migrateAccount.py)** - Migrate user1 (old ArcGIS Online account) to user2 (new enterprise login). Reassigns user1's items and groups to user2 and adds user2 to all groups to which user1 is a member.  Can also be run in batch mode by feeding a CSV file with many pairs of accounts.
 
