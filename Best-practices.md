@@ -22,5 +22,5 @@ _There are python scripts/samples available to help with these tasks in our [ago
 * Maintenance Tasks: Groups (in progress)
 
 ## Reporting
-* System usage
-* Credit usage 
+* System usage (in progress)
+* Credit usage (in progress) 
