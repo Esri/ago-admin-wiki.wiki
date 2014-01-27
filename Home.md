@@ -8,6 +8,6 @@ Most of the information here is intended for administrators of organizational su
 
 > _Some of these tips, tricks, and tools may use undocumented capabilities, which can change without warning. The code/tips provided here are only lightly tested and supported only by the community, so proceed at your own risk and please **test before using**._
 
-We've got sections on [[Tools]], [[Best Practices]], and other [[Resources]].  Use the links in the right sidebar to navigate between these main sections.  -->
+We've got sections on [[Tools]], [[Best Practices]], and other [[Resources]].  Use the links in the right sidebar to navigate between these main pages.  -->
 
 Here's the [Drafts page](wiki/Drafts) for ideas that aren't fully baked yet.
