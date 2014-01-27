@@ -1,11 +1,12 @@
 _More best practices will be posted here in the future, so check back later._
 
 ## Governance and Standards
+_Establishing a vision, governance policies, and standard practices for your ArcGIS Organization (Online or Portal) is critical for its success.  Here are some important ideas to consider when starting out._
 * Establish [[Administrative Roles]]
 * [[Standards for organizing "My Content"]]
 
 ## Initial Configuration
-The initial setup and configuration of an ArcGIS Organization is well documented in the ArcGIS Online Quick Start Guide, the "Seven Steps for Success..." article, and other existing materials. See the Configuration section of the [[Resources]] wiki page.
+_The initial setup and configuration of an ArcGIS Organization is well documented in the ArcGIS Online Quick Start Guide, the "Seven Steps for Success..." article, and other existing materials. See the Configuration section of the [[Resources]] wiki page._
 
 Tip: [[Creating a multi-layer basemap]]
 
