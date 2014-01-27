@@ -10,7 +10,7 @@ _The initial setup and configuration of an ArcGIS Organization is well documente
 
 _You may also be interested in [tools to help rollout accounts to new members](https://github.com/Esri/ago-admin-wiki/wiki/Maintenance-Tasks%3A-Users#wiki-new-members)._
 
-Tip: [[Creating a multi-layer basemap]]
+Tip: [[Create a multi-layer basemap]]
 
 ## Maintenance
 
