@@ -1,5 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
+* 2014 Jan 27 - Added python scripting tutorial link to [Resources for Developers](https://github.com/Esri/ago-admin-wiki/wiki/Resources#wiki-for-developers)
 * 2014 Jan 14 - Added ArcGIS Online Catalog to [Tools](https://github.com/Esri/ago-admin-wiki/wiki/Tools#web-apps)
 * 2014 Jan 13 - Added Governance section and [[Administrative Roles]] to [[Best Practices]]
 * 2014 Jan 07 - Added Using ArcGIS Online Groups Effectively blog post to [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#publishing-and-sharing)
