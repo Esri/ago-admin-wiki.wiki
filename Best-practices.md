@@ -6,7 +6,7 @@ _Establishing a vision, governance policies, and standard practices for your Arc
 * [[Standards for organizing "My Content"]]
 
 ## Initial Configuration
-_The initial setup and configuration of an ArcGIS Organization is well documented in the ArcGIS Online Quick Start Guide, the "Seven Steps for Success..." article, and other existing materials. See the Configuration section of the [[Resources]] wiki page._
+_The initial setup and configuration of an ArcGIS Organization is well documented in the ArcGIS Online Quick Start Guide, the "Seven Steps for Success..." article, and other existing materials. See the Configuration section of the [[Resources]] wiki page to access these documents._
 
 Tip: [[Creating a multi-layer basemap]]
 
