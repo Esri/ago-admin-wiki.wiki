@@ -41,13 +41,15 @@ _If you haven't used python on your machine yet, see these instructions on how t
 
 **[Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)** - _Adds an item, such as a web map that will be used as a basemap.  This script can be used to add a two-layer basemap item (i.e., basemap + reference layer, like Esri's "Imagery and Labels" basemap) using [this code snippet](https://gist.github.com/oevans/471db96ba59f19252b4a)._
 
-**[AGOL Tools by Esri UK](https://github.com/EsriUK/PythonAGOLTools)** - _Scripts include:_
+**[Scripts: AGOL Tools by Esri UK](https://github.com/EsriUK/PythonAGOLTools)** - _Scripts include:_
 * Overwrite an existing feature service
 * Batch publish MXDs to AGO as feature services and web maps
 
 **[agollib by Mark Lindburg @ University of Minnesota](https://github.com/mblindberg/agollib)** - _Monitors an ArcGIS Online subscription and dumps info to a CSV file for analysis (in Excel, for example)._
 
-**[Pull Hosted Features script](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ (added 15 Oct 2013, **updated 03 Jan 2014**)
+**[Script: Pull Hosted Features](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ (added 15 Oct 2013, **updated 03 Jan 2014**)
+
+**[Script: Resize images for AGO thumbnails](https://github.com/tswanson/Photoresize)** - _Resizes a folder of images to 200x133px for use as an item thumbnail._ (**added 27 Jan 2014**)
 
 **PortalPy** - _Python library that helps with portal admin tasks....coming soon_
 
