@@ -5,7 +5,7 @@ _Establishing a vision, governance policies, and standard practices for your Arc
 * Establish [[Administrative Roles]]
 * [[Standards for organizing "My Content"]]
 
-## Initial Configuration
+## Initial Configuration and Rollout
 _The initial setup and configuration of an ArcGIS Organization is well documented in the ArcGIS Online Quick Start Guide, the "Seven Steps for Success..." article, and other existing materials. See the Configuration section of the [[Resources]] wiki page to access these documents._
 
 _You may also be interested in [tools to help rollout accounts to new members](https://github.com/Esri/ago-admin-wiki/wiki/Maintenance-Tasks%3A-Users#wiki-new-members)._
