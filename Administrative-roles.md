@@ -1,4 +1,4 @@
-_The list below describes the critical administrative roles that must be filled for your ArcGIS Organization to run smoothly. Any or all of these roles may be performed by the same person or multiple people; for example John might be the Primary Administrator, User Manager, and Technical Support Specialist while Marcy and Steve are both tool developers._
+_The list below describes the critical administrative roles that must be filled for your ArcGIS Organization to run smoothly. Any or all of these roles may be performed by the same person or multiple people; for example, John might be the Primary Administrator, User Manager, and Technical Support Specialist while Marcy and Steve are both tool developers._
 
 _Each role should be assigned to someone, and the assignments should be well known to all members of the organization to define responsibilities, set expectations, and help people understand who to talk to should they have questions or need assistance._
 
