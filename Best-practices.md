@@ -15,6 +15,7 @@ _The main components of an ArcGIS Organization are **users, items, and groups**.
 
 _There are python scripts/samples available to help with these tasks in our [ago-tools python library on GitHub](https://github.com/Esri/ago-tools) and these are mentioned where applicable within each section linked to below. If you haven't used these tools before, [[Set up your machine for python admin scripting]] first._
 
+* Workflows and considerations for [[Migrating items between accounts]]
 * [[Maintenance Tasks: Users]]
 * [[Maintenance Tasks: Items]]
 * Maintenance Tasks: Groups (in progress)
