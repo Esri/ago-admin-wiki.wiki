@@ -1,5 +1,5 @@
 ###Thumbnails
-* Item thumbnails – 200 pixels wide x 133 pixels high
+* Item thumbnails – 200 pixels wide x 133 pixels high ([this script](https://github.com/tswanson/Photoresize) might be helpful)
 * Group thumbnails – 65 pixels wide x 65 pixels high
 
 ###Main Home Page image
