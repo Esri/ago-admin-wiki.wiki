@@ -47,6 +47,7 @@ _As an administrator, developers may come to you asking questions about how to u
   * Enhanced text editors (free): [Notepad++](http://notepad-plus-plus.org) (Windows) | [TextWrangler](http://www.barebones.com/products/textwrangler/) (Mac)
   * [GitHub client](https://help.github.com/articles/set-up-git) - manage and share your python code on GitHub
 * Code Examples/Samples
+  * Here's a short [tutorial for working with python and the ArcGIS Online/Portal REST API](https://gist.github.com/oevans/6128188)
+  * More examples of [making calls via python to the ArcGIS Online/Portal REST API](https://gist.github.com/oevans/6093745)
   * [Converting ArcGIS UNIX time to a standard readable date/time format](https://gist.github.com/oevans/6093614)
-  * [Making calls via python to the ArcGIS Online/Portal REST API](https://gist.github.com/oevans/6093745)
   * See also the [Tools](https://github.com/Esri/ago-admin-wiki/wiki/Tools#python-modules-and-scripts) page for python packages for admin scripters
