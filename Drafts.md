@@ -4,7 +4,8 @@ _This is a page where collaborators can start new pages and ideas that aren't fu
 * [[Providing access to ArcGIS Marketplace Premium Apps and Services (DRAFT)]]
 * [[Schedule python scripts to run unattended (DRAFT)]] - future...
 
------ COMPLETED -----
+***
+**COMPLETED**
 * Best practices for using groups - published as blog post and added to [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#publishing-and-sharing)
 * Seamless home page and background image -- moved to [[Home Page Tweaks]]
 * [[Configure story map templates for Portal for ArcGIS (DRAFT)]] -- not needed for new templates
@@ -13,7 +14,7 @@ _This is a page where collaborators can start new pages and ideas that aren't fu
 * New Tools page layout -- implemented on [[Tools]] page
 * Use a live web map or presentation for home page banner -- moved to [[Home Page Tweaks]]
 
-***
-Notes/Info:
-[Markdown web dingus](http://daringfireball.net/projects/markdown/dingus).
-Info on using [markdown tables](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#wiki-tables).
+**Notes and other info**
+
+* [Markdown web dingus](http://daringfireball.net/projects/markdown/dingus).
+* Info on using [markdown tables](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#wiki-tables).
