@@ -11,6 +11,11 @@ Admins also often want to add new users to a baseline list of groups so that the
 
   * **[Add New Users to Groups](https://github.com/Esri/ago-tools/blob/master/samples/addNewUsersToGroups.py)** - Checks for users that have activated their account in the last X days and adds them to a specified list of groups.
 
+### Retiring/Deleting Accounts
+When members of your organization leave you'll need to retire their account. Ideally, you will notify the person that their ArcGIS Online account is about to be retired and they can work with their colleagues to identify items and groups that can be deleted or transferred to another member. You will not be able to delete the member until all items and groups are deleted or transferred to another member. If you need to restrict the user from logging in before you have a chance to transfer their groups/items you can disable the member.
+
+See also the section of [[Maintenance Tasks: Items]] that covers retiring/deleting accounts for how to deal with retired users' items.
+
 ### Enterprise Logins
 If your organization initially utilized ArcGIS Online built-in accounts and then transitions to [enterprise logins](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Set_up_Enterprise_Logins/010q000000vs000000/) you will have to migrate members' items and groups from their old account to their new enterprise login account.  If you have lots of items, groups, and/or users you can automate this process using the script below:
 
