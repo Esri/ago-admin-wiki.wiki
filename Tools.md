@@ -49,7 +49,7 @@ _If you haven't used python on your machine yet, see these instructions on how t
 
 **[Script: Pull Hosted Features](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ (added 15 Oct 2013, **updated 03 Jan 2014**)
 
-**[Script: Resize images for AGO thumbnails](https://github.com/tswanson/Photoresize)** - _Resizes a folder of images to the correct size for use as an item/group thumbnail._ (**added 27 Jan 2014**)
+**[Script: Resize images for AGO thumbnails](https://github.com/tswanson/Photoresize)** - _Resizes a folder of images to the correct size for use as item/group thumbnails._ (**added 27 Jan 2014**)
 
 **PortalPy** - _Python library that helps with portal admin tasks....coming soon_
 
