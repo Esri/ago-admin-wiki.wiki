@@ -3,7 +3,7 @@ _The list below describes the critical administrative roles that must be filled 
 _Each role should be assigned to someone, and the assignments should be well known to all members of the organization to define responsibilities, set expectations, and help people understand who to talk to should they have questions or need assistance._
 
 * **Primary Administrator** - responsible for all organizational administration, delegates responsibility as needed, and coordinates activities of other administrative staff (below)
-* **User Manager** - sends new invitations, retires user accounts as people leave and migrates items as needed
+* **User Manager** - sends new invitations and/or manages enterprise logins with IT department, disables/retires user accounts as people leave and migrates items and groups as needed
 * **Quality Manager** - ensures quality of item/group descriptions/thumbnails, sets standards/best practices for item/group descriptions/thumbnails
 * **Group Manager** - creates new organizational groups, sets standards/best practices for group usage and ownership
 * **Reporting Manager** - runs reports on system usage and credit consumption
