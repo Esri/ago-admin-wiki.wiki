@@ -1,4 +1,4 @@
-### Retiring/deleting accounts
+### Retiring/removing accounts
 In the situation where a member who is retiring needs to transfer all their content to a single user (or to you), you can use the Migrate Account sample.  If you need to transfer items and groups to different users use the second example.
 
 * **[Migrate Account](https://github.com/Esri/ago-tools/blob/master/samples/migrateAccount.py)** - transfer all items and groups from an account or accounts that is/are to be retired
