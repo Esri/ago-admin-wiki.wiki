@@ -1,4 +1,4 @@
-_Many users will never need to think about using more than one ArcGIS account.  However, there are some situations where you may need to copy maps or other items from one account to another.  This page describes these situations and the workflows that can help you move users' content where it needs to be._
+_Many users will never need to think about using more than one ArcGIS account.  However, as an admin there are several situations where you may need to copy maps or other items from one account to another.  This page describes these situations and the workflows that can help you move users' content as needed._
 
 ###Between Accounts in the same Organization
 This is the easiest situation to handle since there are tools administrators can use at ArcGIS.com to move content items from one account to another or adjust group ownership/membership.  This simply amounts to changing the owner on the existing items/groups.  The help topic on [Managing items](http://resources.arcgis.com/en/help/main/10.1/#/Managing_items/01w100000048000000/) has information needed to assist the admin in this situation.
