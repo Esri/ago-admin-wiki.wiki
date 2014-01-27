@@ -22,4 +22,4 @@ If your organization initially utilized ArcGIS Online built-in accounts and then
   * **[Migrate Accounts](https://github.com/Esri/ago-tools/blob/master/samples/migrateAccount.py)** - Migrate user1 (old ArcGIS Online account) to user2 (new enterprise login). Reassigns user1's items and groups to user2 and adds user2 to all groups to which user1 is a member.  Can also be run in batch mode by feeding a CSV file with many pairs of accounts.
 
 ### Public accounts
-Another scenario that you may run into is the need to invite people that have been using Public ArcGIS Online accounts into your organizational subscription.  See [[Inviting public accounts into organizations]] for guidance on how to deal with this situation.
+Another scenario that you may run into is the need to invite people that have been using Public ArcGIS Online accounts (previously called "Personal" accounts) into your organizational subscription.  See [[Inviting public accounts into organizations]] for guidance on how to deal with this situation.
