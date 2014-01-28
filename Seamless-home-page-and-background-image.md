@@ -29,11 +29,17 @@ A few other things to consider:
     color: #ffffff;
 }
 ```
+
 3. Setting a background color behind the background image (again, good for wide screen monitors):
 ```css
 .esri {
-  background-color: ###### !important;
+    background-color: #ffffff !important;
 }
 ```
-4. Setting a gradient along the left, right, and bottom of the background image to fade to the defined background color:
- 
+
+4. Manually set a gradient along the left, right, and bottom of the background image to fade to the defined background color.
+
+5. Remove footer line:
+```css
+<style>#page-border.footer{border-top:0 px !important}</style>
+```
