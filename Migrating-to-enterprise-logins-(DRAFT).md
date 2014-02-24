@@ -1,9 +1,12 @@
 ### Things to know before migration
 
-* Any layers/maps you have shared from Excel will no longer be able to be updated. They will continue to exist in their current form, but if they need to be updated they must be republished (and then any related maps/apps must be updated).
+* Any layers/maps you have shared from Excel can no longer be able to be updated once they have been migrated to your new enterprise login account. The layers will continue to exist in their current form, but if they need to be updated they must be republished (and then any related maps/apps must be updated with the new layers).
 * Testing indicates that hosted layers shared from Desktop can be accessed and updated ("overwritten") from your new enterprise login account.
-* Still investigating...which Esri Apps (e.g., Community Analyst, Collector, Ops Dashboard, Activity Dashboard, etc.) support enterprise logins?
-  * Activity Dashboard does not support ELs
+* Still investigating...which Esri Apps support enterprise logins
+  * Activity Dashboard -- **no**
+  * Ops Dashboard ??
+  * Collector ??
+  * Community Analyst ??
 
 ### Actions for users to complete migration
 
