@@ -17,36 +17,41 @@ _The list below also indicates what python scripts/samples are available to help
 
 ## Monitoring & Reporting
 
-  * System Usage
-    * Basic statistics
-      * Number of Users - Total, New
-      * Number of Groups - Total, New
-      * Number of Items - Total, New
-      * Top 10 most active users
-      * Top 10 most viewed items
-      * Users/groups with the most items
-    * SCRIPT - Create User List CSV (include and/or filter by last login date or disabled status)
-    * SCRIPT - Search All User Items (change to filter by date)
-  * Credit Usage
-    * _Excessive or wasteful use of credits will be defined differently for each organization.  Even heavy use of a cloud service often offers the best value. Rather than simply targeting all instances of heavy credit use as excessive, look to identify usage that is not mission critical, duplicates effort or is redundant, or uses services/data that are also available locally._
-    * monitor credit usage weekly/monthly
-    * determine when additional credits are needed
-    * identify/investigate excessive or wasteful use of credits (and evaluate/suggest possible alternate solutions for unjustified usage).
-      * tiled services cached to large scales (cache only scales needed, build large tile packages in Desktop)
-      * large feature services (simplify geometries, publish to Server if available)
-      * duplicate layers (search for layers before publishing)
-      * large/repeated geocoding jobs from same user(s) (encourage use of Desktop/Server locators, discourage re-geocoding of same data, publish commonly used layers to system and publicize them)
-      * large/repeated geo-enrichment jobs from same user(s) (purchase local data, Community Analyst subscription, request analysis by GIS professional)
-  * Subscription value
-    * _Capture information about how the subscription is being used and periodically provide it to members and other stakeholders to communicate its value._
-    * How much money is your subscription saving you (ROI) in...hardware? software? data licensing? time?
-    * How much faster/more nimble are your organization's mapping capabilities?
-    * How many more staff are able to make/share maps?
-    * What maps/apps have been...
-      * embedded in website? published? tweeted?
-      * used in periodic meetings?
-      * used to make critical decisions?
-      * noticed/compliments by executives, partners, the public
+### Monitoring System Usage
+Some of the basic statistics that are useful for administrators to monitor include:
+* Number of Users - Total, New
+* Number of Groups - Total, New
+* Number of Items - Total, New
+* Top 10 most active users
+* Top 10 most viewed items
+* Users/groups with the most items.
+
+There are several tools available to help administrators obtain information about usage.
+  * WEB APP: [Activity Dashboard for ArcGIS](http://activitydashboard.arcgis.com) - this free tool can be found in the ArcGIS Marketplace and enables you to quickly view activity-based metrics, real-time use reports and other useful information about your online mapping platform.
+  * SCRIPT: [Create User List CSV](https://github.com/Esri/ago-tools/blob/master/samples/createUserListCSV.py) (include and/or filter by last login date or disabled status)
+  * SCRIPT: [Search All User Items](https://github.com/Esri/ago-tools/blob/master/samples/searchAllUserItems.py) (change to filter by date)
+
+### Credit Usage
+_Excessive or wasteful use of credits will be defined differently for each organization.  Even heavy use of a cloud service often offers the best value. Rather than simply targeting all instances of heavy credit use as excessive, look to identify usage that is not mission critical, duplicates effort or is redundant, or uses services/data that are also available locally._
+* monitor credit usage weekly/monthly
+* determine when additional credits are needed
+* identify/investigate excessive or wasteful use of credits (and evaluate/suggest possible alternate solutions for unjustified usage).
+  * tiled services cached to large scales (cache only scales needed, build large tile packages in Desktop)
+  * large feature services (simplify geometries, publish to Server if available)
+  * duplicate layers (search for layers before publishing)
+  * large/repeated geocoding jobs from same user(s) (encourage use of Desktop/Server locators, discourage re-geocoding of same data, publish commonly used layers to system and publicize them)
+  * large/repeated geo-enrichment jobs from same user(s) (purchase local data, Community Analyst subscription, request analysis by GIS professional)
+
+#### Subscription value
+_Capture information about how the subscription is being used and periodically provide it to members and other stakeholders to communicate its value._
+* How much money is your subscription saving you (ROI) in...hardware? software? data licensing? time?
+* How much faster/more nimble are your organization's mapping capabilities?
+* How many more staff are able to make/share maps?
+* What maps/apps have been...
+  * embedded in website? published? tweeted?
+  * used in periodic meetings?
+  * used to make critical decisions?
+  * noticed/compliments by executives, partners, the public
 
 =========================
 
