@@ -44,7 +44,7 @@ _Identify and investigate excessive or wasteful use of credits (and evaluate/sug
   * Large/repeated geocoding jobs from same user(s) -- try encouraging the use of Desktop/Server locators, discouraging re-geocoding of same data, and/or publishing commonly used layers to system and publicizing them
   * Large/repeated geo-enrichment jobs from same user(s) -- try purchasing local data, Community Analyst subscription, or request analysis by an on-staff GIS professional
 
-#### Subscription value
+### Subscription value
 _Capture information about how the subscription is being used and periodically provide it to members and other stakeholders to communicate its value._
 
 * How much money is your subscription saving you (ROI) in...hardware? software? data licensing? time?
