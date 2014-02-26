@@ -35,12 +35,13 @@ There are several tools available to help administrators obtain information abou
 _Excessive or wasteful use of credits will be defined differently for each organization.  Even heavy use of a cloud service often offers the best value. Rather than simply targeting all instances of heavy credit use as excessive, look to identify usage that is not mission critical, duplicates effort or is redundant, or uses services/data that are also available locally._
 * monitor credit usage weekly/monthly
 * determine when additional credits are needed
-* identify/investigate excessive or wasteful use of credits (and evaluate/suggest possible alternate solutions for unjustified usage).
-  * tiled services cached to large scales (cache only scales needed, build large tile packages in Desktop)
-  * large feature services (simplify geometries, publish to Server if available)
-  * duplicate layers (search for layers before publishing)
-  * large/repeated geocoding jobs from same user(s) (encourage use of Desktop/Server locators, discourage re-geocoding of same data, publish commonly used layers to system and publicize them)
-  * large/repeated geo-enrichment jobs from same user(s) (purchase local data, Community Analyst subscription, request analysis by GIS professional)
+
+_Identify and investigate excessive or wasteful use of credits (and evaluate/suggest possible alternate solutions for unjustified usage). Activities to address through user education are listed below along with possible solutions. _
+  * Tiled services cached to large scales -- try caching only the scales needed or building the tile cache in Desktop (as a tile package) rather than Online.
+  * Large feature services -- try simplifying geometries or publish to an on-premises GIS server, if available
+  * Duplicate layers -- try: searching for layers to see if they are already available before publishing
+  * Large/repeated geocoding jobs from same user(s) -- try encouraging the use of Desktop/Server locators, discouraging re-geocoding of same data, and/or publishing commonly used layers to system and publicizing them
+  * Large/repeated geo-enrichment jobs from same user(s) -- try purchasing local data, Community Analyst subscription, or request analysis by an on-staff GIS professional
 
 #### Subscription value
 _Capture information about how the subscription is being used and periodically provide it to members and other stakeholders to communicate its value._
