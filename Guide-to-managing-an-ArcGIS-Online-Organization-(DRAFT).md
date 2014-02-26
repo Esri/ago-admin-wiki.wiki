@@ -33,10 +33,11 @@ There are several tools available to help administrators obtain information abou
 
 ### Credit Usage
 _Excessive or wasteful use of credits will be defined differently for each organization.  Even heavy use of a cloud service often offers the best value. Rather than simply targeting all instances of heavy credit use as excessive, look to identify usage that is not mission critical, duplicates effort or is redundant, or uses services/data that are also available locally._
+
 * monitor credit usage weekly/monthly
 * determine when additional credits are needed
 
-_Identify and investigate excessive or wasteful use of credits (and evaluate/suggest possible alternate solutions for unjustified usage). Activities to address through user education are listed below along with possible solutions. _
+_Identify and investigate excessive or wasteful use of credits (and evaluate/suggest possible alternate solutions for unjustified usage). Activities to address through user education are listed below along with possible solutions._
   * Tiled services cached to large scales -- try caching only the scales needed or building the tile cache in Desktop (as a tile package) rather than Online.
   * Large feature services -- try simplifying geometries or publish to an on-premises GIS server, if available
   * Duplicate layers -- try: searching for layers to see if they are already available before publishing
@@ -45,6 +46,7 @@ _Identify and investigate excessive or wasteful use of credits (and evaluate/sug
 
 #### Subscription value
 _Capture information about how the subscription is being used and periodically provide it to members and other stakeholders to communicate its value._
+
 * How much money is your subscription saving you (ROI) in...hardware? software? data licensing? time?
 * How much faster/more nimble are your organization's mapping capabilities?
 * How many more staff are able to make/share maps?
