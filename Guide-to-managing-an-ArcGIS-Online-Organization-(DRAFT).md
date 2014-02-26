@@ -17,7 +17,7 @@ _The list below also indicates what python scripts/samples are available to help
 
 ## Monitoring & Reporting
 
-### Monitoring System Usage
+### System Usage
 Some of the basic statistics that are useful for administrators to monitor include:
 * Number of Users - Total, New
 * Number of Groups - Total, New
@@ -33,7 +33,6 @@ There are several tools available to help administrators obtain information abou
 
 ### Credit Usage
 _Excessive or wasteful use of credits will be defined differently for each organization.  Even heavy use of a cloud service often offers the best value. Rather than simply targeting all instances of heavy credit use as excessive, look to identify usage that is not mission critical, duplicates effort or is redundant, or uses services/data that are also available locally._
-
 * monitor credit usage weekly/monthly
 * determine when additional credits are needed
 
@@ -46,7 +45,6 @@ _Identify and investigate excessive or wasteful use of credits (and evaluate/sug
 
 ### Subscription value
 _Capture information about how the subscription is being used and periodically provide it to members and other stakeholders to communicate its value._
-
 * How much money is your subscription saving you (ROI) in...hardware? software? data licensing? time?
 * How much faster/more nimble are your organization's mapping capabilities?
 * How many more staff are able to make/share maps?
