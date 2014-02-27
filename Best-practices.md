@@ -1,6 +1,6 @@
 _More best practices will be posted here in the future, so check back later._
 
-[Governance and Standards](https://github.com/Esri/ago-admin-wiki/wiki/Best-practices#wiki-governance-and-standards) | [Initial Configuration and Rollout](https://github.com/Esri/ago-admin-wiki/wiki/Best-practices#wiki-initial-configuration-and-rollout) | [Curation](https://github.com/Esri/ago-admin-wiki/wiki/Best-practices#wiki-Curation) | [Maintenance](https://github.com/Esri/ago-admin-wiki/wiki/Best-practices#wiki-Maintenance) | [Monitoring and Reporting](#wiki-monitoring-and-reporting)
+[Governance and Standards](#wiki-governance-and-standards) | [Initial Configuration and Rollout](#wiki-Initial-Configuration-and-Rollout) | [Curation](#wiki-Curation) | [Maintenance](#wiki-Maintenance) | [Monitoring and Reporting](#wiki-monitoring-and-reporting)
 
 ## Governance and Standards
 _Establishing a vision, governance policies, and standard practices for your ArcGIS Organization (Online or Portal) is critical for its success.  Here are some important ideas to consider when starting out._
