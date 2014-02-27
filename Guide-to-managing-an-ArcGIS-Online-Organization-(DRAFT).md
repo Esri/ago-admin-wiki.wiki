@@ -8,19 +8,15 @@ _Note: Moving sections below to [[Best Practices]] pages when complete._
 
 ## Curation
 
-The Administrator, or the designated content curator(s) should actively be searching the items in the organization to find and promote the best maps and apps.  There are several places where these items can be posted to get good visibility.
+The Administrator, or the designated content curator(s) should periodically search the new items in the organization to find and promote the best maps and apps.  There are several places where these items can be posted to get good visibility.
 
 * Feature items ribbon on the organization's home page
 * The organization's gallery
 * Other gallery apps (stand-alone or embedded in a website)
 
-To find new content simply run a search for content in your org using your orgID and sort it with the latest items at the top of the search results.  For example:
+To find new content simply run a search for content in your org using your orgID and sort it with the latest items at the top of the search results.  You can start by using the link to "Find...Last items added to the organization" on the right side of the **My Organization** page.  When you find interesting content you can share it right to your feature items or gallery groups.  You'll want to make sure the item has the right permissions (visible by Everyone or your Organization).
 
-```
-http://esrifederal.maps.arcgis.com/home/search.html?q=orgid:hRUr1F8lE8Jq2uJo&t=content&sortField=modified&sortOrder=desc&hideq=true
-```
-
-You can also use the link to "Find...Last items added to the organization." on the right side of the **My Organization** page.
+This is often a good time to remind/teach members about good documentation practices.  If the item description is filled out well and has a good thumbnail image and descriptive tags, then the item is ready to share.  If it is lacking some of these components the you (or the content curator) should contact the item owner and indicate that they did a great job on the map and you want to feature it; however, you'd like them to please improve the item description before promoting it.  Give them some direction about what you'd like them to do.
 
 ## Maintenance Tasks
 
