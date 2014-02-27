@@ -14,7 +14,7 @@ The Administrator, or preferably the designated content curator(s), should perio
 
 * Feature items ribbon on the organization's home page (see [Configure the home page](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Configure_home_page/010q000000mr000000/))
 * The organization's gallery (see [Configure the gallery](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Configure_gallery/010q000000mp000000/))
-* Other stand-alone gallery apps (see [Create apps from groups](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Create_apps_from_groups/010q000000n1000000/))
+* Stand-alone gallery apps (see [Create apps from groups](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Create_apps_from_groups/010q000000n1000000/))
 * Galleries embedded in websites (see [Embed maps and groups](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Embed_maps_and_groups/010q00000095000000/))
 
 To find new content simply run a search for content in your org using your orgID and sort it with the latest items at the top of the search results.  You can start by using the link to "Find...Last items added to the organization" on the right side of the **My Organization** page.  When you find interesting content you can share it right to your feature items or gallery groups.  You'll want to make sure the item has the right permissions (visible by Everyone or your Organization).
