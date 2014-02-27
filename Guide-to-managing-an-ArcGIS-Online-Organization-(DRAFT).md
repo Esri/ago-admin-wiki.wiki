@@ -10,7 +10,7 @@ _Note: Moving sections below to [[Best Practices]] pages when complete._
 
 _Promoting your organization's best examples of maps and apps improves the visibility of your mapping platform and also is a good way to educate participants on best practices and quality standards._
 
-The Administrator, or preferably the designated content curator(s), should periodically search the new items in the organization to find and promote the best maps and apps.  There are several places where these items can be posted to get good visibility.
+The Administrator, or preferably the designated content curator(s) (see [[Administrative roles]]), should periodically search the new items in the organization to find and promote the best maps and apps.  There are several places where these items can be posted to get good visibility.
 
 * Feature items ribbon on the organization's home page (see [Configure the home page](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Configure_home_page/010q000000mr000000/))
 * The organization's gallery (see [Configure the gallery](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Configure_gallery/010q000000mp000000/))
