@@ -6,6 +6,22 @@ _Note: Moving sections below to [[Best Practices]] pages when complete._
 1. Maintenance
 1. Reporting
 
+## Curation
+
+The Administrator, or the designated content curator(s) should actively be searching the items in the organization to find and promote the best maps and apps.  There are several places where these items can be posted to get good visibility.
+
+* Feature items ribbon on the organization's home page
+* The organization's gallery
+* Other gallery apps (stand-alone or embedded in a website)
+
+To find new content simply run a search for content in your org using your orgID and sort it with the latest items at the top of the search results.  For example:
+
+```
+http://esrifederal.maps.arcgis.com/home/search.html?q=orgid:hRUr1F8lE8Jq2uJo&t=content&sortField=modified&sortOrder=desc&hideq=true
+```
+
+You can also use the link to "Find...Last items added to the organization." on the right side of the **My Organization** page.
+
 ## Maintenance Tasks
 
 _The main components of an ArcGIS Organization are **users, items, and groups**.  For each of these components there are maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for the members.  These maintenance tasks also improve the security of your organization and help you get the most value for your service credits._
