@@ -8,6 +8,8 @@ _Note: Moving sections below to [[Best Practices]] pages when complete._
 
 ## Curation
 
+_Promoting your organization's best examples of maps and apps is a good way to improve visibility of your mapping platform and also educates other members on best practices and quality standards._
+
 The Administrator, or preferably the designated content curator(s), should periodically search the new items in the organization to find and promote the best maps and apps.  There are several places where these items can be posted to get good visibility.
 
 * Feature items ribbon on the organization's home page
