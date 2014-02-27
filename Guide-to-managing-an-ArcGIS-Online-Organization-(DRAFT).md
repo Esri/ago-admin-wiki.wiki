@@ -17,7 +17,7 @@ The Administrator, or preferably the designated content curator(s) (see [[Admini
 * Stand-alone gallery apps (see [Create apps from groups](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Create_apps_from_groups/010q000000n1000000/))
 * Galleries embedded in websites (see [Embed maps and groups](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Embed_maps_and_groups/010q00000095000000/))
 
-To find new content simply search using your orgID and sort the results starting with the most recent items.  You can use the link to "Find...Last items added to the organization" on the right side of the **My Organization** page.  When you find interesting content you can share it to your feature items or gallery groups.  You'll want to make sure the item has the right permissions (visible by Everyone or your Organization).
+To find new content simply search using the link to "Find...Last items added to the organization" on the right side of the **My Organization** page.  When you find interesting content you can share it to your feature items or gallery groups.  You'll want to make sure the item has the right permissions (visible by Everyone or your Organization).
 
 This is also a good way to remind/teach members about good documentation practices.  If the item description is filled out well and has a good thumbnail image and descriptive tags, then the item is ready to share.  If it is lacking some of these components then you (or the content curator) should contact the item owner and indicate that they did a great job on the map or app and you want to feature it; however, you'd like them to improve the item description before promoting it.  Give them some direction about what you'd like them to do.
 
