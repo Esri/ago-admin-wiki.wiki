@@ -1,7 +1,6 @@
 _More best practices will be posted here in the future, so check back later._
 
-[Governance and Standards](#wiki-governance-and-standards) | [Initial Configuration and Rollout](#wiki-initial-configuration-and-rollout)
-[Curation](#wiki-curation) | [Maintenance](#wiki-maintenance) | [Monitoring and Reporting](#wiki-monitoring-and-reporting)
+Jump to: [Governance and Standards](#wiki-governance-and-standards) || [Initial Configuration and Rollout](#wiki-initial-configuration-and-rollout) || [Curation](#wiki-curation) || [Maintenance](#wiki-maintenance) || [Monitoring and Reporting](#wiki-monitoring-and-reporting)
 
 ## Governance and Standards
 _Establishing a vision, governance policies, and standard practices for your ArcGIS Organization (Online or Portal) is critical for its success.  Here are some important ideas to consider when starting out._
