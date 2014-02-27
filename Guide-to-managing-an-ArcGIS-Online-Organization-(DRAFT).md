@@ -8,7 +8,7 @@ _Note: Moving sections below to [[Best Practices]] pages when complete._
 
 ## Curation
 
-_Promoting your organization's best examples of maps and apps is a good way to improve visibility of your mapping platform and also educates other members on best practices and quality standards._
+_Promoting your organization's best examples of maps and apps improves the visibility of your mapping platform and also is a good way to educate participants on best practices and quality standards._
 
 The Administrator, or preferably the designated content curator(s), should periodically search the new items in the organization to find and promote the best maps and apps.  There are several places where these items can be posted to get good visibility.
 
@@ -17,9 +17,9 @@ The Administrator, or preferably the designated content curator(s), should perio
 * Stand-alone gallery apps (see [Create apps from groups](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Create_apps_from_groups/010q000000n1000000/))
 * Galleries embedded in websites (see [Embed maps and groups](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Embed_maps_and_groups/010q00000095000000/))
 
-To find new content simply run a search for content in your org using your orgID and sort it with the latest items at the top of the search results.  You can start by using the link to "Find...Last items added to the organization" on the right side of the **My Organization** page.  When you find interesting content you can share it right to your feature items or gallery groups.  You'll want to make sure the item has the right permissions (visible by Everyone or your Organization).
+To find new content simply search using your orgID and sort the results starting with the most recent items.  You can use the link to "Find...Last items added to the organization" on the right side of the **My Organization** page.  When you find interesting content you can share it to your feature items or gallery groups.  You'll want to make sure the item has the right permissions (visible by Everyone or your Organization).
 
-This is often a good time to remind/teach members about good documentation practices.  If the item description is filled out well and has a good thumbnail image and descriptive tags, then the item is ready to share.  If it is lacking some of these components the you (or the content curator) should contact the item owner and indicate that they did a great job on the map and you want to feature it; however, you'd like them to please improve the item description before promoting it.  Give them some direction about what you'd like them to do.
+This is also a good way to remind/teach members about good documentation practices.  If the item description is filled out well and has a good thumbnail image and descriptive tags, then the item is ready to share.  If it is lacking some of these components then you (or the content curator) should contact the item owner and indicate that they did a great job on the map or app and you want to feature it; however, you'd like them to improve the item description before promoting it.  Give them some direction about what you'd like them to do.
 
 ## Maintenance Tasks
 
