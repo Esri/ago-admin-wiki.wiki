@@ -8,7 +8,7 @@ _Note: Moving sections below to [[Best Practices]] pages when complete._
 
 ## Curation
 
-The Administrator, or the designated content curator(s), should periodically search the new items in the organization to find and promote the best maps and apps.  There are several places where these items can be posted to get good visibility.
+The Administrator, or preferably the designated content curator(s), should periodically search the new items in the organization to find and promote the best maps and apps.  There are several places where these items can be posted to get good visibility.
 
 * Feature items ribbon on the organization's home page
 * The organization's gallery
