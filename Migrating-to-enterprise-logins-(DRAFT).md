@@ -1,5 +1,7 @@
 ### Things to know before migration
 
+_It's advisable to make members aware of these considerations before looking for candidates to migrate._
+
 * **Esri Maps for Office** - Any layers/maps shared from Excel can no longer be updated once the items have been migrated to the new enterprise login account. The layers will continue to exist in their current form, but if they need to be updated they must be republished (and then any related maps/apps must be updated with the new layers).
 * **Desktop** - Testing indicates that hosted layers shared from Desktop can be accessed and updated ("overwritten") from your new enterprise login account.
 * **Esri Apps** - Support for enterprise logins is listed below (still investigating...).
@@ -12,6 +14,16 @@
   * Landscape Apps: **NO**
 
 ### Actions for users to complete migration of content to new EL account
+
+_It's also recommended to send each member an informational email after their content has been migrated.  This will familiarize them with the process for logging in using their new EL account and also inform them of some actions they need to take to ensure their new account works with their apps and is complete.  HERE is a sample email you can use to get started._
+
+To log in to ArcGIS Online using your [organization name] account:
+
+1. Go to http://[YourOrg].maps.arcgis.com
+1. Select the option to log in "Using Your [Organization] Account."
+1. Enter your credentials, if needed (this step may occur automatically)
+
+Once you have logged in follow the steps below to complete your migration.
 
 1. Spot check items and groups and let the admin know if things look good.
 1. Complete the user profile for your new account:
