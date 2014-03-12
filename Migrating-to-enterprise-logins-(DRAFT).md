@@ -1,14 +1,17 @@
 ### Things to know before migration
 
-* Any layers/maps you have shared from Excel can no longer be able to be updated once they have been migrated to your new enterprise login account. The layers will continue to exist in their current form, but if they need to be updated they must be republished (and then any related maps/apps must be updated with the new layers).
-* Testing indicates that hosted layers shared from Desktop can be accessed and updated ("overwritten") from your new enterprise login account.
-* Still investigating...which Esri Apps support enterprise logins
-  * Activity Dashboard -- **no**
-  * Ops Dashboard ??
-  * Collector ??
-  * Community Analyst ??
+* **Esri Maps for Office** - Any layers/maps you have shared from Excel can no longer be able to be updated once they have been migrated to your new enterprise login account. The layers will continue to exist in their current form, but if they need to be updated they must be republished (and then any related maps/apps must be updated with the new layers).
+* **Desktop** - Testing indicates that hosted layers shared from Desktop can be accessed and updated ("overwritten") from your new enterprise login account.
+* **Esri Apps** - Support for enterprise logins is listed below (still investigating...).
+  * Activity Dashboard: **NO**
+  * Collector: Yes
+  * Community/Business Analyst: **NO** (Yes, via undocumented URL parameter)
+  * Esri Insights: **NO**
+  * Esri Maps for Office: Yes
+  * Operations Dashboard: Yes
+  * Landscape Apps: **NO**
 
-### Actions for users to complete migration
+### Actions for users to complete migration of content to new EL account
 
 1. Spot check items and groups and let the admin know if things look good.
 1. Complete the user profile for your new account:
@@ -28,5 +31,5 @@
 
 * URLs for groups will change.
   * This shouldn't affect anything with AGO, but might break and saved/registered bookmarks to groups.
-* Still investigating how to use Esri Apps (Community Analyst, Collector, etc.) with enterprise logins
+* Some Esri Apps (Community Analyst, Landscape Modeler, etc.) do not (yet) support enterprise logins
   * May still need to keep an ArcGIS account for use with these apps.
