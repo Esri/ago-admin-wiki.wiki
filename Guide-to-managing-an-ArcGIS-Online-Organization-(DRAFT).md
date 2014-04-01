@@ -6,6 +6,29 @@ _Note: Moving sections below to [[Best Practices]] pages when complete._
 1. Maintenance
 1. Reporting
 
+## Governance
+### Publishing Workflows for Portal
+
+_There are many paths to publishing your data as web services when using Portal with a hosted GIS server site, and each has benefits and limitations.  Below is a summary of these options and some of the main considerations for each._
+
+#### From Desktop to Portal
+* Service Type(s): feature and tile
+* Notes: No OGC support at time of publishing (admin could later enable KML, WMS, etc.)
+
+#### From Desktop to Server
+* Service Type(s): map, feature, tile (via cached map)
+* Optional OGC support available at time of publishing
+
+#### From Portal (to Portal only)
+* Service type(s): map notes, web map layer, features
+* Publish feature service if the layer should be searchable and useable by others
+* Use a web map layer when adding smaller CSV or shapefile sources that don't need to be reused in other maps.
+* Use Map notes if you are sketching new information that will be used with the current map only
+
+#### From Esri Maps for... to Portal
+* Service type(s): features
+* For people comfortable with Excel
+
 ## Maintenance Tasks
 
 _The main components of an ArcGIS Organization are **users, items, and groups**.  For each of these components there are maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for the members.  These maintenance tasks also improve the security of your organization and help you get the most value for your service credits._
