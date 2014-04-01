@@ -2,7 +2,7 @@ _This page has tools (web apps and python libraries/scripts) to help you adminis
 
 ##Web Apps
 
-**[ArcGIS Online Assistant](https://s3.amazonaws.com/dtc-apps/AgolAssistant/index.html)** - _Adds capabilities for working with your ArcGIS Online or Portal for ArcGIS account and content. The source code for this tool is on GitHub; contribute code, log issues or enhancements [here](https://github.com/Esri/ago-assistant)._
+**[ArcGIS Online Assistant](https://ago-assistant.esri.com)** - _Adds capabilities for working with your ArcGIS Online or Portal for ArcGIS account and content. The source code for this tool is on GitHub; contribute code, log issues or enhancements [here](https://github.com/Esri/ago-assistant)._
 
 * Copy content between accounts in different organizations or Portals
 * Inspect (view the JSON) for your content
