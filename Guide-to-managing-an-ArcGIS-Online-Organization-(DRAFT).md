@@ -13,11 +13,12 @@ _There are many paths to publishing your data as web services when using Portal 
 
 #### From Desktop to Portal
 * Service Type(s): feature and tile
-* Notes: No OGC support at time of publishing (admin could later enable KML, WMS, etc.)
+* No OGC support at time of publishing (admin can later enable KML, WMS, etc. on the published service)
 
 #### From Desktop to Server
 * Service Type(s): map, feature, tile (via cached map)
 * Optional OGC support available at time of publishing
+* For large tile services, create a tile package on Desktop and upload to/publish from Portal to avoid using server resources for caching, if constrained.
 
 #### From Portal (to Portal only)
 * Service type(s): map notes, web map layer, features
