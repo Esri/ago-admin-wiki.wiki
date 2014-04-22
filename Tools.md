@@ -33,7 +33,7 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 _If you haven't used Python on your machine yet, see these instructions on how to [[set up your machine for Python admin scripting]].  See also the [resources for developers](https://github.com/Esri/ago-admin-wiki/wiki/Resources#wiki-for-developers) for tutorials and other Python samples._
 
-**[PortalPy](https://github.com/Esri/portalpy)** - _Python library that helps with portal admin tasks._ (**added 22 Apr 2014**)
+**[PortalPy](https://github.com/Esri/portalpy)** - _Python module that allows you to administer Portal for ArcGIS and ArcGIS Online._ (**added 22 Apr 2014**)
 
 **[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
