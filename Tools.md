@@ -1,4 +1,4 @@
-_This page has tools (web apps and python libraries/scripts) to help you administer your ArcGIS Online subscription or Portal for ArcGIS instance._
+_This page has tools (web apps and Python libraries/scripts) to help you administer your ArcGIS Online subscription or Portal for ArcGIS instance._
 
 ##Web Apps
 
@@ -31,7 +31,7 @@ _This page has tools (web apps and python libraries/scripts) to help you adminis
 
 ##Python modules and scripts
 
-_If you haven't used python on your machine yet, see these instructions on how to [[set up your machine for python admin scripting]].  See also the [resources for developers](https://github.com/Esri/ago-admin-wiki/wiki/Resources#wiki-for-developers) for tutorials and other python samples._
+_If you haven't used Python on your machine yet, see these instructions on how to [[set up your machine for Python admin scripting]].  See also the [resources for developers](https://github.com/Esri/ago-admin-wiki/wiki/Resources#wiki-for-developers) for tutorials and other Python samples._
 
 **[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
