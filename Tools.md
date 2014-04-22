@@ -33,6 +33,8 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 _If you haven't used Python on your machine yet, see these instructions on how to [[set up your machine for Python admin scripting]].  See also the [resources for developers](https://github.com/Esri/ago-admin-wiki/wiki/Resources#wiki-for-developers) for tutorials and other Python samples._
 
+**[PortalPy](https://github.com/Esri/portalpy)** - _Python library that helps with portal admin tasks._ (**added 22 Apr 2014**)
+
 **[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
 * Update web map layer URLs
@@ -50,8 +52,6 @@ _If you haven't used Python on your machine yet, see these instructions on how t
 **[Script: Pull Hosted Features](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ (added 15 Oct 2013, **updated 03 Jan 2014**)
 
 **[Script: Resize images for thumbnails](https://github.com/tswanson/Photoresize)** - _Resizes a folder of images to the correct size for use as item/group thumbnails._ (**added 27 Jan 2014**)
-
-**PortalPy** - _Python library that helps with portal admin tasks....coming soon_
 
 ##Other Tools
 **[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)** - _Desktop add-in that enables batch registration of services from a GIS server to ArcGIS Online.  This should also work for 10.2. There is also a 10.0 version available [here](http://blogs.esri.com/esri/apl/2010/12/11/arcgis-online-service-publisher/)._
