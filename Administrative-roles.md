@@ -12,3 +12,5 @@ _Each role should be assigned to someone, and the assignments should be well kno
 * **Technical Support Specialist** - primary point of contact for anyone that has questions on how to use the system
 * **Training Manager** - collects, produces, and makes available training materials to educate new members on basic operation of the system and power users about best practices and tips and tricks.  Also communicates the benefits/impacts of new features and system updates at/before each new software release.
 * **Authorized Purchaser** - approves the purchase of additional credits/users
+* **Open Data Site Administrator** - creates and manages open data sites
+* **Open Data Curator** - creates and manages open data groups, manages membership and content of open data groups
