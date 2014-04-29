@@ -16,7 +16,7 @@ _It's advisable to make members aware of these considerations before looking for
 
 ### Actions for users to complete migration of content to new EL account
 
-_It's also recommended to send each member an informational email after their content has been migrated.  This will familiarize them with the process for logging in using their new EL account and also inform them of some actions they need to take to ensure their new account works with their apps and is complete.  HERE is a sample email you can use to get started._
+_It's also recommended to send each member an informational email after their content has been migrated.  This will familiarize them with the process for logging in using their new EL account and also inform them of some actions they need to take to ensure their new account works with their apps and is complete.  Here is a sample set of instructions to include in such an email:_
 
 To log in to ArcGIS Online using your [organization name] account:
 
