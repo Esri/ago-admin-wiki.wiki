@@ -5,6 +5,7 @@ _It's advisable to make members aware of these considerations before looking for
 * **Esri Maps for Office** - Any layers/maps shared from Excel can no longer be updated once the items have been migrated to the new enterprise login account. The layers will continue to exist in their current form, but if they need to be updated they must be republished (and then any related maps/apps must be updated with the new layers).
 * **Desktop** - Testing indicates that hosted layers shared from Desktop can be accessed and updated ("overwritten") from your new enterprise login account.
 * **Esri Apps** - Support for enterprise logins is listed below (still investigating...).
+  * Explorer (iOS/Android): Yes
   * Activity Dashboard: **NO**
   * Collector: Yes
   * Community/Business Analyst: **NO** (Yes, via undocumented URL parameter)
