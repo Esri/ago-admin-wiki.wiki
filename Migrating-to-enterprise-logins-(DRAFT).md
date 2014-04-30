@@ -13,6 +13,7 @@ _It's advisable to make members aware of these considerations before looking for
   * Esri Maps for Office: Yes
   * Operations Dashboard: Yes
   * Landscape Apps: **NO**
+  * ArcGIS Pro (beta1): **NO**
 
 ### Actions for users to complete migration of content to new EL account
 
