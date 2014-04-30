@@ -6,7 +6,7 @@ _It's advisable to make members aware of these considerations before looking for
 * **Desktop** - Testing indicates that hosted layers shared from Desktop can be accessed and updated (i.e., "overwritten") from your new enterprise login account.
 * **Esri Apps** - Support for enterprise logins is listed below (still investigating...).
   * Supported
-    * Explorer (iOS/Android)
+    * Explorer (iOS)
     * Collector
     * Esri Maps for Office
     * Operations Dashboard
