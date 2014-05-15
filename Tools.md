@@ -35,11 +35,17 @@ _If you haven't used Python on your machine yet, see these instructions on how t
 
 **[PortalPy](https://github.com/Esri/portalpy)** - _Python module that allows you to administer Portal for ArcGIS and ArcGIS Online._ (**added 22 Apr 2014**)
 
-**[Package: ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
+**[ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
 * Update web map layer URLs
 * Find new users and add them to a list of groups
 * Move all items and transfer ownership and membership of groups between accounts, useful for transitioning to Enterprise logins
+
+**[ArcREST](https://github.com/Esri/ArcREST)** - _A set of python tools to assist working with ArcGIS REST API for ArcGIS Server (AGS) ,ArcGIS Online (AGOL), and ArcGIS WebMap JSON._  (**added 15 May 2014**) Features include:
+* Add, Delete, Update and Query Feature Services
+* Upload attachments to feature services
+* Publish an MXD to AGOL as a feature service
+* Get AGOL,AGS item information
 
 **[Script: Add item](https://github.com/tswanson/AGO_AddItem_Basemap)** - _Adds an item, such as a web map that will be used as a basemap.  This script can be used to add a two-layer basemap item (i.e., basemap + reference layer, like Esri's "Imagery and Labels" basemap) using [this code snippet](https://gist.github.com/oevans/471db96ba59f19252b4a)._
 
