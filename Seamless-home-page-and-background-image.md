@@ -1,5 +1,7 @@
 _This hack lets you create a home page where the banner image and homepage are in perfect alignment (e.g., see [Iowa DOT's home page](http://iowadot.maps.arcgis.com/home/))._
 
+**NEW** - you can also try [this alternate method](https://github.com/Esri/ago-admin-wiki/issues/6#issue-33688256) of creating a seamless background image. (**added 2014 May 16**)
+
 Procedure:
 
 1. Find a big image to use for the background
