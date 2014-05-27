@@ -1,4 +1,4 @@
-_More best practices will be posted here in the future, so check back later. Some are already started in the [[Drafts]] section._
+_More best practices will be posted here in the future, so check back later. Some are already started in the [[Guide to managing an ArcGIS Online Organization (DRAFT)]] section._
 
 1. [Governance and Standards](#wiki-governance-and-standards)
 1. [Initial Configuration and Rollout](#wiki-initial-configuration-and-rollout)
