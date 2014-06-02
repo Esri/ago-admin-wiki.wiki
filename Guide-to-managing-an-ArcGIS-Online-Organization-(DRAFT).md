@@ -40,6 +40,8 @@ _The list below also indicates what python scripts/samples are available to help
 * [[Maintenance Tasks: Items]]
 * [[Maintenance Tasks: Groups]]
 
+Here's some info on [[Migrating to enterprise logins (DRAFT)]]
+
 ## Monitoring & Reporting
 
 ### System Usage
