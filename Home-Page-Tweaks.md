@@ -8,3 +8,4 @@ These tweaks and hacks let you modify the appearance/format of your ArcGIS Onlin
 * [Change font colors for home page header/footer](https://gist.github.com/oevans/6190197)
 * [[Seamless home page and background image]]
 * [Remove background and shadow from description](https://gist.github.com/sam-berg/11229497) (added 2014 Apr 24)
+* [Style overrides for Home page featured content text (blog)](http://blogs.esri.com/esri/arcgis/2014/04/28/style-overrides-home-page-featured-content-text/) (added 2014 Jun 10)
