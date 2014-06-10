@@ -1,5 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
+* 2014 Jun 10 - Added link to Home page style overrides blog post to [[Home Page Tweaks]]
 * 2014 May 16 - Added alternate method of producing seamless background image [here](https://github.com/Esri/ago-admin-wiki/wiki/Seamless-home-page-and-background-image)
 * 2014 May 15 - Added ArcREST to [Tools](https://github.com/Esri/ago-admin-wiki/wiki/Tools#wiki-python-modules-and-scripts)
 * 2014 Apr 24 - Added tip for removing background/shadow from description to [[Home Page Tweaks]]
