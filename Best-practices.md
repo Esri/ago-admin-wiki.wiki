@@ -10,6 +10,7 @@ _More best practices will be posted here in the future, so check back later. Som
 _Establishing a vision, governance policies, and standard practices for your ArcGIS Organization (Online or Portal) is critical for its success.  Here are some important ideas to consider when starting out._
 * Establish [[Administrative Roles]]
 * [[Standards for organizing "My Content"]]
+* [Best practices for Item Properties/metadata](https://community.esri.com/blogs/eric/2014/06/25/best-practice-to-edit-item-properties-on-arcgis-online)
 
 ## Initial Configuration and Rollout
 _The initial setup and configuration of an ArcGIS Organization is well documented in the ArcGIS Online Quick Start Guide, the "Seven Steps for Success..." article, and other existing materials. See the Configuration section of the [[Resources]] wiki page to access these documents._
