@@ -17,7 +17,8 @@ _Also, here are some great general resources:_
     * [Photoshop Template](http://www.arcgis.com/home/item.html?id=a8119e616b3848deae0a23adac18f0d0) -  PSD file for creating home page backgrounds and banners
     * [Useful links/icons for home page](https://esri.app.box.com/HomePageIcons) - Nice icons (and required HTML code) that can be added to the ArcGIS Online home page description area to link people to information and training on how to use your site.  See [MapIT Minneapolis](http://cityoflakes.maps.arcgis.com/home/) as an example of these icons in action.
 
-![Home Page Icons Examples](http://www.arcgis.com/sharing/rest/content/items/58f625ff4f084a2aafcf057b243045f5/data)
+![Home Page Icons (color)](http://www.arcgis.com/sharing/rest/content/items/93831e4a64b34993b23003e5fc574ccb/data)
+![Home Page Icons (grey)](http://www.arcgis.com/sharing/rest/content/items/6ea8eef6a72b4d48ae0f73b4c19d132e/data)
 
   * Blog posts
     * [Home page banner redux](http://blogs.esri.com/esri/arcgis/2013/03/14/home-page-banner-redux/) - March 14, 2013
