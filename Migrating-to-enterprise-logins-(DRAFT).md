@@ -10,18 +10,22 @@ _It's advisable to make members aware of these considerations before looking for
     * Collector
     * Esri Maps for Office
     * Operations Dashboard
-  * Not yet supported (4/30/2014):
     * Activity Dashboard
-    * Community/Business Analyst (Yes, via undocumented URL parameter)
+    * GeoPlanner
     * Esri Insights
-    * Landscape Apps
+  * Not yet supported (4/30/2014):
+    * Community/Business Analyst (Yes, via undocumented URL parameter)
     * ArcGIS Pro (beta1)
 
 ### Actions for users to complete migration of content to new EL account
 
 _It's also recommended to send each member an informational email after their content has been migrated.  This will familiarize them with the process for logging in using their new EL account and also inform them of some actions they need to take to ensure their new account works with their apps and is complete.  Here is a sample set of instructions to include in such an email:_
 
-To log in to ArcGIS Online using your [organization name] account:
+Hello,
+
+Your online mapping account has been migrated to a [your organization] account. All your groups and items have been migrated and your role has been preserved, so nothing other than your login experience will change.
+
+To log in to ArcGIS Online using your new [organization name] account:
 
 1. Go to http://[YourOrg].maps.arcgis.com
 1. Select the option to log in "Using Your [Organization] Account."
@@ -29,11 +33,11 @@ To log in to ArcGIS Online using your [organization name] account:
 
 Once you have logged in follow the steps below to complete your migration.
 
-1. Spot check items and groups and let the admin know if things look good.
+1. Spot check items and groups and let your administrator know if you find anything missing or different.
 1. Complete the user profile for your new account:
-  * Change display name to your full name (it may show an internal username after your first login, depending on the configuration)
+  * Change the display name to your full name (it may show an internal username after your first login, depending on the configuration)
   * Upload a professional photo
-  * Confirm your profile visiblity is “Everyone (public)"
+  * Confirm your profile visiblity is “Everyone (public)" [_this is an optional step, you may want to omit it or instruct members to make their profile visible to the organization only_]
   * See [here](http://resources.arcgis.com/en/help/arcgisonline/index.html#//010q0000002n000000) for help on how to update your profile.
   * See [here](http://blogs.esri.com/esri/arcgis/2010/06/23/improving-your-arcgis-online-profile/), [here](http://blogs.esri.com/esri/arcgis/2012/06/01/show-your-best-profile/), and [here](http://blogs.esri.com/esri/arcgis/2012/11/28/formatting-agol-profile/) for best practices for making a good profile:
 1. Esri Maps for Office
@@ -41,7 +45,7 @@ Once you have logged in follow the steps below to complete your migration.
     * Open Excel > File menu > Esri Maps > set ArcGIS Connection to http://[yourorg].maps.arcgis.com
     * Repeat previous steps with PowerPoint
 1. Notify the administrator that these items are complete
-  * Your old account will be deleted within two weeks
+  * Your old account will be deleted within [two weeks]
 
 ### Notes
 
