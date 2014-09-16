@@ -42,6 +42,6 @@ _There are python scripts/samples available to help with these tasks in our [ago
 * [[Maintenance Tasks: Items]]
 * Maintenance Tasks: Groups (in progress)
 
-## Monitoring and Reporting
+## Monitoring and Reporting (see draft [here](https://github.com/Esri/ago-admin-wiki/wiki/Guide-to-managing-an-ArcGIS-Online-Organization-%28DRAFT%29#monitoring--reporting))
 * System usage (in progress)
 * Credit usage (in progress) 
