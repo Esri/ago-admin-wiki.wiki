@@ -18,7 +18,7 @@ _It's advisable to make members aware of these considerations before looking for
   * Not yet supported (9/16/2014):
     * Community/Business Analyst (Yes, via undocumented URL parameter)
 
-### Actions for users to complete migration of content to new EL account
+### Actions for members to complete migration of content to new EL account
 
 _It's recommended to send each member an informational email after their account and content have been migrated.  This will familiarize them with the new process for logging in using their new EL account and also inform them of some actions they need to take to ensure their new account works with their apps and is complete.  Here is a sample set of instructions to include in such an email:_
 
