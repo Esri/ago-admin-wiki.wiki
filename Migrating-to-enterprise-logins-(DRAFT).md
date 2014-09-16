@@ -13,9 +13,9 @@ _It's advisable to make members aware of these considerations before looking for
     * Activity Dashboard
     * GeoPlanner
     * Esri Insights
-  * Not yet supported (9/12/2014):
+    * ArcGIS Pro (beta5)
+  * Not yet supported (9/16/2014):
     * Community/Business Analyst (Yes, via undocumented URL parameter)
-    * ArcGIS Pro (beta1)
 
 ### Actions for users to complete migration of content to new EL account
 
