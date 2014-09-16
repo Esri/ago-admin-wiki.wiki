@@ -4,7 +4,8 @@ _It's advisable to make members aware of these considerations before looking for
 
 * **Esri Maps for Office** - Any layers/maps shared from Excel can no longer be updated once the items have been migrated to the new enterprise login account. The layers will continue to exist in their current form, but if they need to be updated they must be republished (and then any related maps/apps must be updated with the new layers).
 * **Desktop** - Testing indicates that hosted layers shared from Desktop can be accessed and updated (i.e., "overwritten") from your new enterprise login account.
-* **Esri Apps** - Support for enterprise logins is listed below.
+* **Group URLs** -  URLs for groups will change. This shouldn't impact many users or workflows, but it might break any saved/registered bookmarks to groups.
+* **Esri Apps** - Some Esri Apps do not (yet) support enterprise logins, so some members may need to keep their ArcGIS Online accounts until these apps add support for ELs. Support for enterprise logins is listed below.
   * Supported
     * Explorer (iOS, Mac)
     * Collector
@@ -46,10 +47,3 @@ Once you have logged in follow the steps below to complete your migration.
     * Repeat previous steps with PowerPoint
 1. Notify the administrator that these items are complete
   * Your old account will be deleted within [two weeks]
-
-### Notes
-
-* URLs for groups will change.
-  * This shouldn't impact many users or workflows, but it might break any saved/registered bookmarks to groups.
-* Some Esri Apps (e.g., Community Analyst) do not (yet) support enterprise logins
-  * Some members may need to keep their ArcGIS account until these apps add support for ELs.
