@@ -1,4 +1,4 @@
-### Things to know before migration
+### Things to know before migration to Enterprise Logins (ELs)
 
 _It's advisable to make members aware of these considerations before looking for candidates to migrate._
 
@@ -19,7 +19,7 @@ _It's advisable to make members aware of these considerations before looking for
 
 ### Actions for users to complete migration of content to new EL account
 
-_It's also recommended to send each member an informational email after their content has been migrated.  This will familiarize them with the process for logging in using their new EL account and also inform them of some actions they need to take to ensure their new account works with their apps and is complete.  Here is a sample set of instructions to include in such an email:_
+_It's recommended to send each member an informational email after their account and content have been migrated.  This will familiarize them with the new process for logging in using their new EL account and also inform them of some actions they need to take to ensure their new account works with their apps and is complete.  Here is a sample set of instructions to include in such an email:_
 
 Hello,
 
@@ -37,7 +37,7 @@ Once you have logged in follow the steps below to complete your migration.
 1. Complete the user profile for your new account:
   * Change the display name to your full name (it may show an internal username after your first login, depending on the configuration)
   * Upload a professional photo
-  * Confirm your profile visiblity is “Everyone (public)" [_this is an optional step, you may want to omit it or instruct members to make their profile visible to the organization only_]
+  * Confirm your profile visiblity is “Everyone (public)" [_this is an optional step, you may want to omit it or instruct members to confirm their profile visible at least to the organization_]
   * See [here](http://resources.arcgis.com/en/help/arcgisonline/index.html#//010q0000002n000000) for help on how to update your profile.
   * See [here](http://blogs.esri.com/esri/arcgis/2010/06/23/improving-your-arcgis-online-profile/), [here](http://blogs.esri.com/esri/arcgis/2012/06/01/show-your-best-profile/), and [here](http://blogs.esri.com/esri/arcgis/2012/11/28/formatting-agol-profile/) for best practices for making a good profile:
 1. Esri Maps for Office
@@ -50,6 +50,6 @@ Once you have logged in follow the steps below to complete your migration.
 ### Notes
 
 * URLs for groups will change.
-  * This shouldn't affect anything with AGO, but might break and saved/registered bookmarks to groups.
-* Some Esri Apps (Community Analyst, Landscape Modeler, etc.) do not (yet) support enterprise logins
-  * May still need to keep an ArcGIS account for use with these apps.
+  * This shouldn't impact many users or workflows, but it might break any saved/registered bookmarks to groups.
+* Some Esri Apps (e.g., Community Analyst) do not (yet) support enterprise logins
+  * Some members may need to keep their ArcGIS account until these apps add support for ELs.
