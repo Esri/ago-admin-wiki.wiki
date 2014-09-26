@@ -56,4 +56,4 @@ _As an administrator, developers may come to you asking questions about how to u
   * [Converting ArcGIS UNIX time to a standard readable date/time format](https://gist.github.com/oevans/6093614)
   * See also the [Tools](https://github.com/Esri/ago-admin-wiki/wiki/Tools#python-modules-and-scripts) page for python packages for admin scripters
   * Tweaks for web app templates:
-    * [Change color/disable map selection cross-hairs/border](https://gist.github.com/oevans/91e073700e11eae78874)
+    * [Change color/disable map selection cross-hairs/border](https://gist.github.com/oevans/91e073700e11eae78874).  See [example](http://wdcstudioapps.esri.com/apps/2014/09/poverty-in-america/index.html) where selection color changed to red.
