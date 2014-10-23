@@ -1,5 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
+* 2014 Oct 23 - Updated and moved [[Migrating to enterprise logins]] topic out of DRAFT
 * 2014 Sep 26 - Added tweaks for web app templates section to bottom of [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#for-developers)
 * 2014 Jun 30 - Added home page icons/links to [Configuration Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#configuration)
 * 2014 Jun 30 - Added Best practices for Item Properties to [Best Practices](https://github.com/Esri/ago-admin-wiki/wiki/Best-practices#governance-and-standards)
