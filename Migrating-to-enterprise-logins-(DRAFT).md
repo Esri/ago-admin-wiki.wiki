@@ -5,8 +5,8 @@ _It's advisable to make members aware of these considerations when finding candi
 * **Esri Maps for Office** - Any layers/maps shared from Excel can no longer be updated once the items have been migrated to the new enterprise login account. The layers will continue to exist in their current form, but if they need to be updated they must be republished (and then any related maps/apps must be updated with the new layers).
 * **Desktop** - Testing indicates that hosted layers shared from Desktop can be accessed and updated (i.e., "overwritten") from your new enterprise login account.
 * **Group URLs** -  URLs for groups will change. This shouldn't impact many users or workflows, but it might break any saved/registered bookmarks to groups.
-* **Esri Apps** - Some Esri Apps do not (yet) support enterprise logins, so some members may need to keep their ArcGIS Online accounts until these apps add support for ELs. Support for enterprise logins is listed below.
-  * Supported
+* **Esri Apps** - Most Esri Apps support enterprise logins (as of Oct 2014), however, some members may need to keep their ArcGIS Online accounts if there is an app or system they need access to that does not support for ELs. Support for enterprise logins is listed below.
+  * Supported (Oct 2014)
     * Explorer (iOS, Mac)
     * Collector
     * Esri Maps for Office
@@ -14,9 +14,15 @@ _It's advisable to make members aware of these considerations when finding candi
     * Activity Dashboard
     * GeoPlanner
     * Esri Insights
-    * ArcGIS Pro (beta5)
-  * Not yet supported (9/16/2014):
-    * Community/Business Analyst (Yes, via undocumented URL parameter)
+    * ArcGIS Pro (beta5+)
+    * Landscape Analyst
+    * Community Analyst (see note below)
+    * Business Analyst (see note below)
+
+Community/Business Analyst support enterprise logins via a URL parameter.  To login with an enterprise account use the following URLs and change "esrifederal" to the short name of your ArcGIS Online organization.
+
+    * http://communityanalyst.arcgis.com/?portal=esrifederal.maps.arcgis.com
+    * http://bao.arcgis.com/?portal=esrifederal.maps.arcgis.com
 
 ### Actions for members to complete migration of content to new EL account
 
