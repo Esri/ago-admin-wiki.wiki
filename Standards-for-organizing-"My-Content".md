@@ -14,5 +14,6 @@ Suggest that each user create the following folders in their My Content area.  I
 
 |folder|notes|
 |:----:|----|
-|misc|For content that doesn't fit in other folders.  Discourage users from storing miscellaneous items in the root folder of My Content.  The reason for this is that hosted services published from ArcGIS for Desktop currently get placed in the root folder and shouldn't be moved.  Having a dedicated folder for miscellaneous items helps to keeps those hosted services separated from other items.|
+|misc|For content that doesn't fit in other folders.  Discourage users from storing miscellaneous items in the root folder of My Content.  The reason for this is that hosted services published from ArcGIS for Desktop currently get placed in the root folder and shouldn't be moved.  Having a dedicated folder for miscellaneous items keeps those hosted services separated from other items.|
 |temp|For temporary items.  At any time the user or an admin could safely delete all items in this folder with no negative impact.|
+|trash|Unneeded items can go here first to provide a buffer between removal from an active folder and permanent removal from the system.|
