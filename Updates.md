@@ -1,5 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
+* 2014 Nov 17 - Added [procedure](https://gist.github.com/oevans/c03dc2f72bb7c0d1539a) for migrating from beta to final dark canvas basemap to [[Maintenance-tasks:-Items]]
 * 2014 Nov 17 - Added ArcGIS Item Information app to [[Tools]]
 * 2014 Oct 23 - Updated and moved [[Migrating to enterprise logins]] topic out of DRAFT
 * 2014 Sep 26 - Added tweaks for web app templates section to bottom of [Resources](https://github.com/Esri/ago-admin-wiki/wiki/Resources#for-developers)
