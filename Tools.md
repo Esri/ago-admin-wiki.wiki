@@ -2,7 +2,7 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 ##Web Apps
 
-**[ArcGIS Item Information tool](http://maps.esri.com/AGSJS_Demos/templates/ItemInfo/index.html)** - **NEW!!** (added 14 Nov 2014) - _Easily explore, search, and filter your items, manage tags, and register services._
+**[ArcGIS Item Information tool](http://maps.esri.com/AGSJS_Demos/templates/ItemInfo/index.html)** - **NEW!!** (added 17 Nov 2014) - _Easily explore, search, and filter your items, manage tags, and register services._
 
 **[ArcGIS Online Assistant](https://ago-assistant.esri.com)** - _Adds capabilities for working with your ArcGIS Online or Portal for ArcGIS account and content. The source code for this tool is on GitHub; contribute code, log issues or enhancements [here](https://github.com/Esri/ago-assistant)._
 
