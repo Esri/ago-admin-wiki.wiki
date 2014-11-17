@@ -2,6 +2,8 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 ##Web Apps
 
+**[ArcGIS Item Information tool](http://maps.esri.com/AGSJS_Demos/templates/ItemInfo/index.html)** - **NEW!!** (added 14 Nov 2014) - _Easily explore, search, and filter your items, manage tags, and register services._
+
 **[ArcGIS Online Assistant](https://ago-assistant.esri.com)** - _Adds capabilities for working with your ArcGIS Online or Portal for ArcGIS account and content. The source code for this tool is on GitHub; contribute code, log issues or enhancements [here](https://github.com/Esri/ago-assistant)._
 
 * Copy content between accounts in different organizations or Portals
@@ -24,8 +26,6 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 * Assign all org users to a group
 
 **[ArcGIS Online Catalog](http://bosdemo2.esri.com/Apps/AGOLCat/)** - _Creates a list of all items (or a filtered set of items) from your organization, which is downloadable as a CSV file.  The CSV file can then be easily manipulated as a PivotTable in Excel to provide a report on the number of items, items per user, and much more. For more info or to download the code see this tool's [item description](http://www.arcgis.com/home/item.html?id=e4af83b9bc61420b9827f5291500dd3c) or the source on GitHub [here](https://github.com/sam-berg/AGOLCat)._
-
-**[ArcGIS Item Information tool](http://maps.esri.com/AGSJS_Demos/templates/ItemInfo/index.html)** **NEW!!** (added 14 Nov 2014) - _Easily explore, search, and filter your items, manage tags, and register services._
 
 **[GroupID Finder](http://developers.arcgis.com/en/javascript/samples/portal_getgroupamd/)** - _Does just what its name implies._
 
