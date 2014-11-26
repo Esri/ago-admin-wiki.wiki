@@ -29,7 +29,7 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 **[GroupID Finder](http://developers.arcgis.com/en/javascript/samples/portal_getgroupamd/)** - _Does just what its name implies._
 
-**[Multi-Portal Search](http://ecaldwell.github.io/multi-portal-search/)** - _Searches for public items on up to three portals, including ArcGIS.com.  Also includes a handy [guide for advanced searches](https://github.com/ecaldwell/multi-portal-search/blob/master/search-cheat-sheet.md). Code available on GitHub [here](https://github.com/ecaldwell/multi-portal-search)._
+**Federated Search** - _Searches for public items on up to three portals, including ArcGIS.com.  Also includes a handy [guide for advanced searches](https://github.com/ecaldwell/federated-search/blob/master/search-cheat-sheet.md). Code available on GitHub [here](https://github.com/ecaldwell/federated-search)._ (**updated 26 Nov 2014**)
 
 ##Python modules and scripts
 
