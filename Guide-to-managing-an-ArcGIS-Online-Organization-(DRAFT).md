@@ -1,4 +1,4 @@
-_Note: Moving sections below to [[Best Practices]] pages when complete._
+_Note: Content below is in DRAFT form and may be incomplete, untested, or unedited. Finished content will be moved to [[Best Practices]] pages as it is completed._
 
 1. Governance (_Admin roles moved to [[Best Practices]]_)
 1. Initial Configuration (_moved to [[Best Practices]]_)
