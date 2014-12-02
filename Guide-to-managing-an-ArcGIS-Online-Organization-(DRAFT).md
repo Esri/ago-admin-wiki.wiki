@@ -40,8 +40,6 @@ _The list below also indicates what python scripts/samples are available to help
 * Maintenance Tasks: Items - completed see [Best Practices](https://github.com/Esri/ago-admin-wiki/wiki/Best-practices#maintenance)
 * [[Maintenance Tasks: Groups]] -  in progress
 
-Here's some info on [[Migrating to enterprise logins (DRAFT)]]
-
 ## Monitoring & Reporting
 
 ### System Usage
