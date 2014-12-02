@@ -33,7 +33,7 @@ This is also a good way to remind/teach members about good documentation practic
 
 ## Maintenance
 
-_The main components of an ArcGIS Organization are **users, items, and groups**.  For each of these components there are maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for its members.  Some of these maintenance tasks also improve the security of your organization and help you get the most value for your service credits._
+_The main components of an ArcGIS Organization are **members, items, and groups**.  For each of these components there are maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for its members.  Some of these maintenance tasks also improve the security of your organization and help you get the most value for your service credits._
 
 _There are python scripts/samples available to help with these tasks in our [ago-tools python library on GitHub](https://github.com/Esri/ago-tools) and these are mentioned where applicable within each section linked to below. If you haven't used these tools before, [[set up your machine for python admin scripting]] first._
 
