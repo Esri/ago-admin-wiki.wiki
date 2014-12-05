@@ -2,7 +2,9 @@
 
 As you rollout or expand access to ArcGIS Online to new individuals or groups you must send new invitations (often in batches) to people who you wish to become members of your organization.  You can invite them one at a time or upload a CSV file of email addresses to send a batch of invitations (see [Inviting users](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Invite_users/010q0000005w000000/)).
 
-Regardless of how you invite new members, they won't all activate their accounts immediately; in fact, some may need to be reminded to accept their invitation. Some scripts/samples that can help in these situations are:
+If you **Add members automatically without sending an email** or **Send invitations to pre-established usernames**, you can immediately add the new users to groups or change their roles to a role with administrative privileges.
+
+If you **Send invitations for existing users**, members will appear under **Pending Members** on the My Organization page and you will not be able to add them to groups or change their role until they activate their account. These members won't all activate their accounts immediately; in fact, some may need to be reminded to accept their invitation. Some scripts/samples that can help in these situations are:
 
   * **[Create Pending Users CSV](https://github.com/oevans/ago-tools/blob/master/samples/createPendingUsersCSV.py)** (_temporary link_) - Creates a CSV file of the email addresses of all un-accepted invitations that you can use to send a reminder email.
   * **[Create User List CSV](https://github.com/Esri/ago-tools/blob/master/samples/createUserListCSV.py)** - Creates a CSV file of all current users that can be easily manipulated in Excel for reporting.  Can easily determine how many users of each role, how many users have joined recently, or who has/hasn't logged in recently.  You can also modify this script to filter the list of users by any of the available response properties (see [REST API help](http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#/User/02r3000000m2000000/)).
