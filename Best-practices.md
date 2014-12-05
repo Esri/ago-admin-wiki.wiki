@@ -15,7 +15,7 @@ _Establishing a vision, governance policies, and standard practices for your Arc
 ## Initial Configuration and Rollout
 _The initial setup and configuration of an ArcGIS Organization is well documented in the ArcGIS Online Quick Start Guide, the "Seven Steps for Success..." article, and other existing materials. See the Configuration section of the [[Resources]] wiki page to access these documents._
 
-_You may also be interested in [tools to help rollout accounts to new members](https://github.com/Esri/ago-admin-wiki/wiki/Maintenance-Tasks%3A-Users#wiki-new-members) or this tip on how to [[create a multi-layer basemap]]._
+_You may also be interested in [tools to help rollout accounts to new members](https://github.com/Esri/ago-admin-wiki/wiki/Maintenance-Tasks%3A-Members#wiki-new-members) or this tip on how to [[create a multi-layer basemap]]._
 
 ## Curation
 _Promoting your organization's best examples of maps and apps improves the visibility of your mapping platform and also is a good way to educate participants on best practices and quality standards._
