@@ -2,7 +2,7 @@
 
 _It's advisable to make members aware of these considerations when finding candidates to migrate to enterprise logins (ELs)._
 
-* **Esri Maps for Office** - Any layers/maps shared from Excel can no longer be updated once the items have been migrated to the new enterprise login account. The layers will continue to exist in their current form, but if they need to be updated they must be republished (and then any related maps/apps must be updated with the new layers).
+* **Esri Maps for Office** - Testing (in summer 2014) indicates that layers/maps shared from Excel can no longer be updated once the items have been migrated to the new enterprise login account. The layers will continue to exist in their current form, but if they need to be updated they must be republished (and then any related maps/apps must be updated with the new layers).
 * **Desktop** - Testing indicates that hosted layers shared from Desktop can be accessed and updated (i.e., "overwritten") from your new enterprise login account.
 * **Group URLs** -  URLs for groups will change. This shouldn't impact many users or workflows, but it might break any saved/registered bookmarks to groups.
 * **Esri.com systems** - Systems such as MyEsri, GeoNet, Ideas, etc., which require user information to be useful, do not use enterprise logins since organizations that use enterprise logins manage their user information internally. To use these systems, members with enterprise accounts need to create an Esri Account at http://accounts.esri.com. This account will not be associated with their enterprise AGO account.
