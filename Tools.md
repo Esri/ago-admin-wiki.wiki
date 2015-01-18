@@ -2,6 +2,8 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 ##Web Apps
 
+**[Admin Tools for ArcGIS Online](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a)** - **NEW!!** (added 18 Jan 2015) - **This is a paid tool from Esri Partner GEO-Jobe** that enables administrators to perform common administrative tasks in bulk. See the link to [its ArcGIS Marketplace listing](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a) for more details on features and pricing.
+
 **[ArcGIS Item Information tool](http://maps.esri.com/AGSJS_Demos/templates/ItemInfo/index.html)** - **NEW!!** (added 17 Nov 2014) - _Easily explore, search, and filter your items, manage tags, and register services. Source code on Github [here](https://github.com/jgrayson-apl/ItemInfo)._
 
 **[ArcGIS Online Assistant](https://ago-assistant.esri.com)** - _Adds capabilities for working with your ArcGIS Online or Portal for ArcGIS account and content. The source code for this tool is on GitHub; contribute code, log issues or enhancements [here](https://github.com/Esri/ago-assistant)._
