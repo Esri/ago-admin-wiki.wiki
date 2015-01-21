@@ -17,6 +17,8 @@ _The initial setup and configuration of an ArcGIS Organization is well documente
 
 _You may also be interested in [tools to help rollout accounts to new members](https://github.com/Esri/ago-admin-wiki/wiki/Maintenance-Tasks%3A-Members#wiki-new-members) or this tip on how to [[create a multi-layer basemap]]._
 
+_Portal administrators may want to [add the ArcGIS Online World Geocoding Service](http://video.arcgis.com/watch/4079/configuring-portal-for-arcgis-arcgis-online-world-geocode-service) to your portal._
+
 ## Curation
 _Promoting your organization's best examples of maps and apps improves the visibility of your mapping platform and also is a good way to educate participants on best practices and quality standards._
 
