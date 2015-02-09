@@ -64,6 +64,8 @@ _If you haven't used Python on your machine yet, see these instructions on how t
 **[Script: Resize images for thumbnails](https://github.com/tswanson/Photoresize)** - _Resizes a folder of images to the correct size for use as item/group thumbnails._ (**added 27 Jan 2014**)
 
 ##Other Tools
+**[ArcGIS Online Credit Usage Tracker](https://wdcstudioapps.esri.com/misc/github/AGO%20Credit%20Usage%20Tracker.xlsx)** - _Excel workbook that helps track monthly credit usage for your organization. There are also several charts that help visualize usage by category that help identify anomalies and unusual situations._
+
 **[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)** - _Desktop add-in that enables batch registration of services from a GIS server to ArcGIS Online.  This should also work for 10.2. There is also a 10.0 version available [here](http://blogs.esri.com/esri/apl/2010/12/11/arcgis-online-service-publisher/)._
 
 **[C# samples for developers](https://github.com/ECain)** - _C# samples for developers working with ArcGIS Online/Portal API.  Samples include geocoding, routing, IP address location, feature service creation, aggregation, and more._ **New!!** (added 03 Jan 2014)
