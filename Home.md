@@ -3,7 +3,7 @@
 _Click [here](https://github.com/oevans/AGOadmin/wiki/Updates) for what's new._
 
 ***
-**NEW** - Resources mentioned during the 2015 FedGIS workshop on AGO administration:
+**NEW** - Resources mentioned during the **2015 FedGIS workshop** on AGO administration:
  * [Credit usage tracker](https://github.com/Esri/ago-admin-wiki/wiki/Tools#other-tools)
  * USEPA best practices documents (coming soon)
 
