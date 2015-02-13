@@ -1,5 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
+* 2015 Feb 13 - Added Services Status for Organizations to [[Tools]]
 * 2015 Feb 08 - Added [Credit Usage Tracker](https://github.com/Esri/ago-admin-wiki/wiki/Tools#other-tools) to [[Tools]]
 * 2014 Nov 17 - Added [procedure](https://gist.github.com/oevans/c03dc2f72bb7c0d1539a) for migrating from beta to final dark canvas basemap to [[Maintenance-tasks:-Items]]
 * 2014 Nov 17 - Added ArcGIS Item Information app to [[Tools]]
