@@ -2,7 +2,7 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 ##Web Apps
 
-**[Admin Tools for ArcGIS Online](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a)** - **NEW!!** (updated 18 Feb 2015) - _**This is a FREE tool from Esri Partner GEO-Jobe** that enables administrators to perform common administrative tasks in bulk. See the link to [its ArcGIS Marketplace listing](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a) for more details on features and pricing._
+**[Admin Tools for ArcGIS Online](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a)** - **NEW!!** (updated 18 Feb 2015) - _**This is a FREE tool from Esri Partner GEO-Jobe** that enables administrators to perform common administrative tasks in bulk. See the link to [its ArcGIS Marketplace listing](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a) for more details on features._
 
 **[Services Status for Organizations](http://maps.esri.com/AGSJS_Demos/OnlineContent/ServiceStatus/index.html)** - **NEW!!** (added 13 Feb 2015) - _A visual display of the status of services and web maps registered in an organization. Items are organized by user and sharing status._
 
