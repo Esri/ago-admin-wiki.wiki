@@ -1,6 +1,6 @@
 These tweaks and hacks let you modify the appearance/format of your ArcGIS Online organization's home page.  Some of these are hosted as GitHub "gists," which provide a nice way to share code snippets.
 
-* [Configure a crossfading set of images](https://gist.github.com/oevans/6051258b3aa623431a7e) - See an [example](http://esridot.maps.arcgis.com/home/index.html). **NEW!!** (added 24 Feb 2015)
+* [Configure crossfading images](https://gist.github.com/oevans/6051258b3aa623431a7e) - See an [example](http://esridot.maps.arcgis.com/home/index.html). **NEW!!** (added 24 Feb 2015)
 * [Round the corners of the main image](https://gist.github.com/oevans/5568595)
 * [Change font color for labels on featured items](https://gist.github.com/oevans/5568591)
 * [Remove "Make a Map" and "ArcGIS for Developers" links](https://gist.github.com/oevans/5568576)
