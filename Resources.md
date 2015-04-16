@@ -1,13 +1,13 @@
 _Links to helpful white papers, blog posts, and videos related to administration of your ArcGIS Online organization are listed below._
 
-_Also, here are some great general resources:_
-[Blog](http://blogs.esri.com/esri/arcgis/category/arcgis-online/) | [Training](http://training.esri.com/gateway/index.cfm?fa=main.arcgisonlinetraining) | [Help/Documentation](http://resources.arcgis.com/en/help/arcgisonline/index.html#//010q00000002000000)
+Here are some great general resources:
+* [ArcGIS Online Blog](http://blogs.esri.com/esri/arcgis/category/arcgis-online/) - many articles on best practices, tips, and tricks
+* [ArcGIS Online Help](http://doc.arcgis.com/en/arcgis-online/) - authoritative source documentation on using the ArcGIS Online website, services, and content
+* [ArcGIS Online Training Courses](http://www.esri.com/training/main/arcgis-online-training) - instructor-led and self-paced e-learning courses
 
 ### Configuration
-* [Preparing to Implement ArcGIS Online](http://training.esri.com/gateway/index.cfm?fa=catalog.webCourseDetail&courseid=2580) (free Training Course)
 * [Quick Start Guide to ArcGIS Online](http://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online-organizations.pdf)
 * [Seven steps to success with ArcGIS Online](http://www.esri.com/esri-news/arcuser/summer-2013/~/media/files/pdfs/news/arcuser/0613/7steps.pdf) (ArcNews, Summer 2013)
-* [Configuring and Administering an ArcGIS Online Subscription](http://training.esri.com/gateway/index.cfm?fa=catalog.webCourseDetail&courseid=2509) (free Training Seminar)
 * [Configuring the ArcGIS Online website for an Organization](http://video.arcgis.com/watch/1339/configuring-the-arcgis-online-website-for-an-organization) (tutorial video)
 * [[Image settings]] - tips and reminders about images and thumbnails
 * [Administering your ArcGIS Online Subscription](http://video.arcgis.com/watch/2296/administering-your-arcgis-online-subscription) (Dev Summit 2013 Tech Session)
@@ -16,8 +16,6 @@ _Also, here are some great general resources:_
     * [[Home page tweaks]] - lots of ways to modify the home page's appearance via HTML/CSS
     * [Photoshop Template](http://www.arcgis.com/home/item.html?id=a8119e616b3848deae0a23adac18f0d0) -  PSD file for creating home page backgrounds and banners
     * [Useful links/icons for home page](https://esri.app.box.com/HomePageIcons) - Nice icons (and required HTML code) that can be added to the ArcGIS Online home page description area to link people to information and training on how to use your site.  There are grey and color version of the icons.  See [MapIT Minneapolis](http://cityoflakes.maps.arcgis.com/home/) as an example of these icons in action.
-
-![Home Page Icons (color)](http://www.arcgis.com/sharing/rest/content/items/93831e4a64b34993b23003e5fc574ccb/data)
 
   * Blog posts
     * [Home page banner redux](http://blogs.esri.com/esri/arcgis/2013/03/14/home-page-banner-redux/) - March 14, 2013
