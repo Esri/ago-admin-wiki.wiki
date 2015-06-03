@@ -2,9 +2,11 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 ##Web Apps
 
-**[Admin Tools for ArcGIS Online](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a)** - **NEW!!** (updated 4 May 2015) - _**This is a FREEmium tool from Esri Partner GEO-Jobe** that enables administrators to perform common administrative tasks in bulk. See the link to [its ArcGIS Marketplace listing](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a) for more details on features._
+**[My Stories](http://storymaps.arcgis.com/en/my-stories/)** - **NEW!!** (added 3 Jun 2015) - _My Stories is an easy way to manage all of your story map applications in one place. It enables you to check and correct many errors such as broken links and sharing inconsistencies between apps, web maps, and layers that prevent your audience from using and enjoying your story maps._
 
-**[Services Status for Organizations](http://maps.esri.com/AGSJS_Demos/OnlineContent/ServiceStatus/index.html)** - **NEW!!** (added 13 Feb 2015) - _A visual display of the status of services and web maps registered in an organization. Items are organized by user and sharing status._
+**[Admin Tools for ArcGIS Online](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a)** - _**This is a FREEmium tool from Esri Partner GEO-Jobe** that enables administrators to perform common administrative tasks in bulk. See the link to [its ArcGIS Marketplace listing](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a) for more details on features._
+
+**[Services Status for Organizations](http://maps.esri.com/AGSJS_Demos/OnlineContent/ServiceStatus/index.html)** - _A visual display of the status of services and web maps registered in an organization. Items are organized by user and sharing status._
 
 **[ArcGIS Item Information tool](http://maps.esri.com/AGSJS_Demos/templates/ItemInfo/index.html)** - _Easily explore, search, and filter your items, manage tags, and register services. Source code on Github [here](https://github.com/jgrayson-apl/ItemInfo)._
 
@@ -38,6 +40,8 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 ##Python modules and scripts
 
 _If you haven't used Python on your machine yet, see these instructions on how to [[set up your machine for Python admin scripting]].  See also the [resources for developers](https://github.com/Esri/ago-admin-wiki/wiki/Resources#wiki-for-developers) for tutorials and other Python samples._
+
+**[Append Features with Attachments](https://github.com/bnadler/Append-Features-With-Attachments)** - **NEW!!** - (added 3 Jun 2015) - _A python class to append features to an existing feature class and also append attachments. Designed to be used with feature classes of the same schema. This is especially useful for downloading features from ArcGIS Online feature services (as a FGDB) and appending the features to an existing feature class for edits or archiving._
 
 **[PortalPy](https://github.com/Esri/portalpy)** - _Python module that allows you to administer Portal for ArcGIS and ArcGIS Online._ (**added 22 Apr 2014**)
 
