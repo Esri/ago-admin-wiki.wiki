@@ -33,6 +33,8 @@ To find new content simply search using the link to "Find...Last items added to 
 
 This is also a good way to remind/teach members about good documentation practices.  If the item description is filled out well and has a good thumbnail image and descriptive tags, then the item is ready to share.  If it is lacking some of these components then you (or the content curator) should contact the item owner and indicate that they did a great job on the map or app and you want to feature it; however, you'd like them to improve the item description before promoting it.  Give them some direction about what you'd like them to do.
 
+Members can also review the completeness of their own items using the [Living Atlas Contributor app](http://livingatlas.arcgis.com/contribute/) (learn more about it [here](http://blogs.esri.com/esri/arcgis/2015/05/19/how-to-contribute-maps-to-the-living-atlas-of-the-world/)), which was released in May 2015.
+
 ## Maintenance
 
 _The main components of an ArcGIS Organization are **members, items, and groups**.  For each of these components there are maintenance tasks that must be performed to keep an organization uncluttered and optimally useful for its members.  Some of these maintenance tasks also improve the security of your organization and help you get the most value for your service credits._
