@@ -72,7 +72,7 @@ _If you haven't used Python on your machine yet, see these instructions on how t
 ##Other Tools
 **ArcGIS Online Services Admin** - **NEW!!** (added 14 Sep 2015) - this is newly added to this page, but not a new function of ArcGIS. For any hosted service you have administrator access to you can access additional API functions through an admin page. Visit the service URL and add "/admin/" between "rest" and "services" as shown in this example:
 
-   http://services.arcgis.com/VdB…fFTR/arcgis/rest/admin/services/At….2015/FeatureServer/0
+   http://services.arcgis.com/[orgid]/arcgis/rest/admin/services/[service_name]/FeatureServer/0
 
 This services admin page can be used to update aspects of the service definition including changing the schema, adding/changing copyright text, or changing any other aspect of the definition. See [this blog post](http://blogs.esri.com/esri/arcgis/2014/10/19/updating-hosted-feature-services-in-arcgis-online/) and [this doc](http://blogs.esri.com/esri/arcgis/files/2014/10/How-to-Update-Hosted-Feature-Service-Schemas1.pdf) for more information.
 
