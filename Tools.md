@@ -70,6 +70,12 @@ _If you haven't used Python on your machine yet, see these instructions on how t
 **[Script: Resize images for thumbnails](https://github.com/tswanson/Photoresize)** - _Resizes a folder of images to the correct size for use as item/group thumbnails._ (**added 27 Jan 2014**)
 
 ##Other Tools
+**ArcGIS Online Services Admin** - **NEW!!** (added 14 Sep 2015) - this is newly added to this page, but not a new function of ArcGIS. For any hosted service you have administrator access to you can access additional API functions through an admin page. Visit the service URL and add "/admin/" between "rest" and "services" as shown in this example:
+
+   http://services.arcgis.com/VdB…fFTR/arcgis/rest/**admin**/services/At….2015/FeatureServer/0
+
+This services admin page can be used to update aspects of the service definition including changing the schema, adding/changing copyright text, or changing any other aspect of the definition. See [this blog post](http://blogs.esri.com/esri/arcgis/2014/10/19/updating-hosted-feature-services-in-arcgis-online/) and [this doc](http://blogs.esri.com/esri/arcgis/files/2014/10/How-to-Update-Hosted-Feature-Service-Schemas1.pdf) for more information.
+
 **[ArcGIS Online Credit Usage Tracker](http://wdcstudioapps.esri.com/misc/github/AGO%20Credit%20Usage%20Tracker.xlsx)** - **NEW!!** (added 8 Feb 2015) - _Excel workbook that helps track monthly credit usage for your organization. There are also several charts that help visualize usage by category that help identify anomalies and unusual situations._
 
 **[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)** - _Desktop add-in that enables batch registration of services from a GIS server to ArcGIS Online.  This version should also work for 10.2.x/10.3.x. There is also a 10.0 version available [here](http://blogs.esri.com/esri/apl/2010/12/11/arcgis-online-service-publisher/)._
