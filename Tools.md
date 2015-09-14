@@ -35,15 +35,15 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 **[GroupID Finder](http://developers.arcgis.com/en/javascript/samples/portal_getgroupamd/)** - _Does just what its name implies._
 
-**Federated Search** - _Searches for public items on up to three portals, including ArcGIS.com.  Also includes a handy [guide for advanced searches](https://github.com/ecaldwell/federated-search/blob/master/search-cheat-sheet.md). Code available on GitHub [here](https://github.com/ecaldwell/federated-search)._ (**updated 26 Nov 2014**)
+**Federated Search** - _Searches for public items on up to three portals, including ArcGIS.com.  Also includes a handy [guide for advanced searches](https://github.com/ecaldwell/federated-search/blob/master/search-cheat-sheet.md). Code available on GitHub [here](https://github.com/ecaldwell/federated-search)._ (updated 26 Nov 2014)
 
 ##Python modules and scripts
 
 _If you haven't used Python on your machine yet, see these instructions on how to [[set up your machine for Python admin scripting]].  See also the [resources for developers](https://github.com/Esri/ago-admin-wiki/wiki/Resources#wiki-for-developers) for tutorials and other Python samples._
 
-**[Append Features with Attachments](https://github.com/bnadler/Append-Features-With-Attachments)** - **NEW!!** - (added 3 Jun 2015) - _A python class to append features to an existing feature class and also append attachments. Designed to be used with feature classes of the same schema. This is especially useful for downloading features from ArcGIS Online feature services (as a FGDB) and appending the features to an existing feature class for edits or archiving._
+**[Append Features with Attachments](https://github.com/bnadler/Append-Features-With-Attachments)** - _A python class to append features to an existing feature class and also append attachments. Designed to be used with feature classes of the same schema. This is especially useful for downloading features from ArcGIS Online feature services (as a FGDB) and appending the features to an existing feature class for edits or archiving._ (added 3 Jun 2015)
 
-**[PortalPy](https://github.com/Esri/portalpy)** - _Python module that allows you to administer Portal for ArcGIS and ArcGIS Online._ (**added 22 Apr 2014**)
+**[PortalPy](https://github.com/Esri/portalpy)** - _Python module that allows you to administer Portal for ArcGIS and ArcGIS Online._ (added 22 Apr 2014)
 
 **[ago-tools](https://github.com/Esri/ago-tools)** - _Python package to assist with administering ArcGIS Organizations.  Sample tasks include:_
 * Create a spreadsheet of all users
@@ -51,7 +51,7 @@ _If you haven't used Python on your machine yet, see these instructions on how t
 * Find new users and add them to a list of groups
 * Move all items and transfer ownership and membership of groups between accounts, useful for transitioning to Enterprise logins
 
-**[ArcREST](https://github.com/Esri/ArcREST)** - _A set of python tools to assist working with ArcGIS REST API for ArcGIS Server (AGS) ,ArcGIS Online (AGOL), and ArcGIS WebMap JSON._  (**added 15 May 2014**) Features include:
+**[ArcREST](https://github.com/Esri/ArcREST)** - _A set of python tools to assist working with ArcGIS REST API for ArcGIS Server (AGS) ,ArcGIS Online (AGOL), and ArcGIS WebMap JSON._  (added 15 May 2014) Features include:
 * Add, Delete, Update and Query Feature Services
 * Upload attachments to feature services
 * Publish an MXD to AGOL as a feature service
@@ -65,9 +65,9 @@ _If you haven't used Python on your machine yet, see these instructions on how t
 
 **[agollib by Mark Lindburg @ University of Minnesota](https://github.com/mblindberg/agollib)** - _Monitors an ArcGIS Online subscription and dumps info to a CSV file for analysis (in Excel, for example)._
 
-**[Script: Pull Hosted Features](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ (added 15 Oct 2013, **updated 03 Jan 2014**)
+**[Script: Pull Hosted Features](https://gist.github.com/oevans/6992139)** - _Downloads features (including ATTACHMENTS) from a hosted feature service to a local file geodatabase._ (added 15 Oct 2013, updated 03 Jan 2014)
 
-**[Script: Resize images for thumbnails](https://github.com/tswanson/Photoresize)** - _Resizes a folder of images to the correct size for use as item/group thumbnails._ (**added 27 Jan 2014**)
+**[Script: Resize images for thumbnails](https://github.com/tswanson/Photoresize)** - _Resizes a folder of images to the correct size for use as item/group thumbnails._ (added 27 Jan 2014)
 
 ##Other Tools
 **ArcGIS Online Services Admin** - **NEW!!** (added 14 Sep 2015) - this is newly added to this page, but not a new function of ArcGIS. For any hosted service you have administrator access to you can access additional API functions through an admin page. Visit the service URL and add "/admin/" between "rest" and "services" as shown in this example:
@@ -76,7 +76,7 @@ _If you haven't used Python on your machine yet, see these instructions on how t
 
 This services admin page can be used to update aspects of the service definition including changing the schema, adding/changing copyright text, or changing any other aspect of the definition. See [this blog post](http://blogs.esri.com/esri/arcgis/2014/10/19/updating-hosted-feature-services-in-arcgis-online/) and [this doc](http://blogs.esri.com/esri/arcgis/files/2014/10/How-to-Update-Hosted-Feature-Service-Schemas1.pdf) for more information.
 
-**[ArcGIS Online Credit Usage Tracker](http://wdcstudioapps.esri.com/misc/github/AGO%20Credit%20Usage%20Tracker.xlsx)** (added 8 Feb 2015) - _Excel workbook that helps track monthly credit usage for your organization. There are also several charts that help visualize usage by category that help identify anomalies and unusual situations._
+**[ArcGIS Online Credit Usage Tracker](http://wdcstudioapps.esri.com/misc/github/AGO%20Credit%20Usage%20Tracker.xlsx)** - _Excel workbook that helps track monthly credit usage for your organization. There are also several charts that help visualize usage by category that help identify anomalies and unusual situations._ (added 8 Feb 2015)
 
 **[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)** - _Desktop add-in that enables batch registration of services from a GIS server to ArcGIS Online.  This version should also work for 10.2.x/10.3.x. There is also a 10.0 version available [here](http://blogs.esri.com/esri/apl/2010/12/11/arcgis-online-service-publisher/)._
 
