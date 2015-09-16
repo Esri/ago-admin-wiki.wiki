@@ -22,7 +22,8 @@ See also the section of [[Maintenance Tasks: Items]] that covers retiring/removi
 If your organization initially utilized ArcGIS Online built-in accounts and then transitions to [enterprise logins](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Set_up_Enterprise_Logins/010q000000vs000000/) you will have to migrate members' items, groups, and role from their original account to their new enterprise login account.  If you have many items, groups, and/or users you can streamline this process by following these best practices for [[migrating to enterprise logins]] and using this script:
 
   * **[Migrate Account](https://github.com/ecaldwell/portal-admin-examples/blob/master/migrateAccount.py)** - New script that also migrates a member's role.  **Added Oct 2014**
-    * _A batch version of this script is written, but not yet well-tested - contact wiki owner for details_
+    * _Batch version of this script: [batchMigrateAccounts.py](https://github.com/ecaldwell/portal-admin-examples/blob/master/batchMigrateAccounts.py)_ - migrate multiple accounts mapped using a CSV file with 2 columns: old account, new account (added **Sep 2015**)
+
 
 ### Public accounts
 Another scenario that you may run into is the need to invite people that have been using Public ArcGIS Online accounts (previously called "Personal" accounts) into your organizational subscription.  See [[Inviting public accounts into organizations]] for guidance on how to deal with this situation.
