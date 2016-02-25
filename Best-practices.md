@@ -24,8 +24,8 @@ _Promoting your organization's best examples of maps and apps improves the visib
 
 The Administrator, or preferably the designated content curator(s) (see [[Administrative roles]]), should periodically search the new items in the organization to find and promote the best maps and apps.  There are several places where these items can be posted to get good visibility.
 
-* Feature items ribbon on the organization's home page (see [Configure the home page](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Configure_home_page/010q000000mr000000/))
-* The organization's gallery (see [Configure the gallery](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Configure_gallery/010q000000mp000000/))
+* Featured items ribbon on the organization's home page (see [Configure the home page](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Configure_home_page/010q000000mr000000/))
+* The organization's gallery page (see [Configure the gallery](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Configure_gallery/010q000000mp000000/))
 * Stand-alone gallery apps (see [Create apps from groups](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Create_apps_from_groups/010q000000n1000000/))
 * Galleries embedded in websites (see [Embed maps and groups](http://resources.arcgis.com/en/help/arcgisonline/index.html#/Embed_maps_and_groups/010q00000095000000/))
 
