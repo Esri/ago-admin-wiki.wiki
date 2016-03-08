@@ -3,6 +3,7 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 ##Web Apps
 
 **Vector basemap stylers** (**NEW!**):
+
 1. [App](http://esri.github.io/arcgis-vectortile-style-editor) | [code](https://github.com/Esri/arcgis-vectortile-style-editor)
 1. http://maps.esri.com/AGSJS_Demos/templates/VectorBasemapStyleEditor/index.html
 
