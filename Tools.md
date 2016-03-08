@@ -9,6 +9,9 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 **[Story Maps: My Stories](http://storymaps.arcgis.com/en/my-stories/)** (added 3 Jun 2015) - _My Stories is an easy way to manage all of your story map applications in one place. It enables you to check and correct many errors such as broken links and sharing inconsistencies between apps, web maps, and layers that prevent your audience from using and enjoying your story maps. ArcGIS Online administrators should make all members who publish story maps aware of this tool._
 
+> NOTE: My Stories is also included in Portal for ArcGIS 10.4.
+> To access it go to `https://[domain.com]/[portal-name]/apps/MyStories` (case sensitive).
+
 **[Admin Tools for ArcGIS Online](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a)** - _**This is a FREEmium tool from Esri Partner GEO-Jobe** that enables administrators to perform common administrative tasks in bulk. See the link to [its ArcGIS Marketplace listing](https://marketplace.arcgis.com/listing.html?id=c34019b0623041608df4d06970a7a96a) for more details on features._
 
 **[Services Status for Organizations](http://maps.esri.com/AGSJS_Demos/OnlineContent/ServiceStatus/index.html)** - _A visual display of the status of services and web maps registered in an organization. Items are organized by user and sharing status._
