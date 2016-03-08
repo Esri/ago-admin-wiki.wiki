@@ -80,4 +80,4 @@ This services admin page can be used to update aspects of the service definition
 
 **[Service Publisher for 10.1](http://blogs.esri.com/esri/apl/2012/12/12/arcgis-online-service-publisher-for-10-1/)** - _Desktop add-in that enables batch registration of services from a GIS server to ArcGIS Online.  This version should also work for 10.2.x/10.3.x. There is also a 10.0 version available [here](http://blogs.esri.com/esri/apl/2010/12/11/arcgis-online-service-publisher/)._
 
-**[C# samples for developers](https://github.com/ECain)** - _C# samples for developers working with ArcGIS Online/Portal API.  Samples include geocoding, routing, IP address location, feature service creation, aggregation, and more._
+**[C# samples for developers](https://github.com/ECain/ArcGISOnlineInteraction)** - _C# samples for developers working with ArcGIS Online/Portal API.  Samples include geocoding, routing, IP address location, feature service creation, aggregation, and more._
