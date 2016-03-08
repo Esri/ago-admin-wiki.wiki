@@ -1,5 +1,6 @@
 _This page shows recent updates to this wiki.  Newest updates are at the top._
 
+* 2016 Mar 08 - Added vector basemap styling tools to [[Tools]]
 * 2015 Sep 16 - Added batchMigrateAccounts.py script to [[Maintenance Tasks: Members]]
 * 2015 Sep 15 - Added ArcGIS Online Services Admin to [[Tools]] under Other Tools
 * 2015 Jun 03 - Added My Stories web app and Append Features with Attachments python script to [[Tools]]
