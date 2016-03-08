@@ -3,8 +3,8 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 ##Web Apps
 
 **Vector basemap stylers** (**NEW!**):
-* [App](http://esri.github.io/arcgis-vectortile-style-editor) | [code](https://github.com/Esri/arcgis-vectortile-style-editor)
-* http://maps.esri.com/AGSJS_Demos/templates/VectorBasemapStyleEditor/index.html
+1. [App](http://esri.github.io/arcgis-vectortile-style-editor) | [code](https://github.com/Esri/arcgis-vectortile-style-editor)
+1. http://maps.esri.com/AGSJS_Demos/templates/VectorBasemapStyleEditor/index.html
 
 **[Story Maps: My Stories](http://storymaps.arcgis.com/en/my-stories/)** (added 3 Jun 2015) - _My Stories is an easy way to manage all of your story map applications in one place. It enables you to check and correct many errors such as broken links and sharing inconsistencies between apps, web maps, and layers that prevent your audience from using and enjoying your story maps. ArcGIS Online administrators should make all members who publish story maps aware of this tool._
 
