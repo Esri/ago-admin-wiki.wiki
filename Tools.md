@@ -22,7 +22,7 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 
 * Change default map extent
 * Change URL key
-* Create multi-layer basemap (added 13 Aug 2013)
+* Create multi-layer basemap (creation of multi-layer basemaps is supported in arcgis.com as of 3/2016, see [here](http://doc.arcgis.com/en/arcgis-online/create-maps/choose-basemap.htm#ESRI_SECTION1_5C28F0CDBF184E0D96D010E37F799B27))
 * Update server/service paths
 
 **[Group Emailer](http://nwdemo3.esri.com/agoladmin/emailgroups.htm)** - _Contact group members and owners by email. The source code for this tool is on GitHub [here](https://github.com/sirws/AGOLGroupEmailAndAdministrationTool). Available actions include:_
