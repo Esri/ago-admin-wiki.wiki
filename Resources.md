@@ -5,13 +5,10 @@ Here are some great general resources:
 * [ArcGIS Online Help](http://doc.arcgis.com/en/arcgis-online/) - authoritative source documentation on using the ArcGIS Online website, services, and content
 * [ArcGIS Online Training Courses](http://www.esri.com/training/main/arcgis-online-training) - instructor-led and self-paced e-learning courses
 
-### Location Platform Guides (**NEW!!**)
-* [Launching Your Location Platform](http://www.esri.com/LaunchGuide)
-* [Administering Your Location Platform](http://www.esri.com/AdminResources)
-* [Promoting Your Location Platform: A Change Management Kit](http://www.esri.com/ChangeKit)
 
 ### Configuration
 
+* [Administering Your Location Platform](http://www.esri.com/AdminResources)
 * [Quick Start Guide to ArcGIS Online](http://www.esri.com/library/brochures/pdfs/quick-start-arcgis-online-organizations.pdf)
 * [Seven steps to success with ArcGIS Online](http://www.esri.com/esri-news/arcuser/summer-2013/~/media/files/pdfs/news/arcuser/0613/7steps.pdf) (ArcNews, Summer 2013)
 * [Configuring the ArcGIS Online website for an Organization](http://video.arcgis.com/watch/1339/configuring-the-arcgis-online-website-for-an-organization) (tutorial video)
