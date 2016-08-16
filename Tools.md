@@ -26,7 +26,7 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 * Update the URL of registered Map Services, Web Mapping Applications, etc
 * View user stats
 
-**[AGO Admin Tools](http://pholleran.github.io/agoAdminTools/index.html)** - _For details on each task, log into the tool and select a task.  The source code for this tool is on GitHub [here](https://github.com/pholleran/agoAdminTools)._ **Note that Phil has left Esri so is no longer reachable through his Esri email address.**
+**[AGO Admin Tools](http://pholleran.github.io/agoAdminTools/index.html)** - _For details on each task, log into the tool and select a task.  The source code for this tool is on GitHub [here](https://github.com/pholleran/agoAdminTools)._ **Note that Phil has left Esri so is no longer reachable through the Esri email address shown on the app.**
 
 * Change default map extent
 * Change URL key
