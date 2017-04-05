@@ -39,7 +39,7 @@ _This page has tools (web apps and Python libraries/scripts) to help you adminis
 * Email all group owners
 * Assign all org users to a group
 
-**[ArcGIS Online Catalog](http://bosdemo2.esri.com/Apps/AGOLCat/)** - _Creates a list of all items (or a filtered set of items) from your organization, which is downloadable as a CSV file.  The CSV file can then be easily manipulated as a PivotTable in Excel to provide a report on the number of items, items per user, and much more. For more info or to download the code see this tool's [item description](http://www.arcgis.com/home/item.html?id=e4af83b9bc61420b9827f5291500dd3c) or the source on GitHub [here](https://github.com/sam-berg/AGOLCat)._
+**ArcGIS Online Catalog** - _Creates a list of all items (or a filtered set of items) from your organization, which is downloadable as a CSV file.  The CSV file can then be easily manipulated as a PivotTable in Excel to provide a report on the number of items, items per user, and much more. For more info or to download the code see this tool's [item description](http://www.arcgis.com/home/item.html?id=e4af83b9bc61420b9827f5291500dd3c) or the source on GitHub [here](https://github.com/sam-berg/AGOLCat)._
 
 **[GroupID Finder](http://developers.arcgis.com/en/javascript/samples/portal_getgroupamd/)** - _Does just what its name implies._
 
