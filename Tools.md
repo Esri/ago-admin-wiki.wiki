@@ -1,6 +1,6 @@
 _This page has tools (web apps and Python libraries/scripts) to help you administer your ArcGIS Online subscription or Portal for ArcGIS instance._
 
-##Web Apps
+## Web Apps
 
 **Vector basemap stylers** (**NEW!**):
 
