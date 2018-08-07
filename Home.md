@@ -6,6 +6,8 @@
 
 - **_Get the latest recommended strategies by browsing the [ArcGIS Blog](https://www.esri.com/arcgis-blog/?s=#&categories=administration&products=arcgis-online) for articles applicable to administering your ArcGIS Online organization._**
 
+---
+
 ### Welcome to the ArcGIS Organization Administration wiki!
 
 _Click [here](https://github.com/oevans/AGOadmin/wiki/Updates) for what's new._
