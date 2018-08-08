@@ -1,8 +1,0 @@
-This workflow can be used when someone who has an existing public account that wants to join an organization and bring all their content, but their username must be changed to comply with the organization's standards or policies.  The procedure for the administrator to follow is:
-
-1. Send a new organizational invite the person with the public account, selecting the option to "Have invited users join using either their existing logins or by creating their own logins."
-  * In the invitation message box, instruct this person to **accept the invitation using their public account.**  Upon accepting, the account and all content items will be made part of the organization (and will continue to work without having to update web map IDs, etc.)
-2. Send a second invitation to the person, this time selecting the option to "Pre-establish logins for the users to be invited."  Create a compliant username and send the invitation.
-3. After the person accepts both invitations, browse to the incorporated public account's items and use the **Change Owner** tool to copy content from the "public account" to the new account.
-  * _Optionally, you may want to recreate the user's My Content folder structure **before** copying content.  This allows you to copy items directly into the same folders as part of the migration._
-  * _If the user has a lot of items you can also use the Migrate Account script mentioned [here](https://github.com/Esri/ago-admin-wiki/wiki/Maintenance-Tasks%3A-Users#wiki-enterprise-logins) to help with the transfer._
